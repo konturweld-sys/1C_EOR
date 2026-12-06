@@ -45,7 +45,14 @@
 			<Metadata name="Catalog.ЭкземплярыСистем.Attribute.Активен" id="35283139-75c5-41cd-bd92-b604f55ca38b"/>
 			<Metadata name="Catalog.ЭкземплярыСистем.Attribute.ИнформационнаяСистема" id="f00e5931-51ef-48cd-9c7b-2351fc6cc9d8"/>
 		</Metadata>
-		<Metadata name="Configuration.Конфигурация" id="8e69ed87-f37d-42be-958d-ff8cc6f22f08" configVersion="e5de74360a7be048ac02ea34a9062f8b00000000"/>
+		<Metadata name="CommonModule.EOR_Outbox" id="465d8c19-a876-4026-9909-769857b374c9" configVersion="a74adaf2cd78854785051011385ff3aa00000000"/>
+		<Metadata name="CommonModule.EOR_Безопасность" id="dab2916d-bc21-4c11-aedd-eddcc357c217" configVersion="a0260a8272914844b54675cf3a6f9dba00000000"/>
+		<Metadata name="CommonModule.EOR_Валидация" id="b44168e5-9368-49c1-8c39-840548bb7e14" configVersion="95a87527a50f8148aaba40b4e234b8b400000000"/>
+		<Metadata name="CommonModule.EOR_Идемпотентность" id="f3b9ff25-08e3-485c-8420-efd696adc710" configVersion="537bf27f2f0a8948a3cc6c0a83ecfa1000000000"/>
+		<Metadata name="CommonModule.EOR_ИсторияИАудит" id="fe4a06b6-a11b-41e0-818f-75e41c65a0ad" configVersion="4dbde2eb181aee41bc8ea9117285858d00000000"/>
+		<Metadata name="CommonModule.EOR_ТранзакционноеЯдро" id="1caca816-b4c5-4d50-9730-4d201af2bd1d" configVersion="75a89512acae3e42be70e458afa400b600000000"/>
+		<Metadata name="CommonModule.EOR_УникальностьИБлокировки" id="80b8d016-28e8-4600-8b04-1a99c964fb01" configVersion="28ab482038d50649afbfbc28115582af00000000"/>
+		<Metadata name="Configuration.Конфигурация" id="8e69ed87-f37d-42be-958d-ff8cc6f22f08" configVersion="930a135add153147b8ec10bb1a7cfa2900000000"/>
 		<Metadata name="Document.ИзменениеСущностей" id="9f5bb5ce-b04f-4b51-9fc5-23b66f1374ba" configVersion="544d83ba0e14084caf6f5caedf363a0900000000">
 			<Metadata name="Document.ИзменениеСущностей.TabularSection.Версии.Attribute.ВерсияСущности" id="25c7d7e7-36fa-446e-948b-5f293da46c98"/>
 			<Metadata name="Document.ИзменениеСущностей.TabularSection.Версии.Attribute.КорпоративнаяСущность" id="3071f07c-bcf5-44d4-8b37-b710afa599a3"/>

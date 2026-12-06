@@ -253,6 +253,13 @@
 			<Role>АдминистраторEOR</Role>
 			<Role>ИнтеграционныйШлюзAPI</Role>
 			<Role>ОператорНСИ</Role>
+			<CommonModule>EOR_Безопасность</CommonModule>
+			<CommonModule>EOR_Идемпотентность</CommonModule>
+			<CommonModule>EOR_УникальностьИБлокировки</CommonModule>
+			<CommonModule>EOR_ИсторияИАудит</CommonModule>
+			<CommonModule>EOR_Outbox</CommonModule>
+			<CommonModule>EOR_Валидация</CommonModule>
+			<CommonModule>EOR_ТранзакционноеЯдро</CommonModule>
 			<Catalog>ИнформационныеСистемы</Catalog>
 			<Catalog>ЭкземплярыСистем</Catalog>
 			<Catalog>ТипыСущностей</Catalog>
