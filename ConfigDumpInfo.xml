@@ -45,7 +45,7 @@
 			<Metadata name="Catalog.ЭкземплярыСистем.Attribute.Активен" id="35283139-75c5-41cd-bd92-b604f55ca38b"/>
 			<Metadata name="Catalog.ЭкземплярыСистем.Attribute.ИнформационнаяСистема" id="f00e5931-51ef-48cd-9c7b-2351fc6cc9d8"/>
 		</Metadata>
-		<Metadata name="Configuration.Конфигурация" id="8e69ed87-f37d-42be-958d-ff8cc6f22f08" configVersion="525a49f8e791b54d8011562cd5a0087500000000"/>
+		<Metadata name="Configuration.Конфигурация" id="8e69ed87-f37d-42be-958d-ff8cc6f22f08" configVersion="81979027246c9743a790fe61ddcb47a300000000"/>
 		<Metadata name="Document.ИзменениеСущностей" id="9f5bb5ce-b04f-4b51-9fc5-23b66f1374ba" configVersion="d490f8594fda5c44a38cc811d755fa4c00000000">
 			<Metadata name="Document.ИзменениеСущностей.TabularSection.Версии.Attribute.ВерсияСущности" id="25c7d7e7-36fa-446e-948b-5f293da46c98"/>
 			<Metadata name="Document.ИзменениеСущностей.TabularSection.Версии.Attribute.КорпоративнаяСущность" id="3071f07c-bcf5-44d4-8b37-b710afa599a3"/>
@@ -193,6 +193,8 @@
 			<Metadata name="InformationRegister.ОчередьИсходящихСообщений.Resource.ВерсияСхемы" id="f949bde5-beda-4b28-a065-a017ba4e9340"/>
 		</Metadata>
 		<Metadata name="Language.Русский" id="aee128da-afdc-4673-83c1-540d3241278e" configVersion="a9feb47e13b4e64db8aca5c54aeda47800000000"/>
+		<Metadata name="Role.ПолныеПрава" id="436573c8-0dd5-4c0c-b956-1e31695e4737" configVersion="e9b6c8feb764384c997486623721df0000000000"/>
+		<Metadata name="Role.ПолныеПрава.Rights" id="436573c8-0dd5-4c0c-b956-1e31695e4737.0" configVersion="430c87a9ae91f943bb043823083546a900000000"/>
 		<Metadata name="Subsystem.АудитИИстория" id="5a9e3765-d2a6-4ec9-b94c-6b0b7b77730c" configVersion="47bdafc3eeefb1449df4cecf0ea71f0800000000"/>
 		<Metadata name="Subsystem.ИнтеграцияИОчереди" id="79cf10d1-f530-4b25-944c-830871ab4100" configVersion="234b9dcf53082b4197eead7e65998a2200000000"/>
 		<Metadata name="Subsystem.НормативноСправочнаяИнформация" id="9141fb19-062e-4cd7-8873-cb5b484bb732" configVersion="d4ca04bb0c1c9b43b8e69c45b7d1265500000000"/>

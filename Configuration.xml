@@ -249,6 +249,7 @@
 			<Subsystem>НормативноСправочнаяИнформация</Subsystem>
 			<Subsystem>ИнтеграцияИОчереди</Subsystem>
 			<Subsystem>АудитИИстория</Subsystem>
+			<Role>ПолныеПрава</Role>
 			<Catalog>ИнформационныеСистемы</Catalog>
 			<Catalog>ЭкземплярыСистем</Catalog>
 			<Catalog>ТипыСущностей</Catalog>
