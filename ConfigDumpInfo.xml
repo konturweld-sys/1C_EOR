@@ -195,7 +195,7 @@
 		<Metadata name="Language.Русский" id="aee128da-afdc-4673-83c1-540d3241278e" configVersion="a9feb47e13b4e64db8aca5c54aeda47800000000"/>
 		<Metadata name="Subsystem.АудитИИстория" id="5a9e3765-d2a6-4ec9-b94c-6b0b7b77730c" configVersion="47bdafc3eeefb1449df4cecf0ea71f0800000000"/>
 		<Metadata name="Subsystem.ИнтеграцияИОчереди" id="79cf10d1-f530-4b25-944c-830871ab4100" configVersion="234b9dcf53082b4197eead7e65998a2200000000"/>
-		<Metadata name="Subsystem.НормативноСправочнаяИнформация" id="9141fb19-062e-4cd7-8873-cb5b484bb732" configVersion="7a4aca24511e6c43ab1a5e67972aad3c00000000"/>
-		<Metadata name="Subsystem.РеестрОбъектов" id="1a823afe-5397-42f3-a0ef-51bf0e738aa1" configVersion="b42d599ef855d7409f4816b80f65c03c00000000"/>
+		<Metadata name="Subsystem.НормативноСправочнаяИнформация" id="9141fb19-062e-4cd7-8873-cb5b484bb732" configVersion="d4ca04bb0c1c9b43b8e69c45b7d1265500000000"/>
+		<Metadata name="Subsystem.РеестрОбъектов" id="1a823afe-5397-42f3-a0ef-51bf0e738aa1" configVersion="4cceb95fc4604e489bcd2dbeee0a3c5a00000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

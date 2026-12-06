@@ -15,7 +15,12 @@
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
 			<Picture/>
-			<Content/>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ИнформационныеСистемы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ЭкземплярыСистем</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ТипыСущностей</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.РолиВерсийВИзменениях</xr:Item>
+			</Content>
 		</Properties>
 		<ChildObjects/>
 	</Subsystem>
