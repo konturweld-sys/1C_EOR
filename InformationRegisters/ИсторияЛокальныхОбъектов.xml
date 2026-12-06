@@ -320,11 +320,11 @@
 			</Dimension>
 			<Dimension uuid="f211423a-c908-4bf0-916e-f6dd3164bb65">
 				<Properties>
-					<Name>Измерение1НомерВерсииИстории</Name>
+					<Name>НомерВерсииИстории</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Измерение1 номер версии истории</v8:content>
+							<v8:content>Номер версии истории</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>

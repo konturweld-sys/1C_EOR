@@ -124,14 +124,14 @@
 			<Metadata name="InformationRegister.ИсторияВерсийСущностей.Resource.СнимокДанныхJSON" id="f2545ebb-39a0-43a8-8577-865eefe8d8e4"/>
 			<Metadata name="InformationRegister.ИсторияВерсийСущностей.Resource.ПользовательИБ" id="f8d32742-4b51-4dad-be42-79663339214b"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов" id="27bd2e61-dd78-4fc2-b5ee-00343878db41" configVersion="c887643e64339345b492e2dc5c9ddedf00000000">
+		<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов" id="27bd2e61-dd78-4fc2-b5ee-00343878db41" configVersion="1218a6ae1c2f4041a2fa2cafd55ca8c100000000">
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Dimension.ЛокальныйОбъект" id="4d8872aa-01b1-4957-a1ad-3f769a1017be"/>
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Resource.СнимокДанныхJSON" id="5181c647-aca2-48aa-86ee-b3dad1eec446"/>
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Resource.ПользовательИБ" id="5d03ac4e-0b9a-44f3-8c4b-1dcad162f665"/>
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Resource.ЭкземплярИнициатор" id="69359161-bcd4-4e54-90f1-d31c89173643"/>
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Resource.ПричинаИзменения" id="aaa03d4d-cfc2-495f-b8fd-ec8af69a1116"/>
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Resource.CorrelationId" id="d0db4e99-34c8-4ba3-b425-83786b77045a"/>
-			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Dimension.Измерение1НомерВерсииИстории" id="f211423a-c908-4bf0-916e-f6dd3164bb65"/>
+			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Dimension.НомерВерсииИстории" id="f211423a-c908-4bf0-916e-f6dd3164bb65"/>
 		</Metadata>
 		<Metadata name="InformationRegister.ИсторияСтатусовРегистрации" id="01e509bd-659d-4527-87fd-5deec8577bab" configVersion="ec75991efc187543a510a3bea6d4545d00000000">
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.ПользовательИБ" id="67548ae6-249f-422d-a7f5-e20884a78a2f"/>
@@ -170,12 +170,12 @@
 			<Metadata name="InformationRegister.КлючиУникальностиСообщенийOutbox.Resource.НомерПоследовательности" id="baedecb8-849b-419c-ad20-67ea80fcfd84"/>
 			<Metadata name="InformationRegister.КлючиУникальностиСообщенийOutbox.Resource.КорпоративнаяСущность" id="f62b22f2-4441-4c71-aacc-67b169159fe6"/>
 		</Metadata>
-		<Metadata name="InformationRegister.КлючиУникальностиЭкземпляров" id="2f770641-63db-4be4-8767-79c5b1e627a7" configVersion="15b65b0e615eaf4ea8715d32662808b000000000">
+		<Metadata name="InformationRegister.КлючиУникальностиЭкземпляров" id="2f770641-63db-4be4-8767-79c5b1e627a7" configVersion="48d7ae43a2fa054197b6a3d927137aeb00000000">
 			<Metadata name="InformationRegister.КлючиУникальностиЭкземпляров.Dimension.КодЭкземпляра" id="46e3bae9-8684-473d-a99b-dde2697c9a74"/>
 			<Metadata name="InformationRegister.КлючиУникальностиЭкземпляров.Dimension.ИнформационнаяСистема" id="4bcb45bf-b657-4184-bbc9-7c62ed32030e"/>
 			<Metadata name="InformationRegister.КлючиУникальностиЭкземпляров.Resource.ЭкземплярСистемы" id="777171d5-717c-40c8-b36e-438f64da168b"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ОчередьДоставкиOutbox" id="0800e27d-586b-425f-b7ff-15771161b020" configVersion="285e52c0b9087644b79cbac5bd17b0c100000000">
+		<Metadata name="InformationRegister.ОчередьДоставкиOutbox" id="0800e27d-586b-425f-b7ff-15771161b020" configVersion="7010d176415f354c996c8dfd25c83e6e00000000">
 			<Metadata name="InformationRegister.ОчередьДоставкиOutbox.Dimension.ПолучательЭкземпляр" id="28fd8c4c-eabf-4589-957a-78b2da020669"/>
 			<Metadata name="InformationRegister.ОчередьДоставкиOutbox.Dimension.ВремяСледующейПопытки" id="60687071-060d-434c-9580-8e60ca6a59d9"/>
 			<Metadata name="InformationRegister.ОчередьДоставкиOutbox.Dimension.Статус" id="6d13f442-a1be-452b-8d3a-b8bc1420a888"/>
