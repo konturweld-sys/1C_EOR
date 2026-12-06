@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <Rights xmlns="http://v8.1c.ru/8.2/roles" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="Rights" version="2.20">
-	<setForNewObjects>true</setForNewObjects>
+	<setForNewObjects>false</setForNewObjects>
 	<setForAttributesByDefault>true</setForAttributesByDefault>
 	<independentRightsOfChildObjects>false</independentRightsOfChildObjects>
 	<object>
@@ -11,7 +11,7 @@
 		</right>
 		<right>
 			<name>View</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>Edit</name>
@@ -56,17 +56,21 @@
 		<right>
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
+		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
 		<name>InformationRegister.ОчередьДоставкиOutbox</name>
 		<right>
 			<name>View</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>Edit</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>TotalsControl</name>
@@ -107,6 +111,14 @@
 		<right>
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
+		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -203,6 +215,14 @@
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
 		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
 		<name>InformationRegister.ИсторияЛокальныхОбъектов</name>
@@ -212,7 +232,7 @@
 		</right>
 		<right>
 			<name>View</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>Edit</name>
@@ -257,6 +277,10 @@
 		<right>
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
+		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -326,7 +350,7 @@
 		</right>
 		<right>
 			<name>InteractiveInsert</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>InteractiveDelete</name>
@@ -392,6 +416,34 @@
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
 		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveSetDeletionMark</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveClearDeletionMark</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
 		<name>InformationRegister.ЖурналИдемпотентностиЗапросов</name>
@@ -401,7 +453,7 @@
 		</right>
 		<right>
 			<name>View</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>Edit</name>
@@ -446,6 +498,10 @@
 		<right>
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
+		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -601,6 +657,14 @@
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
 		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
 		<name>Configuration.Конфигурация</name>
@@ -677,7 +741,7 @@
 		</right>
 		<right>
 			<name>InteractiveInsert</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>InteractiveDelete</name>
@@ -742,6 +806,34 @@
 		<right>
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
+		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveSetDeletionMark</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveClearDeletionMark</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -846,16 +938,24 @@
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
 		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
 		<name>InformationRegister.КлючиАвторизацииСистем</name>
 		<right>
 			<name>View</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>Edit</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>TotalsControl</name>
@@ -896,6 +996,14 @@
 		<right>
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
+		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -965,7 +1073,7 @@
 		</right>
 		<right>
 			<name>View</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>Edit</name>
@@ -1010,6 +1118,10 @@
 		<right>
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
+		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -1020,7 +1132,7 @@
 		</right>
 		<right>
 			<name>InteractiveInsert</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>InteractiveDelete</name>
@@ -1085,6 +1197,34 @@
 		<right>
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
+		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveSetDeletionMark</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveClearDeletionMark</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -1095,7 +1235,7 @@
 		</right>
 		<right>
 			<name>InteractiveInsert</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>InteractiveDelete</name>
@@ -1161,16 +1301,44 @@
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
 		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveSetDeletionMark</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveClearDeletionMark</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
 		<name>InformationRegister.ДоставкиИсходящихСообщений</name>
 		<right>
 			<name>View</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>Edit</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>TotalsControl</name>
@@ -1211,6 +1379,14 @@
 		<right>
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
+		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -1307,6 +1483,14 @@
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
 		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
 		<name>InformationRegister.ОчередьИсходящихСообщений</name>
@@ -1316,7 +1500,7 @@
 		</right>
 		<right>
 			<name>View</name>
-			<value>false</value>
+			<value>true</value>
 		</right>
 		<right>
 			<name>Edit</name>
@@ -1361,6 +1545,10 @@
 		<right>
 			<name>SwitchToDataHistoryVersion</name>
 			<value>false</value>
+		</right>
+		<right>
+			<name>Read</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -1419,6 +1607,45 @@
 		</right>
 		<right>
 			<name>SwitchToDataHistoryVersion</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Subsystem.РеестрОбъектов</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Subsystem.НормативноСправочнаяИнформация</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Subsystem.ИнтеграцияИОчереди</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Subsystem.АудитИИстория</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.КлючиАвторизацииСистем.Dimension.ХешКлюча</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
 			<value>false</value>
 		</right>
 	</object>
