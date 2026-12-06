@@ -193,12 +193,12 @@
 			<Metadata name="InformationRegister.ОчередьИсходящихСообщений.Resource.ВерсияСхемы" id="f949bde5-beda-4b28-a065-a017ba4e9340"/>
 		</Metadata>
 		<Metadata name="Language.Русский" id="aee128da-afdc-4673-83c1-540d3241278e" configVersion="a9feb47e13b4e64db8aca5c54aeda47800000000"/>
-		<Metadata name="Role.АдминистраторEOR" id="d146dfc2-35e3-4a7e-a35f-be11ce9e346b" configVersion="bc39a1f8f475d04da50006cfba48e98800000000"/>
-		<Metadata name="Role.АдминистраторEOR.Rights" id="d146dfc2-35e3-4a7e-a35f-be11ce9e346b.0" configVersion="743028173f0e8d44b814d3844c94141f00000000"/>
-		<Metadata name="Role.ИнтеграционныйШлюзAPI" id="f2272519-29fb-497f-8343-0ad2cad59f93" configVersion="0a97f6b425f1d34fabc90a6829a9618b00000000"/>
-		<Metadata name="Role.ИнтеграционныйШлюзAPI.Rights" id="f2272519-29fb-497f-8343-0ad2cad59f93.0" configVersion="3e625c147d06f84ea435755d025ae3c900000000"/>
-		<Metadata name="Role.ОператорНСИ" id="6591277f-27c5-4bb1-8bbe-fdf92b787a9b" configVersion="6750aa07512cb54b989715f207ce6c1100000000"/>
-		<Metadata name="Role.ОператорНСИ.Rights" id="6591277f-27c5-4bb1-8bbe-fdf92b787a9b.0" configVersion="a2e44d385062a34f9af392f0947713d700000000"/>
+		<Metadata name="Role.АдминистраторEOR" id="d146dfc2-35e3-4a7e-a35f-be11ce9e346b" configVersion="baca11730a356a4790c8ca9e22dc7e0500000000"/>
+		<Metadata name="Role.АдминистраторEOR.Rights" id="d146dfc2-35e3-4a7e-a35f-be11ce9e346b.0" configVersion="cad5100ec9953048890ca4e8e61caf2d00000000"/>
+		<Metadata name="Role.ИнтеграционныйШлюзAPI" id="f2272519-29fb-497f-8343-0ad2cad59f93" configVersion="6ac7842c6f3910429a8e645f6a370a7500000000"/>
+		<Metadata name="Role.ИнтеграционныйШлюзAPI.Rights" id="f2272519-29fb-497f-8343-0ad2cad59f93.0" configVersion="419388469ca01644907631d61464d83800000000"/>
+		<Metadata name="Role.ОператорНСИ" id="6591277f-27c5-4bb1-8bbe-fdf92b787a9b" configVersion="d9c5ab064266f744b7fe9edac6ae0b8100000000"/>
+		<Metadata name="Role.ОператорНСИ.Rights" id="6591277f-27c5-4bb1-8bbe-fdf92b787a9b.0" configVersion="2f8478745d76a04e9821649c467ef29d00000000"/>
 		<Metadata name="Role.ПолныеПрава" id="436573c8-0dd5-4c0c-b956-1e31695e4737" configVersion="e9b6c8feb764384c997486623721df0000000000"/>
 		<Metadata name="Role.ПолныеПрава.Rights" id="436573c8-0dd5-4c0c-b956-1e31695e4737.0" configVersion="430c87a9ae91f943bb043823083546a900000000"/>
 		<Metadata name="Subsystem.АудитИИстория" id="5a9e3765-d2a6-4ec9-b94c-6b0b7b77730c" configVersion="47bdafc3eeefb1449df4cecf0ea71f0800000000"/>

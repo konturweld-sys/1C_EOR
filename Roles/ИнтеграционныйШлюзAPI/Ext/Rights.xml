@@ -13,6 +13,10 @@
 			<name>Insert</name>
 			<value>true</value>
 		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
 		<name>Catalog.ЭкземплярыСистем</name>
@@ -31,21 +35,13 @@
 			<name>Insert</name>
 			<value>true</value>
 		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
 		<name>Configuration.Конфигурация</name>
-		<right>
-			<name>ThinClient</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>WebClient</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>MobileClient</name>
-			<value>true</value>
-		</right>
 		<right>
 			<name>MainWindowModeNormal</name>
 			<value>true</value>
@@ -96,6 +92,10 @@
 			<name>Insert</name>
 			<value>true</value>
 		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
 	</object>
 	<object>
 		<name>Catalog.ТипыСущностей</name>
@@ -119,6 +119,10 @@
 		</right>
 		<right>
 			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
 			<value>true</value>
 		</right>
 	</object>
