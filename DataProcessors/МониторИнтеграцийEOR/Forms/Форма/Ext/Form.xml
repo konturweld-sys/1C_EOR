@@ -21,6 +21,8 @@
 <TableColumn name="КолСтатус" id="14"><DataPath>ТаблицаДоставок.Статус</DataPath><Width>15</Width></TableColumn>
 <TableColumn name="КолПопытки" id="15"><DataPath>ТаблицаДоставок.КоличествоПопыток</DataPath><Width>10</Width></TableColumn>
 <TableColumn name="КолСледПопытка" id="16"><DataPath>ТаблицаДоставок.ВремяСледующейПопытки</DataPath><Width>22</Width></TableColumn>
+<TableColumn name="КолДатаПоследнейПопытки" id="30"><DataPath>ТаблицаДоставок.ДатаПоследнейПопытки</DataPath><Width>22</Width></TableColumn>
+<TableColumn name="КолДатаДоставки" id="31"><DataPath>ТаблицаДоставок.ДатаДоставки</DataPath><Width>22</Width></TableColumn>
 <TableColumn name="КолПоследняяОшибка" id="17"><DataPath>ТаблицаДоставок.ПоследняяОшибка</DataPath><Width>60</Width></TableColumn>
 <TableColumn name="КолCorrelationId" id="18"><DataPath>ТаблицаДоставок.CorrelationId</DataPath><Width>36</Width></TableColumn>
 </ChildItems></Table>
