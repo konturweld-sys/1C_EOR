@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
-		<Metadata name="Catalog.ВерсииСущностей" id="dc5bd607-dd28-458b-8740-d6a7889167c8" configVersion="ae7e1ff95a883c48bd8e88f0a20fbe2e00000000">
+		<Metadata name="Catalog.ВерсииСущностей" id="dc5bd607-dd28-458b-8740-d6a7889167c8" configVersion="2cccf1c072e09742a020bc72690d605d00000000">
 			<Metadata name="Catalog.ВерсииСущностей.Attribute.ДокументОснование" id="1641cadd-4846-43de-872a-c3acf5258c51"/>
 			<Metadata name="Catalog.ВерсииСущностей.Attribute.КодВерсии" id="17092533-2ae0-4d8e-9ef1-78ace660937a"/>
 			<Metadata name="Catalog.ВерсииСущностей.Attribute.ДатаСоздания" id="3836bf92-f143-4756-91dc-7da6f145de19"/>
@@ -10,10 +10,10 @@
 			<Metadata name="Catalog.ВерсииСущностей.Attribute.ЭкземплярСоздатель" id="b3dc561c-390a-40ed-82f7-c6aba50a442b"/>
 			<Metadata name="Catalog.ВерсииСущностей.Attribute.ДатаВыпуска" id="de198240-bb3d-4b6b-af36-78ad4aeda22b"/>
 		</Metadata>
-		<Metadata name="Catalog.ИнформационныеСистемы" id="98943254-212a-4c13-b01e-6f47dea311ca" configVersion="7724d46371e7284bbcb2f6265030b69e00000000">
+		<Metadata name="Catalog.ИнформационныеСистемы" id="98943254-212a-4c13-b01e-6f47dea311ca" configVersion="c12931831ab875429146470bd0dae0e400000000">
 			<Metadata name="Catalog.ИнформационныеСистемы.Attribute.Описание" id="48812015-65f8-4191-85da-f34f0a014296"/>
 		</Metadata>
-		<Metadata name="Catalog.КорпоративныеСущности" id="612613e5-b3ae-4ae2-a74e-3fb32b8f6551" configVersion="d510fb72b977e74f99e0a02ca0129a2500000000">
+		<Metadata name="Catalog.КорпоративныеСущности" id="612613e5-b3ae-4ae2-a74e-3fb32b8f6551" configVersion="3c5730ae4f5322409743f4f6cebf392300000000">
 			<Metadata name="Catalog.КорпоративныеСущности.Attribute.ПоглощенаСущностью" id="32a5c6f0-fb62-4943-915c-991ef619d302"/>
 			<Metadata name="Catalog.КорпоративныеСущности.Attribute.СтатусРегистрации" id="47f2c36f-1d08-4847-b480-283fc0e88209"/>
 			<Metadata name="Catalog.КорпоративныеСущности.Attribute.ТипСущности" id="638edecd-0dc7-4833-a04c-1183171b57e2"/>
@@ -21,7 +21,7 @@
 			<Metadata name="Catalog.КорпоративныеСущности.Attribute.ЭкземплярСоздатель" id="b62ef970-2e97-40a4-ad3e-77f42b064d29"/>
 			<Metadata name="Catalog.КорпоративныеСущности.Attribute.НомерПоследнегоСобытия" id="ce02071e-dc71-4a9e-beb2-26c4fa89c88b"/>
 		</Metadata>
-		<Metadata name="Catalog.ЛокальныеОбъекты" id="21a52ce9-7fe2-497d-b674-d8182b972d80" configVersion="c57837faedd8b142a70955e1dd827e0700000000">
+		<Metadata name="Catalog.ЛокальныеОбъекты" id="21a52ce9-7fe2-497d-b674-d8182b972d80" configVersion="6f957f867bbd9048a51f414ac86f6ec300000000">
 			<Metadata name="Catalog.ЛокальныеОбъекты.Attribute.ТипВнешнегоОбъекта" id="52209e82-73eb-4442-b524-065e6247270d"/>
 			<Metadata name="Catalog.ЛокальныеОбъекты.Attribute.ЭкземплярСистемы" id="645ff893-1f6e-47b8-9045-6269bc10340a"/>
 			<Metadata name="Catalog.ЛокальныеОбъекты.Attribute.ЛокальныйИдентификатор" id="660f9c83-ca7d-48ec-a716-14cd9abe4bf9"/>
@@ -30,32 +30,44 @@
 			<Metadata name="Catalog.ЛокальныеОбъекты.Attribute.ДатаИзмененияСтатуса" id="c25da065-7f68-4a5a-83c7-0d60c4caeda4"/>
 			<Metadata name="Catalog.ЛокальныеОбъекты.Attribute.КорпоративнаяСущность" id="f6ef3084-d8bb-4815-91b2-223927fb7f2a"/>
 		</Metadata>
-		<Metadata name="Catalog.РолиВерсийВИзменениях" id="cafb9320-2206-41c4-9c58-337eca0c6e0c" configVersion="7824e4dbb0251d4a8af582b1ced9969200000000">
+		<Metadata name="Catalog.РолиВерсийВИзменениях" id="cafb9320-2206-41c4-9c58-337eca0c6e0c" configVersion="e6421ee04c9be148931f42b67e30f5a800000000">
 			<Metadata name="Catalog.РолиВерсийВИзменениях.Attribute.Описание" id="48b65abe-54cb-4bbe-84a7-ed4156d30088"/>
 			<Metadata name="Catalog.РолиВерсийВИзменениях.Attribute.Активна" id="9ab427a6-6378-462d-9050-df65f5e85f6d"/>
 		</Metadata>
-		<Metadata name="Catalog.ТипыСущностей" id="c15126d3-ee55-417d-912d-f9e4d7ea472f" configVersion="4baf4a2e1bea294190ec2886f5b3377600000000">
+		<Metadata name="Catalog.ТипыСущностей" id="c15126d3-ee55-417d-912d-f9e4d7ea472f" configVersion="5376a12a4368414fbb517ee016e77b3a00000000">
 			<Metadata name="Catalog.ТипыСущностей.Attribute.Описание" id="14960309-4668-4424-b6e6-96af514d5b7d"/>
 			<Metadata name="Catalog.ТипыСущностей.Attribute.МастерЭкземпляр" id="291e366e-67bb-4ded-91af-c60730e2d82b"/>
 			<Metadata name="Catalog.ТипыСущностей.Attribute.Активен" id="b6a46cb0-0259-4688-a9d4-7973f0045341"/>
 		</Metadata>
-		<Metadata name="Catalog.ЭкземплярыСистем" id="358fc8e7-cca0-4207-a1fb-6688ac73cff6" configVersion="17e448bc49ffc9419def50ad30b5562200000000">
+		<Metadata name="Catalog.ЭкземплярыСистем" id="358fc8e7-cca0-4207-a1fb-6688ac73cff6" configVersion="8afacadec23ee04bb05b3b2fa60cf22f00000000">
 			<Metadata name="Catalog.ЭкземплярыСистем.Attribute.URLВебхука" id="20ba7fca-f9fe-451b-91bb-23efdc3e3d83"/>
 			<Metadata name="Catalog.ЭкземплярыСистем.Attribute.КодЭкземпляра" id="27c9fa25-c0b8-41c4-ac5d-0e90844cb4a9"/>
 			<Metadata name="Catalog.ЭкземплярыСистем.Attribute.Активен" id="35283139-75c5-41cd-bd92-b604f55ca38b"/>
 			<Metadata name="Catalog.ЭкземплярыСистем.Attribute.ИнформационнаяСистема" id="f00e5931-51ef-48cd-9c7b-2351fc6cc9d8"/>
 		</Metadata>
-		<Metadata name="CommonModule.EOR_Outbox" id="465d8c19-a876-4026-9909-769857b374c9" configVersion="a74adaf2cd78854785051011385ff3aa00000000"/>
-		<Metadata name="CommonModule.EOR_ДоставкаOutbox" id="a48e9d1b-1ef4-4e83-92b4-76e0dce7b35a" configVersion="e2f0a64cfafc8c80e3dcc4700e2323f400000000"/>
-		<Metadata name="ScheduledJob.EOR_ДоставкаOutbox" id="c2d4f89a-67e1-4e23-bc15-5f7e9b3a6102" configVersion="f3b6a91d8c2e4f70a5d1c9b8e7f6043200000000"/>
-		<Metadata name="CommonModule.EOR_Безопасность" id="dab2916d-bc21-4c11-aedd-eddcc357c217" configVersion="a0260a8272914844b54675cf3a6f9dba00000000"/>
-		<Metadata name="CommonModule.EOR_Валидация" id="b44168e5-9368-49c1-8c39-840548bb7e14" configVersion="95a87527a50f8148aaba40b4e234b8b400000000"/>
-		<Metadata name="CommonModule.EOR_Идемпотентность" id="f3b9ff25-08e3-485c-8420-efd696adc710" configVersion="537bf27f2f0a8948a3cc6c0a83ecfa1000000000"/>
-		<Metadata name="CommonModule.EOR_ИсторияИАудит" id="fe4a06b6-a11b-41e0-818f-75e41c65a0ad" configVersion="4dbde2eb181aee41bc8ea9117285858d00000000"/>
-		<Metadata name="CommonModule.EOR_ТранзакционноеЯдро" id="1caca816-b4c5-4d50-9730-4d201af2bd1d" configVersion="75a89512acae3e42be70e458afa400b600000000"/>
-		<Metadata name="CommonModule.EOR_УникальностьИБлокировки" id="80b8d016-28e8-4600-8b04-1a99c964fb01" configVersion="28ab482038d50649afbfbc28115582af00000000"/>
-		<Metadata name="Configuration.Конфигурация" id="8e69ed87-f37d-42be-958d-ff8cc6f22f08" configVersion="930a135add153147b8ec10bb1a7cfa2900000000"/>
-		<Metadata name="Document.ИзменениеСущностей" id="9f5bb5ce-b04f-4b51-9fc5-23b66f1374ba" configVersion="544d83ba0e14084caf6f5caedf363a0900000000">
+		<Metadata name="CommonModule.EOR_HTTPШлюз" id="8ffefef1-812e-4e35-a99e-0161bdbfd1f9" configVersion="eda6380edde8e5419aa4b8ee9fe52cca00000000"/>
+		<Metadata name="CommonModule.EOR_HTTPШлюз.Module" id="8ffefef1-812e-4e35-a99e-0161bdbfd1f9.0" configVersion="e700b2067f1c9743a90c725380c28c2e00000000"/>
+		<Metadata name="CommonModule.EOR_Outbox" id="465d8c19-a876-4026-9909-769857b374c9" configVersion="ccd749d630c8204988890d9ea942b33300000000"/>
+		<Metadata name="CommonModule.EOR_Outbox.Module" id="465d8c19-a876-4026-9909-769857b374c9.0" configVersion="3a654b8e4299ee4f8fa2feb75e0ae1b300000000"/>
+		<Metadata name="CommonModule.EOR_Безопасность" id="dab2916d-bc21-4c11-aedd-eddcc357c217" configVersion="77f3c84f3deeb24f9c4e0a4d95da47f200000000"/>
+		<Metadata name="CommonModule.EOR_Безопасность.Module" id="dab2916d-bc21-4c11-aedd-eddcc357c217.0" configVersion="0095dfb3f2e60e47a2483bd154592ddd00000000"/>
+		<Metadata name="CommonModule.EOR_Валидация" id="b44168e5-9368-49c1-8c39-840548bb7e14" configVersion="ca3849cf7a13b343b08ed9b2b0d29c7000000000"/>
+		<Metadata name="CommonModule.EOR_Валидация.Module" id="b44168e5-9368-49c1-8c39-840548bb7e14.0" configVersion="3b7588ba79cfe74b87f9e45347aeed2100000000"/>
+		<Metadata name="CommonModule.EOR_ДоставкаOutbox" id="a48e9d1b-1ef4-4e83-92b4-76e0dce7b35a" configVersion="cf7f6a86f813be469ee49d7402f5e48e00000000"/>
+		<Metadata name="CommonModule.EOR_ДоставкаOutbox.Module" id="a48e9d1b-1ef4-4e83-92b4-76e0dce7b35a.0" configVersion="4a63daeb7dc351438ccca631692ba48900000000"/>
+		<Metadata name="CommonModule.EOR_Идемпотентность" id="f3b9ff25-08e3-485c-8420-efd696adc710" configVersion="b9ae8d1115675b4ebdddeae2262eff1800000000"/>
+		<Metadata name="CommonModule.EOR_Идемпотентность.Module" id="f3b9ff25-08e3-485c-8420-efd696adc710.0" configVersion="07c36a4f28ee21448a6c3e713887e61d00000000"/>
+		<Metadata name="CommonModule.EOR_ИсторияИАудит" id="fe4a06b6-a11b-41e0-818f-75e41c65a0ad" configVersion="0e3df8e9cf0f2942b16262d73e10cce800000000"/>
+		<Metadata name="CommonModule.EOR_ИсторияИАудит.Module" id="fe4a06b6-a11b-41e0-818f-75e41c65a0ad.0" configVersion="de3af3280139d14aa51732f0f8df044b00000000"/>
+		<Metadata name="CommonModule.EOR_ТранзакционноеЯдро" id="1caca816-b4c5-4d50-9730-4d201af2bd1d" configVersion="316f5057b9d35a42988ccca9ede14aad00000000"/>
+		<Metadata name="CommonModule.EOR_ТранзакционноеЯдро.Module" id="1caca816-b4c5-4d50-9730-4d201af2bd1d.0" configVersion="ad1cf7c24a861c4183768be856a09a4a00000000"/>
+		<Metadata name="CommonModule.EOR_УникальностьИБлокировки" id="80b8d016-28e8-4600-8b04-1a99c964fb01" configVersion="c25c4a418ba76c4aa1baa4903cbc803f00000000"/>
+		<Metadata name="CommonModule.EOR_УникальностьИБлокировки.Module" id="80b8d016-28e8-4600-8b04-1a99c964fb01.0" configVersion="374ae9edb329a6468c750a078a8123ed00000000"/>
+		<Metadata name="Configuration.Конфигурация" id="8e69ed87-f37d-42be-958d-ff8cc6f22f08" configVersion="9bc3c0b6f0dbf847b66704ad0e9b33cb00000000"/>
+		<Metadata name="DataProcessor.УправлениеКлючамиАвторизации" id="f17e4a3b-3b4e-4d6e-9a11-2f5b7c8d9e10" configVersion="9b76cb48a3e1884591027c55d49221c100000000"/>
+		<Metadata name="DataProcessor.УправлениеКлючамиАвторизации.Form.Форма" id="f17e4a3b-3b4e-4d6e-9a11-2f5b7c8d9e14" configVersion="d58c9eacb3b2ff44a0b6aba47bf30e5600000000"/>
+		<Metadata name="DataProcessor.УправлениеКлючамиАвторизации.Form.Форма.Form" id="f17e4a3b-3b4e-4d6e-9a11-2f5b7c8d9e14.0" configVersion="040da25f332c24439e45f99f8d0a8c7400000000"/>
+		<Metadata name="Document.ИзменениеСущностей" id="9f5bb5ce-b04f-4b51-9fc5-23b66f1374ba" configVersion="779bae1e73e0b64ab78cafc229d1c63000000000">
 			<Metadata name="Document.ИзменениеСущностей.TabularSection.Версии.Attribute.ВерсияСущности" id="25c7d7e7-36fa-446e-948b-5f293da46c98"/>
 			<Metadata name="Document.ИзменениеСущностей.TabularSection.Версии.Attribute.КорпоративнаяСущность" id="3071f07c-bcf5-44d4-8b37-b710afa599a3"/>
 			<Metadata name="Document.ИзменениеСущностей.Attribute.ОписаниеИзменения" id="67db2b3d-d7e6-4c31-a75d-29963b9674f4"/>
@@ -66,40 +78,53 @@
 			<Metadata name="Document.ИзменениеСущностей.TabularSection.Версии" id="cc03cc62-83cc-4764-b29d-e3c4584662bd"/>
 			<Metadata name="Document.ИзменениеСущностей.Attribute.ДатаУтверждения" id="d6569015-b3b3-45b1-846f-ab33241b34cb"/>
 		</Metadata>
-		<Metadata name="Enum.СтатусыВерсииСущности" id="e9342473-4f78-4d5b-8bd8-62d18c8e4449" configVersion="53bd65af32edd04a8ea231c503c2509e00000000">
+		<Metadata name="Enum.СтатусыВерсииСущности" id="e9342473-4f78-4d5b-8bd8-62d18c8e4449" configVersion="bf7657a8cf56f04393aa4e4ba4582c7800000000">
 			<Metadata name="Enum.СтатусыВерсииСущности.EnumValue.Cancelled" id="085f4a80-fd1a-4526-b44e-bd151a66f750"/>
 			<Metadata name="Enum.СтатусыВерсииСущности.EnumValue.Draft" id="0f730639-f148-43da-a9db-d52d1226e5b3"/>
 			<Metadata name="Enum.СтатусыВерсииСущности.EnumValue.Superseded" id="8b036cef-2b77-49fc-a29b-ae9c0b78100c"/>
 			<Metadata name="Enum.СтатусыВерсииСущности.EnumValue.Active" id="99cb6946-678a-4092-8fee-0e4431e1d878"/>
 		</Metadata>
-		<Metadata name="Enum.СтатусыИзмененияСущностей" id="ef46ad95-662f-4246-9455-bfbdfd3849ba" configVersion="715a822805028749947aba4f505e926400000000">
+		<Metadata name="Enum.СтатусыИзмененияСущностей" id="ef46ad95-662f-4246-9455-bfbdfd3849ba" configVersion="8641beb8e29df845ad00d3a19089e20000000000">
 			<Metadata name="Enum.СтатусыИзмененияСущностей.EnumValue.Cancelled" id="297b98d2-25bc-4bbd-8e4b-7a677bfd6549"/>
 			<Metadata name="Enum.СтатусыИзмененияСущностей.EnumValue.Applied" id="86a687ea-3604-4901-b36c-0c359852f659"/>
 			<Metadata name="Enum.СтатусыИзмененияСущностей.EnumValue.Approved" id="8fb0e708-7c7a-42c1-b816-3cf473405232"/>
 			<Metadata name="Enum.СтатусыИзмененияСущностей.EnumValue.Draft" id="e6f2d017-bc24-429d-ab81-ed433a607c47"/>
 		</Metadata>
-		<Metadata name="Enum.СтатусыЛокальногоОбъекта" id="9a7265dc-c548-4db3-896b-61c51705944a" configVersion="625b1fcaded7f3478aa0a1dd3e0b866200000000">
+		<Metadata name="Enum.СтатусыЛокальногоОбъекта" id="9a7265dc-c548-4db3-896b-61c51705944a" configVersion="f36a978d0379184c8638832cb69357e900000000">
 			<Metadata name="Enum.СтатусыЛокальногоОбъекта.EnumValue.Linked" id="3c210748-090f-49ae-afe5-a91d6b42771e"/>
 			<Metadata name="Enum.СтатусыЛокальногоОбъекта.EnumValue.Blocked" id="480ee65b-0e52-4bb8-acb5-828b61afbcbb"/>
 			<Metadata name="Enum.СтатусыЛокальногоОбъекта.EnumValue.Unlinked" id="bb99da5f-3c77-404c-a58a-ea83649ea6f7"/>
 		</Metadata>
-		<Metadata name="Enum.СтатусыОбработкиЗапросов" id="5b5f1839-a6ad-4504-ae5d-58ed1106620b" configVersion="f3204c5a2ee4984bbd3cc5a750162da800000000">
+		<Metadata name="Enum.СтатусыОбработкиЗапросов" id="5b5f1839-a6ad-4504-ae5d-58ed1106620b" configVersion="fde7e4ef9b14d74a92513dd8a028a89800000000">
 			<Metadata name="Enum.СтатусыОбработкиЗапросов.EnumValue.Failed" id="4974dbe6-77fb-451c-a898-cf6705fdcdb8"/>
 			<Metadata name="Enum.СтатусыОбработкиЗапросов.EnumValue.Completed" id="b5d85a54-f2a5-45f9-bcd9-7df2bf93e341"/>
 			<Metadata name="Enum.СтатусыОбработкиЗапросов.EnumValue.Processing" id="e76e568a-0d13-42d9-ba97-3d726ebe9405"/>
 		</Metadata>
-		<Metadata name="Enum.СтатусыРегистрацииСущности" id="f44863d7-6806-4fdb-9064-bd7910ce051b" configVersion="869be0b07ab3d04e94cf7426dbcc600e00000000">
+		<Metadata name="Enum.СтатусыРегистрацииСущности" id="f44863d7-6806-4fdb-9064-bd7910ce051b" configVersion="a4ced7f47e0ba644983f4176300918f200000000">
 			<Metadata name="Enum.СтатусыРегистрацииСущности.EnumValue.Merged" id="50422900-9c11-4e5b-a319-99580f6a4ef5"/>
 			<Metadata name="Enum.СтатусыРегистрацииСущности.EnumValue.Archived" id="9ab4ae0d-8e34-4649-a87e-7c4c61b8ec6b"/>
 			<Metadata name="Enum.СтатусыРегистрацииСущности.EnumValue.Active" id="e018802d-e9b8-4c38-b839-32d302892e4b"/>
 		</Metadata>
-		<Metadata name="Enum.СтатусыСообщенийOutbox" id="b3c82858-9ad5-4af2-b315-551114671984" configVersion="d11b07580b66e94188ba2a7e126a90d100000000">
+		<Metadata name="Enum.СтатусыСообщенийOutbox" id="b3c82858-9ad5-4af2-b315-551114671984" configVersion="b8d66c26800009438d6d32f29acfd31a00000000">
 			<Metadata name="Enum.СтатусыСообщенийOutbox.EnumValue.Pending" id="13e3f9be-6ae3-44bd-968a-fb3a45b9f678"/>
 			<Metadata name="Enum.СтатусыСообщенийOutbox.EnumValue.Sent" id="2b9463b0-dfdd-4ea5-bddc-5b2c60ae889f"/>
 			<Metadata name="Enum.СтатусыСообщенийOutbox.EnumValue.Processing" id="3200f8e8-1234-401f-822f-9682b167c78b"/>
 			<Metadata name="Enum.СтатусыСообщенийOutbox.EnumValue.Failed" id="666fa15d-0c79-4f29-8ff9-80e2a0a21b6a"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ДоставкиИсходящихСообщений" id="d73c8c58-0fc9-486a-be9a-c9504b1ead74" configVersion="f3aa8d21606e63459db1270d601c6fdf00000000">
+		<Metadata name="HTTPService.EOR_API" id="e0e27893-2f3a-4084-b32b-f1a150f0843a" configVersion="a64066f1b133c74188763f765c7e3f3a00000000">
+			<Metadata name="HTTPService.EOR_API.URLTemplate.CreateRevision.Method.CreateRevision" id="1e79d459-d82b-4889-ba8e-c5974634aa4b"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.RegisterEntity.Method.RegisterEntity" id="2ff2df86-8b7f-43b2-a4a9-48474ff53013"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.RegisterEntity" id="32c9910c-42ab-4d4f-a931-2d3ab07c7058"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.LinkSourceObject.Method.LinkSourceObject" id="4bb0f1f7-6942-47bb-b22e-174c2ab9bbea"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.ApplyChange" id="94542a6f-0ddd-4b6d-a6b7-80e29d0445f4"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.ChangeRevisionStatus.Method.ChangeRevisionStatus" id="9ed5595d-fcc6-407d-88c0-02c5dbbb2c47"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.ChangeRevisionStatus" id="b3321df2-39c0-420f-a2b4-d5233fe10930"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.CreateRevision" id="c20dab87-5415-4811-90ff-5cdae5c7681e"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.ApplyChange.Method.ApplyChange" id="d2c5303c-4615-4272-b604-2f51f02fe754"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.LinkSourceObject" id="ef22cbca-4355-4ce2-977f-96e4a192cb47"/>
+		</Metadata>
+		<Metadata name="HTTPService.EOR_API.Module" id="e0e27893-2f3a-4084-b32b-f1a150f0843a.0" configVersion="abf1278d43762449b91992772722057f00000000"/>
+		<Metadata name="InformationRegister.ДоставкиИсходящихСообщений" id="d73c8c58-0fc9-486a-be9a-c9504b1ead74" configVersion="37c9074a6d7d3c45b9b6362a45b422ca00000000">
 			<Metadata name="InformationRegister.ДоставкиИсходящихСообщений.Resource.КоличествоПопыток" id="1d8d7ea6-1348-4542-879d-6f7ab4eee9e6"/>
 			<Metadata name="InformationRegister.ДоставкиИсходящихСообщений.Resource.ВремяБлокировкиДо" id="1f7f17de-36eb-4a82-a4f9-d454c2007334"/>
 			<Metadata name="InformationRegister.ДоставкиИсходящихСообщений.Resource.ВремяСледующейПопытки" id="46b73cc2-928a-4700-aa3b-9c17b0bbd326"/>
@@ -111,7 +136,7 @@
 			<Metadata name="InformationRegister.ДоставкиИсходящихСообщений.Resource.Статус" id="b478f1f4-0098-47c2-9b65-b5be4f085f29"/>
 			<Metadata name="InformationRegister.ДоставкиИсходящихСообщений.Resource.ИдентификаторОбработчика" id="be159cca-5a10-4048-aeaa-4134e5d4089a"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ЖурналИдемпотентностиЗапросов" id="4960b673-873c-4cc8-886a-09eaa65e9d45" configVersion="571d2149747b034dad77b9138970833300000000">
+		<Metadata name="InformationRegister.ЖурналИдемпотентностиЗапросов" id="4960b673-873c-4cc8-886a-09eaa65e9d45" configVersion="4fdc3fc2730cb24d9317efe87dca9eb100000000">
 			<Metadata name="InformationRegister.ЖурналИдемпотентностиЗапросов.Resource.СтатусОбработки" id="2ed7c9df-5789-43c0-a207-9048193dccc2"/>
 			<Metadata name="InformationRegister.ЖурналИдемпотентностиЗапросов.Resource.КодОперации" id="3946d075-c471-4a0a-b587-17c7049af944"/>
 			<Metadata name="InformationRegister.ЖурналИдемпотентностиЗапросов.Resource.ХешЗапроса" id="40d220e8-4a22-430a-a665-19f14f850486"/>
@@ -124,7 +149,7 @@
 			<Metadata name="InformationRegister.ЖурналИдемпотентностиЗапросов.Resource.КорпоративнаяСущность" id="d5430319-409a-449a-aaa4-f0a1c0df75d3"/>
 			<Metadata name="InformationRegister.ЖурналИдемпотентностиЗапросов.Resource.ДатаСоздания" id="fb15cf0e-4692-432d-9a7e-4ef11621e736"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ИсторияВерсийСущностей" id="b40d0790-33ab-47d0-86b5-3b68e643911f" configVersion="e2eabef5219fde4586da386c44cbe2c600000000">
+		<Metadata name="InformationRegister.ИсторияВерсийСущностей" id="b40d0790-33ab-47d0-86b5-3b68e643911f" configVersion="d84d35ca239ba048a92edede8a7c5ae500000000">
 			<Metadata name="InformationRegister.ИсторияВерсийСущностей.Resource.CorrelationId" id="31e36128-59f8-4288-a76e-b2a561a5cf56"/>
 			<Metadata name="InformationRegister.ИсторияВерсийСущностей.Dimension.НомерВерсииИстории" id="3561e434-5a31-4cf8-85bd-effd85c2992b"/>
 			<Metadata name="InformationRegister.ИсторияВерсийСущностей.Dimension.ВерсияСущности" id="3ab07c28-66e4-4976-8442-769dd7c9a760"/>
@@ -133,7 +158,7 @@
 			<Metadata name="InformationRegister.ИсторияВерсийСущностей.Resource.СнимокДанныхJSON" id="f2545ebb-39a0-43a8-8577-865eefe8d8e4"/>
 			<Metadata name="InformationRegister.ИсторияВерсийСущностей.Resource.ПользовательИБ" id="f8d32742-4b51-4dad-be42-79663339214b"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов" id="27bd2e61-dd78-4fc2-b5ee-00343878db41" configVersion="8dbf00f43f7d01469c15c88fcb40dedc00000000">
+		<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов" id="27bd2e61-dd78-4fc2-b5ee-00343878db41" configVersion="510608ab87de0847878b5de5b7534dfd00000000">
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Dimension.ЛокальныйОбъект" id="4d8872aa-01b1-4957-a1ad-3f769a1017be"/>
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Resource.СнимокДанныхJSON" id="5181c647-aca2-48aa-86ee-b3dad1eec446"/>
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Resource.ПользовательИБ" id="5d03ac4e-0b9a-44f3-8c4b-1dcad162f665"/>
@@ -142,18 +167,18 @@
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Resource.CorrelationId" id="d0db4e99-34c8-4ba3-b425-83786b77045a"/>
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Dimension.НомерВерсииИстории" id="f211423a-c908-4bf0-916e-f6dd3164bb65"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ИсторияСтатусовРегистрации" id="01e509bd-659d-4527-87fd-5deec8577bab" configVersion="d3c18911784a484d9b41c83e8ae9514e00000000">
+		<Metadata name="InformationRegister.ИсторияСтатусовРегистрации" id="01e509bd-659d-4527-87fd-5deec8577bab" configVersion="ed741492f0330549a9f990d749faedfd00000000">
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.ПользовательИБ" id="67548ae6-249f-422d-a7f5-e20884a78a2f"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.ЭкземплярИнициатор" id="6f298fa8-0d25-4d98-a893-3787aaf914a4"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.ПричинаИзменения" id="6f5c2d86-8d1e-40d8-8168-fe0b772853c6"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Dimension.КорпоративнаяСущность" id="b1499f55-8a9d-4991-8509-c62c2cc67713"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Dimension.НомерСобытия" id="b8d81415-5487-4421-8e5c-52e32518dd60"/>
-			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.CorrelationId" id="e430025f-d8f0-465d-a565-173fc997b1ab"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.СнимокДанныхJSON" id="c123fd76-00b3-42e7-907c-6ac394c911eb"/>
+			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.CorrelationId" id="e430025f-d8f0-465d-a565-173fc997b1ab"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.НовыйСтатус" id="ebb3f609-e9be-4238-a3ae-dffbbffdc267"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.СтарыйСтатус" id="fdd37734-8845-4b79-9f96-dce284830230"/>
 		</Metadata>
-		<Metadata name="InformationRegister.КлючиАвторизацииСистем" id="a23cf5c3-b559-4f5c-9f17-befa36965471" configVersion="2b9755743d574547abf5843dd6e3ae5500000000">
+		<Metadata name="InformationRegister.КлючиАвторизацииСистем" id="a23cf5c3-b559-4f5c-9f17-befa36965471" configVersion="8c1258dc2d756c48b1f289135bc3ade200000000">
 			<Metadata name="InformationRegister.КлючиАвторизацииСистем.Resource.ЭкземплярСистемы" id="00b0ac58-2203-4f06-8c05-63dd2025a966"/>
 			<Metadata name="InformationRegister.КлючиАвторизацииСистем.Resource.ДатаДействияС" id="0531e696-a33f-44c9-9c39-81f01deec2b3"/>
 			<Metadata name="InformationRegister.КлючиАвторизацииСистем.Resource.Отозван" id="17117eb4-c0ee-4559-80e5-7cd7dcad94a9"/>
@@ -164,34 +189,34 @@
 			<Metadata name="InformationRegister.КлючиАвторизацииСистем.Dimension.ХешКлюча" id="be41037b-dc58-4518-90ad-5a8d3fc6dff1"/>
 			<Metadata name="InformationRegister.КлючиАвторизацииСистем.Resource.ДатаСоздания" id="d5e732d9-139e-4ff0-ac24-fd15e2de1309"/>
 		</Metadata>
-		<Metadata name="InformationRegister.КлючиУникальностиВерсий" id="f203b1ae-da1f-4c6f-90a6-202092cefb83" configVersion="aa2ed63e42c9004a8875f2119118b50c00000000">
+		<Metadata name="InformationRegister.КлючиУникальностиВерсий" id="f203b1ae-da1f-4c6f-90a6-202092cefb83" configVersion="a58c7eea5822d1428035d5978172748a00000000">
 			<Metadata name="InformationRegister.КлючиУникальностиВерсий.Dimension.КодВерсии" id="49d23a7e-c84a-4f13-b158-48380e45fa0d"/>
 			<Metadata name="InformationRegister.КлючиУникальностиВерсий.Resource.ВерсияСущности" id="7a25e78c-1c71-4719-89ef-cae76c99a6a9"/>
 			<Metadata name="InformationRegister.КлючиУникальностиВерсий.Dimension.КорпоративнаяСущность" id="a1085958-7d5f-48e0-9e26-daa3669882e1"/>
 		</Metadata>
-		<Metadata name="InformationRegister.КлючиУникальностиЛокальныхОбъектов" id="a37667f2-059d-4aae-b699-374c8a1bc0d5" configVersion="37624e0145cbdd4da95dc81243c5c6b300000000">
+		<Metadata name="InformationRegister.КлючиУникальностиЛокальныхОбъектов" id="a37667f2-059d-4aae-b699-374c8a1bc0d5" configVersion="e19459627b759c48ab3aee6ba95c4c6000000000">
 			<Metadata name="InformationRegister.КлючиУникальностиЛокальныхОбъектов.Dimension.ЭкземплярСистемы" id="0af59531-0926-40c2-9a0e-03dda3ac430d"/>
 			<Metadata name="InformationRegister.КлючиУникальностиЛокальныхОбъектов.Resource.ЛокальныйОбъект" id="0e454aa0-add6-4471-a5e2-3bf53fae06e3"/>
 			<Metadata name="InformationRegister.КлючиУникальностиЛокальныхОбъектов.Dimension.ТипВнешнегоОбъекта" id="6ecec7d7-a821-4bee-8e3a-b6804f47f250"/>
 			<Metadata name="InformationRegister.КлючиУникальностиЛокальныхОбъектов.Dimension.ЛокальныйИдентификатор" id="ee519245-f8b2-4d8c-bd5a-857c78abb522"/>
 		</Metadata>
-		<Metadata name="InformationRegister.КлючиУникальностиСообщенийOutbox" id="5209f2fb-ca35-4215-a32c-ecc1e15e30b0" configVersion="b2114f5c10baee418c1e01eab02d310c00000000">
+		<Metadata name="InformationRegister.КлючиУникальностиСообщенийOutbox" id="5209f2fb-ca35-4215-a32c-ecc1e15e30b0" configVersion="b5767bf696a74e46aff70b027145c23500000000">
 			<Metadata name="InformationRegister.КлючиУникальностиСообщенийOutbox.Dimension.ИдентификаторСообщения" id="5a001fb8-5037-4f77-bc49-543c7d2044f4"/>
 			<Metadata name="InformationRegister.КлючиУникальностиСообщенийOutbox.Resource.НомерПоследовательности" id="baedecb8-849b-419c-ad20-67ea80fcfd84"/>
 			<Metadata name="InformationRegister.КлючиУникальностиСообщенийOutbox.Resource.КорпоративнаяСущность" id="f62b22f2-4441-4c71-aacc-67b169159fe6"/>
 		</Metadata>
-		<Metadata name="InformationRegister.КлючиУникальностиЭкземпляров" id="2f770641-63db-4be4-8767-79c5b1e627a7" configVersion="a6f9a90b4fa6b345ab2e7cb96bd6ee3600000000">
+		<Metadata name="InformationRegister.КлючиУникальностиЭкземпляров" id="2f770641-63db-4be4-8767-79c5b1e627a7" configVersion="8d82d49ef895d64bb1f606669bc7de0000000000">
 			<Metadata name="InformationRegister.КлючиУникальностиЭкземпляров.Dimension.КодЭкземпляра" id="46e3bae9-8684-473d-a99b-dde2697c9a74"/>
 			<Metadata name="InformationRegister.КлючиУникальностиЭкземпляров.Dimension.ИнформационнаяСистема" id="4bcb45bf-b657-4184-bbc9-7c62ed32030e"/>
 			<Metadata name="InformationRegister.КлючиУникальностиЭкземпляров.Resource.ЭкземплярСистемы" id="777171d5-717c-40c8-b36e-438f64da168b"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ОчередьДоставкиOutbox" id="0800e27d-586b-425f-b7ff-15771161b020" configVersion="51798d692292834d88f5cefdcbc1061200000000">
+		<Metadata name="InformationRegister.ОчередьДоставкиOutbox" id="0800e27d-586b-425f-b7ff-15771161b020" configVersion="11b80c7ac4a113499c2fea413f66a56100000000">
 			<Metadata name="InformationRegister.ОчередьДоставкиOutbox.Dimension.ПолучательЭкземпляр" id="28fd8c4c-eabf-4589-957a-78b2da020669"/>
 			<Metadata name="InformationRegister.ОчередьДоставкиOutbox.Dimension.ВремяСледующейПопытки" id="60687071-060d-434c-9580-8e60ca6a59d9"/>
 			<Metadata name="InformationRegister.ОчередьДоставкиOutbox.Dimension.Статус" id="6d13f442-a1be-452b-8d3a-b8bc1420a888"/>
 			<Metadata name="InformationRegister.ОчередьДоставкиOutbox.Dimension.ИдентификаторСообщения" id="ef078a96-fd15-4ca2-b71c-dc130a013efb"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ОчередьИсходящихСообщений" id="ece931f7-5490-4ef6-8b0b-4846cce7d3c7" configVersion="7e300f1c0d0a984ea795621c2ddb150a00000000">
+		<Metadata name="InformationRegister.ОчередьИсходящихСообщений" id="ece931f7-5490-4ef6-8b0b-4846cce7d3c7" configVersion="0791418ac1f95e4489a62106854bb7e900000000">
 			<Metadata name="InformationRegister.ОчередьИсходящихСообщений.Resource.ИдентификаторСообщения" id="091070a5-cf75-4c88-8562-a0bfad5dcd40"/>
 			<Metadata name="InformationRegister.ОчередьИсходящихСообщений.Resource.Payload" id="10b3d898-c225-40c0-b27c-342c735d1d12"/>
 			<Metadata name="InformationRegister.ОчередьИсходящихСообщений.Dimension.КорпоративнаяСущность" id="1197b1be-8fb1-4dc4-8b04-6f1ab05b9b72"/>
@@ -202,37 +227,19 @@
 			<Metadata name="InformationRegister.ОчередьИсходящихСообщений.Resource.CorrelationId" id="edad042d-6fa3-4291-9d82-3e8888599408"/>
 			<Metadata name="InformationRegister.ОчередьИсходящихСообщений.Resource.ВерсияСхемы" id="f949bde5-beda-4b28-a065-a017ba4e9340"/>
 		</Metadata>
-		<Metadata name="Language.Русский" id="aee128da-afdc-4673-83c1-540d3241278e" configVersion="601b130ac2be964bb191e4abb267881200000000"/>
-		<Metadata name="Role.АдминистраторEOR" id="d146dfc2-35e3-4a7e-a35f-be11ce9e346b" configVersion="297ae62f090e874897f013050386057d00000000"/>
-		<Metadata name="Role.АдминистраторEOR.Rights" id="d146dfc2-35e3-4a7e-a35f-be11ce9e346b.0" configVersion="afef6f3a51de474384735837837e553e00000000"/>
-		<Metadata name="Role.ИнтеграционныйШлюзAPI" id="f2272519-29fb-497f-8343-0ad2cad59f93" configVersion="2596ec6380bf5847961c4ea4d79082fe00000000"/>
-		<Metadata name="Role.ИнтеграционныйШлюзAPI.Rights" id="f2272519-29fb-497f-8343-0ad2cad59f93.0" configVersion="8decbfc83caa974e927e7665f1bb9fcb00000000"/>
-		<Metadata name="Role.ОператорНСИ" id="6591277f-27c5-4bb1-8bbe-fdf92b787a9b" configVersion="5579382cab90394bbc42db975d041b3c00000000"/>
-		<Metadata name="Role.ОператорНСИ.Rights" id="6591277f-27c5-4bb1-8bbe-fdf92b787a9b.0" configVersion="f80843ca2bcbdd469de71c6f8d4049aa00000000"/>
-		<Metadata name="Role.ПолныеПрава" id="436573c8-0dd5-4c0c-b956-1e31695e4737" configVersion="993f5c13486d8a41860ff791280ce46000000000"/>
-		<Metadata name="Role.ПолныеПрава.Rights" id="436573c8-0dd5-4c0c-b956-1e31695e4737.0" configVersion="cb87dcce4df7b04ba239d90ffbe0a7ce00000000"/>
-		<Metadata name="Subsystem.АудитИИстория" id="5a9e3765-d2a6-4ec9-b94c-6b0b7b77730c" configVersion="153dd40b39ec534db575c73838cba29f00000000"/>
-		<Metadata name="Subsystem.ИнтеграцияИОчереди" id="79cf10d1-f530-4b25-944c-830871ab4100" configVersion="b4c5f6c2a8070340920f423a903c504f00000000"/>
-		<Metadata name="Subsystem.НормативноСправочнаяИнформация" id="9141fb19-062e-4cd7-8873-cb5b484bb732" configVersion="f1b619e5b07abc4cadc6720f017683fb00000000"/>
-		<Metadata name="Subsystem.РеестрОбъектов" id="1a823afe-5397-42f3-a0ef-51bf0e738aa1" configVersion="786e109b2d620f4ab849ff08e146321d00000000"/>
-	
-		<Metadata name="CommonModule.EOR_HTTPШлюз" id="8ffefef1-812e-4e35-a99e-0161bdbfd1f9" configVersion="949aca34cc80c64e8705df09a83c963000000000"/>
-		<Metadata name="CommonModule.EOR_HTTPШлюз.Module" id="8ffefef1-812e-4e35-a99e-0161bdbfd1f9.0" configVersion="83d3b47d1fc0284191f8ac782b42c7e000000000"/>
-		<Metadata name="HTTPService.EOR_API" id="e0e27893-2f3a-4084-b32b-f1a150f0843a" configVersion="696101459af3554f84419e5be479fefe00000000">
-			<Metadata name="HTTPService.EOR_API.URLTemplate.CreateRevision.Method.CreateRevision" id="1e79d459-d82b-4889-ba8e-c5974634aa4b"/>
-			<Metadata name="HTTPService.EOR_API.URLTemplate.RegisterEntity.Method.RegisterEntity" id="2ff2df86-8b7f-43b2-a4a9-48474ff53013"/>
-			<Metadata name="HTTPService.EOR_API.URLTemplate.RegisterEntity" id="32c9910c-42ab-4d4f-a931-2d3ab07c7058"/>
-			<Metadata name="HTTPService.EOR_API.URLTemplate.LinkSourceObject.Method.LinkSourceObject" id="4bb0f1f7-6942-47bb-b22e-174c2ab9bbea"/>
-			<Metadata name="HTTPService.EOR_API.URLTemplate.ApplyChange" id="94542a6f-0ddd-4b6d-a6b7-80e29d0445f4"/>
-			<Metadata name="HTTPService.EOR_API.URLTemplate.ChangeRevisionStatus.Method.ChangeRevisionStatus" id="9ed5595d-fcc6-407d-88c0-02c5dbbb2c47"/>
-			<Metadata name="HTTPService.EOR_API.URLTemplate.ChangeRevisionStatus" id="b3321df2-39c0-420f-a2b4-d5233fe10930"/>
-			<Metadata name="HTTPService.EOR_API.URLTemplate.CreateRevision" id="c20dab87-5415-4811-90ff-5cdae5c7681e"/>
-			<Metadata name="HTTPService.EOR_API.URLTemplate.ApplyChange.Method.ApplyChange" id="d2c5303c-4615-4272-b604-2f51f02fe754"/>
-			<Metadata name="HTTPService.EOR_API.URLTemplate.LinkSourceObject" id="ef22cbca-4355-4ce2-977f-96e4a192cb47"/>
-		</Metadata>
-		<Metadata name="HTTPService.EOR_API.Module" id="e0e27893-2f3a-4084-b32b-f1a150f0843a.0" configVersion="ce73e1cd4c77e04789141958e1003ad700000000"/>
-			<Metadata name="DataProcessor.УправлениеКлючамиАвторизации" id="f17e4a3b-3b4e-4d6e-9a11-2f5b7c8d9e10">
-			<Metadata name="ExternalDataProcessor.УправлениеКлючамиАвторизации.Form.Форма" id="f17e4a3b-3b4e-4d6e-9a11-2f5b7c8d9e14"/>
-		</Metadata>
-		</ConfigVersions>
+		<Metadata name="Language.Русский" id="aee128da-afdc-4673-83c1-540d3241278e" configVersion="c37c2e42bf0d644bb88f8183fb7884c500000000"/>
+		<Metadata name="Role.АдминистраторEOR" id="d146dfc2-35e3-4a7e-a35f-be11ce9e346b" configVersion="a2d0392f10577749a59000d11f24f2b200000000"/>
+		<Metadata name="Role.АдминистраторEOR.Rights" id="d146dfc2-35e3-4a7e-a35f-be11ce9e346b.0" configVersion="ab36f88f4cb70941bc0aee4e5654c3f700000000"/>
+		<Metadata name="Role.ИнтеграционныйШлюзAPI" id="f2272519-29fb-497f-8343-0ad2cad59f93" configVersion="7ad28fdabe11ba46b228d77a25edff9e00000000"/>
+		<Metadata name="Role.ИнтеграционныйШлюзAPI.Rights" id="f2272519-29fb-497f-8343-0ad2cad59f93.0" configVersion="37e2a1a78f531d409b1ca7dba13888e200000000"/>
+		<Metadata name="Role.ОператорНСИ" id="6591277f-27c5-4bb1-8bbe-fdf92b787a9b" configVersion="23a081a7e59ada4c8e805318c27c754d00000000"/>
+		<Metadata name="Role.ОператорНСИ.Rights" id="6591277f-27c5-4bb1-8bbe-fdf92b787a9b.0" configVersion="c53c87d2cb1ac541bc7e18c81698246700000000"/>
+		<Metadata name="Role.ПолныеПрава" id="436573c8-0dd5-4c0c-b956-1e31695e4737" configVersion="458849c9d8a7f34b9394f7f10774673f00000000"/>
+		<Metadata name="Role.ПолныеПрава.Rights" id="436573c8-0dd5-4c0c-b956-1e31695e4737.0" configVersion="d228d9c0a7b88d4aac4d6ee270ebde1500000000"/>
+		<Metadata name="ScheduledJob.EOR_ДоставкаOutbox" id="c2d4f89a-67e1-4e23-bc15-5f7e9b3a6102" configVersion="5c81e34e12574e439ced4cbd6aa3277f00000000"/>
+		<Metadata name="Subsystem.АудитИИстория" id="5a9e3765-d2a6-4ec9-b94c-6b0b7b77730c" configVersion="0cbc30f2f8e44d498b402a419976b71e00000000"/>
+		<Metadata name="Subsystem.ИнтеграцияИОчереди" id="79cf10d1-f530-4b25-944c-830871ab4100" configVersion="a640a5133584534992f119f12f77a40c00000000"/>
+		<Metadata name="Subsystem.НормативноСправочнаяИнформация" id="9141fb19-062e-4cd7-8873-cb5b484bb732" configVersion="bef788f1a0bf504dacc4581203f0aa0a00000000"/>
+		<Metadata name="Subsystem.РеестрОбъектов" id="1a823afe-5397-42f3-a0ef-51bf0e738aa1" configVersion="fea9378b11451b4bbcc9be2185b89dc500000000"/>
+	</ConfigVersions>
 </ConfigDumpInfo>

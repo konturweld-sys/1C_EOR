@@ -263,6 +263,7 @@
 			<CommonModule>EOR_ТранзакционноеЯдро</CommonModule>
 			<CommonModule>EOR_HTTPШлюз</CommonModule>
 			<HTTPService>EOR_API</HTTPService>
+			<ScheduledJob>EOR_ДоставкаOutbox</ScheduledJob>
 			<Catalog>ИнформационныеСистемы</Catalog>
 			<Catalog>ЭкземплярыСистем</Catalog>
 			<Catalog>ТипыСущностей</Catalog>
@@ -290,7 +291,6 @@
 			<InformationRegister>ИсторияСтатусовРегистрации</InformationRegister>
 			<InformationRegister>ИсторияВерсийСущностей</InformationRegister>
 			<InformationRegister>ИсторияЛокальныхОбъектов</InformationRegister>
-					<ScheduledJob>EOR_ДоставкаOutbox</ScheduledJob>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
