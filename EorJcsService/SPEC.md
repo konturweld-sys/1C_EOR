@@ -37,8 +37,9 @@ A local HTTP service validates JSON, canonicalizes it according to RFC 8785, and
 - Program directory read/execute; log directory Modify.
 
 ## Acceptance still required
-- All 24 RFC 8785 Appendix B numeric vectors and RFC sections 3.2.2–3.2.4.
-- Invalid UTF-8, duplicate keys, unpaired surrogates, invalid numbers, depth limits.
+- Automated unit coverage now includes all 24 valid RFC 8785 Appendix B numeric samples; execution on the developer workstation is pending.
+- Automated coverage includes Unicode property ordering and string escaping, invalid UTF-8, duplicate keys (including escaped-equivalent names), unpaired surrogates, invalid JSON numbers, comments, and trailing commas.
+- Additional verification remains required for RFC sections 3.2.2–3.2.4, depth limits, and broader Unicode edge cases.
 - Real Kestrel body-size and slow-body tests.
 - Windows Service installation, restart, and SCM recovery tests.
 - 1C outage integration: service unavailable must not create an idempotency row.
