@@ -167,6 +167,7 @@ static bool IsJsonContentType(string? value)
 
 static string ErrorMessage(string code) => code switch
 {
+    "EMPTY_PAYLOAD" => "The request body is empty.",
     "INVALID_UNICODE" => "The request contains invalid Unicode data.",
     "DUPLICATE_PROPERTY" => "The JSON object contains a duplicate property name.",
     _ => "The request body is not valid JSON for RFC 8785 canonicalization."
@@ -189,10 +190,28 @@ public interface IAuditLogger
     void Write(AuditRecord record);
 }
 
-public sealed class SafeAuditLogger(JcsOptions options) : IAuditLogger
+public sealed class SafeAuditLogger : IAuditLogger
 {
+    private readonly JcsOptions options;
     private readonly object gate = new();
     private bool healthy = true;
+
+    public SafeAuditLogger(JcsOptions options)
+    {
+        this.options = options;
+        try
+        {
+            Directory.CreateDirectory(options.LogDirectory);
+            var probe = Path.Combine(options.LogDirectory, ".write-test-" + Guid.NewGuid().ToString("N"));
+            using (File.Create(probe)) { }
+            File.Delete(probe);
+        }
+        catch
+        {
+            healthy = false;
+        }
+    }
+
     public bool IsHealthy { get { lock (gate) return healthy; } }
 
     public void Write(AuditRecord record)
