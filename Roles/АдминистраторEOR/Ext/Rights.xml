@@ -449,4 +449,5 @@
 		</right>
 	</object>
 <object><name>DataProcessor.УправлениеСущностямиEOR</name><right><name>Use</name><value>true</value></right></object>
+<object><name>DataProcessor.РабочееМестоРеестраEOR</name><right><name>Use</name><value>true</value></right></object>
 </Rights>
