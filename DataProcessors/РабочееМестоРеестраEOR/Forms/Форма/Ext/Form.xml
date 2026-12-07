@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Реестр объектов EOR</v8:content></v8:item></Title><Width>180</Width><Height>100</Height><AutoTitle>false</AutoTitle>
+<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"><Autofill>false</Autofill></AutoCommandBar>
+<Events><Event name="OnCreateAtServer">ПриСозданииНаСервере</Event></Events>
+<ChildItems>
+<UsualGroup name="ГруппаПоиска" id="1"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Поиск в реестре</v8:content></v8:item></Title><Group>Vertical</Group><Behavior>Usual</Behavior><ChildItems>
+<UsualGroup name="ПараметрыПоиска" id="2"><Group>Horizontal</Group><Behavior>Usual</Behavior><ChildItems>
+<InputField name="РежимПоискаПоле" id="3"><DataPath>РежимПоиска</DataPath><TitleLocation>Left</TitleLocation><Width>25</Width></InputField>
+<InputField name="EntityIdПоле" id="4"><DataPath>EntityIdТекст</DataPath><TitleLocation>Left</TitleLocation><Width>38</Width></InputField>
+<InputField name="ЛокальныйИдентификаторПоле" id="5"><DataPath>ЛокальныйИдентификатор</DataPath><TitleLocation>Left</TitleLocation><Width>38</Width></InputField>
+<InputField name="КодВерсииПоле" id="6"><DataPath>КодВерсии</DataPath><TitleLocation>Left</TitleLocation><Width>25</Width></InputField>
+<InputField name="НомерИзвещенияПоле" id="7"><DataPath>ВнешнийНомерИзвещения</DataPath><TitleLocation>Left</TitleLocation><Width>25</Width></InputField>
+</ChildItems></UsualGroup>
+<Button name="КнопкаНайти" id="8"><Type>UsualButton</Type><Representation>Text</Representation><CommandName>Form.Command.Найти</CommandName></Button>
+<LabelField name="ПредупреждениеПоиска" id="9"><DataPath>СообщениеПоиска</DataPath><TitleLocation>None</TitleLocation></LabelField>
+</ChildItems></UsualGroup>
+<Table name="ТаблицаРезультатов" id="10"><DataPath>ТаблицаРезультатов</DataPath><AutoCommandBar name="ТаблицаРезультатовКоманднаяПанель" id="11"><Autofill>false</Autofill></AutoCommandBar><ChildItems>
+<TableColumn name="КолонкаТипРезультата" id="12"><DataPath>ТаблицаРезультатов.ТипРезультата</DataPath><Width>18</Width></TableColumn>
+<TableColumn name="КолонкаСущность" id="13"><DataPath>ТаблицаРезультатов.Сущность</DataPath><Width>38</Width></TableColumn>
+<TableColumn name="КолонкаОписание" id="14"><DataPath>ТаблицаРезультатов.Описание</DataPath><Width>65</Width></TableColumn>
+<TableColumn name="КолонкаРольВерсии" id="15"><DataPath>ТаблицаРезультатов.РольВерсии</DataPath><Width>20</Width></TableColumn>
+</ChildItems></Table>
+<Button name="КнопкаОткрытьКарточку" id="16"><Type>UsualButton</Type><Representation>Text</Representation><CommandName>Form.Command.ОткрытьКарточку</CommandName></Button>
+<UsualGroup name="ГруппаКарточки" id="17"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Карточка 360°</v8:content></v8:item></Title><Group>Vertical</Group><Behavior>Usual</Behavior><ChildItems>
+<InputField name="ПолеШапкаКарточки" id="18"><DataPath>ТекстШапкиКарточки</DataPath><ReadOnly>true</ReadOnly><TitleLocation>None</TitleLocation><Width>170</Width><MultiLine>true</MultiLine></InputField>
+<Pages name="СтраницыКарточки" id="19"><Pages>
+<Page name="СтраницаЛокальныеОбъекты" id="20"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Локальные объекты</v8:content></v8:item></Title><ChildItems><InputField name="ТекстЛокальныхОбъектовПоле" id="21"><DataPath>ТекстЛокальныхОбъектов</DataPath><ReadOnly>true</ReadOnly><TitleLocation>None</TitleLocation><Width>165</Width><MultiLine>true</MultiLine></InputField></ChildItems></Page>
+<Page name="СтраницаВерсии" id="22"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Версии и изменения</v8:content></v8:item></Title><ChildItems><InputField name="ТекстВерсийПоле" id="23"><DataPath>ТекстВерсий</DataPath><ReadOnly>true</ReadOnly><TitleLocation>None</TitleLocation><Width>165</Width><MultiLine>true</MultiLine></InputField></ChildItems></Page>
+<Page name="СтраницаПоглощения" id="24"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Поглощённые сущности</v8:content></v8:item></Title><ChildItems><InputField name="ТекстПоглощенийПоле" id="25"><DataPath>ТекстПоглощений</DataPath><ReadOnly>true</ReadOnly><TitleLocation>None</TitleLocation><Width>165</Width><MultiLine>true</MultiLine></InputField></ChildItems></Page>
+<Page name="СтраницаИстория" id="26"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>История и аудит</v8:content></v8:item></Title><ChildItems><InputField name="ТекстИсторииПоле" id="27"><DataPath>ТекстИстории</DataPath><ReadOnly>true</ReadOnly><TitleLocation>None</TitleLocation><Width>165</Width><MultiLine>true</MultiLine></InputField></ChildItems></Page>
+</Pages></Pages>
+<UsualGroup name="ГруппаАдминДействий" id="28"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Административные действия</v8:content></v8:item></Title><Group>Horizontal</Group><Behavior>Usual</Behavior><ChildItems>
+<Button name="КнопкаОбъединить" id="29"><Type>UsualButton</Type><Representation>Text</Representation><CommandName>Form.Command.Объединить</CommandName></Button>
+<Button name="КнопкаАрхивировать" id="30"><Type>UsualButton</Type><Representation>Text</Representation><CommandName>Form.Command.Архивировать</CommandName></Button>
+</ChildItems></UsualGroup>
+</ChildItems></UsualGroup>
+<LabelField name="ПолеСтатуса" id="31"><DataPath>СообщениеСтатуса</DataPath><TitleLocation>None</TitleLocation></LabelField>
+</ChildItems>
+<Attributes>
+<Attribute name="РежимПоиска" id="1"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Тип поиска</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>30</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
+<Attribute name="EntityIdТекст" id="2"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>EntityId GUID</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>36</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
+<Attribute name="ЛокальныйИдентификатор" id="3"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Локальный идентификатор</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>250</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
+<Attribute name="КодВерсии" id="4"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Код версии</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>100</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
+<Attribute name="ВнешнийНомерИзвещения" id="5"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Внешний номер извещения</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>100</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
+<Attribute name="СообщениеПоиска" id="6"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Сообщение поиска</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>0</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
+<Attribute name="ТаблицаРезультатов" id="7"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Результаты поиска</v8:content></v8:item></Title><Type><v8:Type>v8:ValueTable</v8:Type></Type><Columns>
+<Column name="ТипРезультата" id="1"><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>40</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Column>
+<Column name="Сущность" id="2"><Type><v8:Type>cfg:CatalogRef.КорпоративныеСущности</v8:Type></Type></Column>
+<Column name="Описание" id="3"><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>500</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Column>
+<Column name="РольВерсии" id="4"><Type><v8:Type>cfg:CatalogRef.РолиВерсийВИзменениях</v8:Type></Type></Column>
+</Columns></Attribute>
+<Attribute name="ТекущаяСущность" id="8"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Текущая сущность</v8:content></v8:item></Title><Type><v8:Type>cfg:CatalogRef.КорпоративныеСущности</v8:Type></Type></Attribute>
+<Attribute name="ТекстШапкиКарточки" id="9"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Карточка</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>0</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
+<Attribute name="ТекстЛокальныхОбъектов" id="10"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Локальные объекты</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>0</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
+<Attribute name="ТекстВерсий" id="11"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Версии</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>0</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></Type></Attribute>
+<Attribute name="ТекстПоглощений" id="12"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Поглощённые сущности</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>0</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></Type></Attribute>
+<Attribute name="ТекстИстории" id="13"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>История</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>0</v8:Length><v8:AllowedLength>Variable</v8:StringQualifiers></Type></Attribute>
+<Attribute name="СообщениеСтатуса" id="14"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Состояние</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>0</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></Type></Attribute>
+</Attributes>
+<Commands>
+<Command name="Найти" id="1"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Найти</v8:content></v8:item></Title><Action>Найти</Action><Representation>Text</Representation></Command>
+<Command name="ОткрытьКарточку" id="2"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Открыть карточку</v8:content></v8:item></Title><Action>ОткрытьКарточку</Action><Representation>Text</Representation></Command>
+<Command name="Объединить" id="3"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Объединить с другой сущностью...</v8:content></v8:item></Title><Action>Объединить</Action><Representation>Text</Representation></Command>
+<Command name="Архивировать" id="4"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Перевести в архив</v8:content></v8:item></Title><Action>Архивировать</Action><Representation>Text</Representation></Command>
+</Commands></Form>
