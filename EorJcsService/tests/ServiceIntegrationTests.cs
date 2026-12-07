@@ -77,6 +77,39 @@ public sealed class ServiceIntegrationTests : IClassFixture<JcsFactory>
         Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
         Assert.Contains("EMPTY_PAYLOAD", await response.Content.ReadAsStringAsync());
     }
+
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public async Task Hash_RejectsBodyLargerThanFiveMiB(bool omitContentLength)
+    {
+        var payload = new byte[5 * 1024 * 1024 + 1];
+        using HttpContent content = omitContentLength
+            ? new UnknownLengthContent(payload)
+            : new ByteArrayContent(payload);
+        content.Headers.ContentType = new MediaTypeHeaderValue("application/json");
+
+        var response = await client.PostAsync("/jcs-hash", content);
+
+        Assert.Equal(HttpStatusCode.RequestEntityTooLarge, response.StatusCode);
+        Assert.Contains("PAYLOAD_TOO_LARGE", await response.Content.ReadAsStringAsync());
+    }
+}
+
+internal sealed class UnknownLengthContent : HttpContent
+{
+    private readonly byte[] payload;
+
+    public UnknownLengthContent(byte[] payload) => this.payload = payload;
+
+    protected override Task SerializeToStreamAsync(Stream stream, TransportContext? context)
+        => stream.WriteAsync(payload, 0, payload.Length);
+
+    protected override bool TryComputeLength(out long length)
+    {
+        length = 0;
+        return false;
+    }
 }
 
 public sealed class JcsFactory : WebApplicationFactory<Program>
