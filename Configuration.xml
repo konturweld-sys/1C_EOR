@@ -279,6 +279,7 @@
 			<Enum>СтатусыСообщенийOutbox</Enum>
 			<Enum>СтатусыОбработкиЗапросов</Enum>
 			<DataProcessor>УправлениеКлючамиАвторизации</DataProcessor>
+			<DataProcessor>УправлениеСущностямиEOR</DataProcessor>
 			<InformationRegister>КлючиУникальностиЭкземпляров</InformationRegister>
 			<InformationRegister>КлючиУникальностиЛокальныхОбъектов</InformationRegister>
 			<InformationRegister>КлючиУникальностиВерсий</InformationRegister>

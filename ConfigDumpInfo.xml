@@ -241,5 +241,10 @@
 		<Metadata name="Subsystem.ИнтеграцияИОчереди" id="79cf10d1-f530-4b25-944c-830871ab4100" configVersion="a640a5133584534992f119f12f77a40c00000000"/>
 		<Metadata name="Subsystem.НормативноСправочнаяИнформация" id="9141fb19-062e-4cd7-8873-cb5b484bb732" configVersion="bef788f1a0bf504dacc4581203f0aa0a00000000"/>
 		<Metadata name="Subsystem.РеестрОбъектов" id="1a823afe-5397-42f3-a0ef-51bf0e738aa1" configVersion="fea9378b11451b4bbcc9be2185b89dc500000000"/>
+	
+		<Metadata name="DataProcessor.УправлениеСущностямиEOR" id="6c92a1f4-1b72-4d65-9a31-2e8f7c4b5d10">
+			<Metadata name="DataProcessor.УправлениеСущностямиEOR.Form.Форма" id="6c92a1f4-1b72-4d65-9a31-2e8f7c4b5d14"/>
+			<Metadata name="DataProcessor.УправлениеСущностямиEOR.Form.Форма.Form" id="6c92a1f4-1b72-4d65-9a31-2e8f7c4b5d14.0"/>
+		</Metadata>
 	</ConfigVersions>
 </ConfigDumpInfo>
