@@ -5,6 +5,7 @@
   <Height>45</Height>
   <AutoTitle>false</AutoTitle>
   <AutoCommandBar name="ФормаКоманднаяПанель" id="-1"><Autofill>false</Autofill></AutoCommandBar>
+  <Events><Event name="OnCreateAtServer">ПриСозданииНаСервере</Event></Events>
   <ChildItems>
     <UsualGroup name="ГруппаВыпуска" id="1">
       <Title><v8:item><v8:lang>ru</v8:lang><v8:content>Выпуск нового ключа</v8:content></v8:item></Title>
