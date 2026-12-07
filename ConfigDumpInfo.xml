@@ -248,5 +248,9 @@
 			<Metadata name="DataProcessor.УправлениеСущностямиEOR.Form.Форма" id="6c92a1f4-1b72-4d65-9a31-2e8f7c4b5d14"/>
 			<Metadata name="DataProcessor.УправлениеСущностямиEOR.Form.Форма.Form" id="6c92a1f4-1b72-4d65-9a31-2e8f7c4b5d14.0"/>
 		</Metadata>
+			<Metadata name="DataProcessor.РабочееМестоРеестраEOR" id="8d2b6a41-7f93-4c15-9a62-31e8b5d70410">
+			<Metadata name="DataProcessor.РабочееМестоРеестраEOR.Form.Форма" id="8d2b6a41-7f93-4c15-9a62-31e8b5d70411"/>
+			<Metadata name="DataProcessor.РабочееМестоРеестраEOR.Form.Форма.Form" id="8d2b6a41-7f93-4c15-9a62-31e8b5d70411.0"/>
+		</Metadata>
 	</ConfigVersions>
 </ConfigDumpInfo>
