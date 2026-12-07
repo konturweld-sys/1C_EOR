@@ -149,6 +149,7 @@
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Dimension.КорпоративнаяСущность" id="b1499f55-8a9d-4991-8509-c62c2cc67713"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Dimension.НомерСобытия" id="b8d81415-5487-4421-8e5c-52e32518dd60"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.CorrelationId" id="e430025f-d8f0-465d-a565-173fc997b1ab"/>
+			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.СнимокДанныхJSON" id="c2b3e46a-2f4d-4b61-9a6e-5e8d9b1a7c30"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.НовыйСтатус" id="ebb3f609-e9be-4238-a3ae-dffbbffdc267"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.СтарыйСтатус" id="fdd37734-8845-4b79-9f96-dce284830230"/>
 		</Metadata>
