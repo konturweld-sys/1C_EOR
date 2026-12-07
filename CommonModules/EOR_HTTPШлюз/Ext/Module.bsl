@@ -91,7 +91,8 @@
 
         ТелоДанные = ПолучитьДвоичныеДанныеИзСтроки(
             ТелоJSON,
-            КодировкаТекста.UTF8);
+            КодировкаТекста.UTF8,
+            Ложь);
 
         // JCS выполняется до вызова ядра и вне бизнес-транзакции.
         Попытка
@@ -664,7 +665,7 @@
         Или КодОшибки = "CHANGE_NOT_APPROVED"
         Или КодОшибки = "REVISION_STATUS_UNCHANGED"
         Или КодОшибки = "INVALID_REVISION_STATUS_TRANSITION"
-        Или КодОшибки = "IDEMPOTENCY_KEY_REUSED"
+        Или КодОшибки = "IDEMPOTENCY_CONFLICT"
         Или КодОшибки = "IDEMPOTENCY_IN_PROGRESS" Тогда
         Возврат 409;
     ИначеЕсли Прав(КодОшибки, 7) = "_FAILED" Тогда
