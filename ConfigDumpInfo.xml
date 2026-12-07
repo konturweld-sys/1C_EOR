@@ -231,7 +231,7 @@
 			<Metadata name="HTTPService.EOR_API.URLTemplate.LinkSourceObject" id="ef22cbca-4355-4ce2-977f-96e4a192cb47"/>
 		</Metadata>
 		<Metadata name="HTTPService.EOR_API.Module" id="e0e27893-2f3a-4084-b32b-f1a150f0843a.0" configVersion="ce73e1cd4c77e04789141958e1003ad700000000"/>
-			<Metadata name="ExternalDataProcessor.УправлениеКлючамиАвторизации" id="f17e4a3b-3b4e-4d6e-9a11-2f5b7c8d9e10">
+			<Metadata name="DataProcessor.УправлениеКлючамиАвторизации" id="f17e4a3b-3b4e-4d6e-9a11-2f5b7c8d9e10">
 			<Metadata name="ExternalDataProcessor.УправлениеКлючамиАвторизации.Form.Форма" id="f17e4a3b-3b4e-4d6e-9a11-2f5b7c8d9e14"/>
 		</Metadata>
 		</ConfigVersions>
