@@ -258,6 +258,7 @@
 			<CommonModule>EOR_УникальностьИБлокировки</CommonModule>
 			<CommonModule>EOR_ИсторияИАудит</CommonModule>
 			<CommonModule>EOR_Outbox</CommonModule>
+			<CommonModule>EOR_ДоставкаOutbox</CommonModule>
 			<CommonModule>EOR_Валидация</CommonModule>
 			<CommonModule>EOR_ТранзакционноеЯдро</CommonModule>
 			<Catalog>ИнформационныеСистемы</Catalog>
