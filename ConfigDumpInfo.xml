@@ -142,14 +142,14 @@
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Resource.CorrelationId" id="d0db4e99-34c8-4ba3-b425-83786b77045a"/>
 			<Metadata name="InformationRegister.ИсторияЛокальныхОбъектов.Dimension.НомерВерсииИстории" id="f211423a-c908-4bf0-916e-f6dd3164bb65"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ИсторияСтатусовРегистрации" id="01e509bd-659d-4527-87fd-5deec8577bab" configVersion="2bb3bd1e5821b5419abf4d061d4ba29d00000000">
+		<Metadata name="InformationRegister.ИсторияСтатусовРегистрации" id="01e509bd-659d-4527-87fd-5deec8577bab" configVersion="d3c18911784a484d9b41c83e8ae9514e00000000">
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.ПользовательИБ" id="67548ae6-249f-422d-a7f5-e20884a78a2f"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.ЭкземплярИнициатор" id="6f298fa8-0d25-4d98-a893-3787aaf914a4"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.ПричинаИзменения" id="6f5c2d86-8d1e-40d8-8168-fe0b772853c6"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Dimension.КорпоративнаяСущность" id="b1499f55-8a9d-4991-8509-c62c2cc67713"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Dimension.НомерСобытия" id="b8d81415-5487-4421-8e5c-52e32518dd60"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.CorrelationId" id="e430025f-d8f0-465d-a565-173fc997b1ab"/>
-			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.СнимокДанныхJSON" id="c2b3e46a-2f4d-4b61-9a6e-5e8d9b1a7c30"/>
+			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.СнимокДанныхJSON" id="c123fd76-00b3-42e7-907c-6ac394c911eb"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.НовыйСтатус" id="ebb3f609-e9be-4238-a3ae-dffbbffdc267"/>
 			<Metadata name="InformationRegister.ИсторияСтатусовРегистрации.Resource.СтарыйСтатус" id="fdd37734-8845-4b79-9f96-dce284830230"/>
 		</Metadata>
