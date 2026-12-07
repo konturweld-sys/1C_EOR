@@ -9,6 +9,8 @@
 <InputField name="РежимПоискаПоле" id="3"><DataPath>РежимПоиска</DataPath><TitleLocation>Left</TitleLocation><Width>25</Width></InputField>
 <InputField name="EntityIdПоле" id="4"><DataPath>EntityIdТекст</DataPath><TitleLocation>Left</TitleLocation><Width>38</Width></InputField>
 <InputField name="ЛокальныйИдентификаторПоле" id="5"><DataPath>ЛокальныйИдентификатор</DataPath><TitleLocation>Left</TitleLocation><Width>38</Width></InputField>
+<InputField name="ЭкземплярСистемыФильтрПоле" id="32"><DataPath>ЭкземплярСистемыФильтр</DataPath><TitleLocation>Left</TitleLocation><Width>30</Width></InputField>
+<InputField name="ТипВнешнегоОбъектаФильтрПоле" id="33"><DataPath>ТипВнешнегоОбъектаФильтр</DataPath><TitleLocation>Left</TitleLocation><Width>30</Width></InputField>
 <InputField name="КодВерсииПоле" id="6"><DataPath>КодВерсии</DataPath><TitleLocation>Left</TitleLocation><Width>25</Width></InputField>
 <InputField name="НомерИзвещенияПоле" id="7"><DataPath>ВнешнийНомерИзвещения</DataPath><TitleLocation>Left</TitleLocation><Width>25</Width></InputField>
 </ChildItems></UsualGroup>
@@ -41,6 +43,8 @@
 <Attribute name="РежимПоиска" id="1"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Тип поиска</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>30</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
 <Attribute name="EntityIdТекст" id="2"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>EntityId GUID</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>36</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
 <Attribute name="ЛокальныйИдентификатор" id="3"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Локальный идентификатор</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>250</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
+<Attribute name="ЭкземплярСистемыФильтр" id="15"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Экземпляр системы (фильтр)</v8:content></v8:item></Title><Type><v8:Type>cfg:CatalogRef.ЭкземплярыСистем</v8:Type></Type></Attribute>
+<Attribute name="ТипВнешнегоОбъектаФильтр" id="16"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Тип внешнего объекта (фильтр)</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>100</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
 <Attribute name="КодВерсии" id="4"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Код версии</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>100</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
 <Attribute name="ВнешнийНомерИзвещения" id="5"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Внешний номер извещения</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>100</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
 <Attribute name="СообщениеПоиска" id="6"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Сообщение поиска</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>0</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
