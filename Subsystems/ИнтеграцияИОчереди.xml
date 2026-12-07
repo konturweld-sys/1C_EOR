@@ -21,6 +21,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ОчередьИсходящихСообщений</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ОчередьДоставкиOutbox</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ДоставкиИсходящихСообщений</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">ExternalDataProcessor.УправлениеКлючамиАвторизации</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
