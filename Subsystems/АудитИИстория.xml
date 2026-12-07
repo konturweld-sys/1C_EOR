@@ -19,6 +19,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ИсторияСтатусовРегистрации</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ИсторияВерсийСущностей</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ИсторияЛокальныхОбъектов</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.РабочееМестоРеестраEOR</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
