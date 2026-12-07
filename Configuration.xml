@@ -263,6 +263,7 @@
 			<CommonModule>EOR_ТранзакционноеЯдро</CommonModule>
 			<CommonModule>EOR_HTTPШлюз</CommonModule>
 			<CommonModule>EOR_ЧтениеРеестра</CommonModule>
+			<CommonModule>EOR_МониторИнтеграций</CommonModule>
 			<HTTPService>EOR_API</HTTPService>
 			<ScheduledJob>EOR_ДоставкаOutbox</ScheduledJob>
 			<Catalog>ИнформационныеСистемы</Catalog>
@@ -282,6 +283,7 @@
 			<DataProcessor>УправлениеКлючамиАвторизации</DataProcessor>
 			<DataProcessor>УправлениеСущностямиEOR</DataProcessor>
 			<DataProcessor>РабочееМестоРеестраEOR</DataProcessor>
+			<DataProcessor>МониторИнтеграцийEOR</DataProcessor>
 			<InformationRegister>КлючиУникальностиЭкземпляров</InformationRegister>
 			<InformationRegister>КлючиУникальностиЛокальныхОбъектов</InformationRegister>
 			<InformationRegister>КлючиУникальностиВерсий</InformationRegister>
