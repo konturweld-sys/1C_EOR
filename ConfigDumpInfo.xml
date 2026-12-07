@@ -214,5 +214,21 @@
 		<Metadata name="Subsystem.ИнтеграцияИОчереди" id="79cf10d1-f530-4b25-944c-830871ab4100" configVersion="b4c5f6c2a8070340920f423a903c504f00000000"/>
 		<Metadata name="Subsystem.НормативноСправочнаяИнформация" id="9141fb19-062e-4cd7-8873-cb5b484bb732" configVersion="f1b619e5b07abc4cadc6720f017683fb00000000"/>
 		<Metadata name="Subsystem.РеестрОбъектов" id="1a823afe-5397-42f3-a0ef-51bf0e738aa1" configVersion="786e109b2d620f4ab849ff08e146321d00000000"/>
+	
+		<Metadata name="CommonModule.EOR_HTTPШлюз" id="8ffefef1-812e-4e35-a99e-0161bdbfd1f9" configVersion="949aca34cc80c64e8705df09a83c963000000000"/>
+		<Metadata name="CommonModule.EOR_HTTPШлюз.Module" id="8ffefef1-812e-4e35-a99e-0161bdbfd1f9.0" configVersion="83d3b47d1fc0284191f8ac782b42c7e000000000"/>
+		<Metadata name="HTTPService.EOR_API" id="e0e27893-2f3a-4084-b32b-f1a150f0843a" configVersion="696101459af3554f84419e5be479fefe00000000">
+			<Metadata name="HTTPService.EOR_API.URLTemplate.CreateRevision.Method.CreateRevision" id="1e79d459-d82b-4889-ba8e-c5974634aa4b"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.RegisterEntity.Method.RegisterEntity" id="2ff2df86-8b7f-43b2-a4a9-48474ff53013"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.RegisterEntity" id="32c9910c-42ab-4d4f-a931-2d3ab07c7058"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.LinkSourceObject.Method.LinkSourceObject" id="4bb0f1f7-6942-47bb-b22e-174c2ab9bbea"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.ApplyChange" id="94542a6f-0ddd-4b6d-a6b7-80e29d0445f4"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.ChangeRevisionStatus.Method.ChangeRevisionStatus" id="9ed5595d-fcc6-407d-88c0-02c5dbbb2c47"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.ChangeRevisionStatus" id="b3321df2-39c0-420f-a2b4-d5233fe10930"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.CreateRevision" id="c20dab87-5415-4811-90ff-5cdae5c7681e"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.ApplyChange.Method.ApplyChange" id="d2c5303c-4615-4272-b604-2f51f02fe754"/>
+			<Metadata name="HTTPService.EOR_API.URLTemplate.LinkSourceObject" id="ef22cbca-4355-4ce2-977f-96e4a192cb47"/>
+		</Metadata>
+		<Metadata name="HTTPService.EOR_API.Module" id="e0e27893-2f3a-4084-b32b-f1a150f0843a.0" configVersion="ce73e1cd4c77e04789141958e1003ad700000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

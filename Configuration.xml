@@ -261,6 +261,8 @@
 			<CommonModule>EOR_ДоставкаOutbox</CommonModule>
 			<CommonModule>EOR_Валидация</CommonModule>
 			<CommonModule>EOR_ТранзакционноеЯдро</CommonModule>
+			<CommonModule>EOR_HTTPШлюз</CommonModule>
+			<HTTPService>EOR_API</HTTPService>
 			<Catalog>ИнформационныеСистемы</Catalog>
 			<Catalog>ЭкземплярыСистем</Catalog>
 			<Catalog>ТипыСущностей</Catalog>
