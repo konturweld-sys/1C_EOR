@@ -263,7 +263,6 @@
 			<CommonModule>EOR_ТранзакционноеЯдро</CommonModule>
 			<CommonModule>EOR_HTTPШлюз</CommonModule>
 			<HTTPService>EOR_API</HTTPService>
-			<DataProcessor>УправлениеКлючамиАвторизации</DataProcessor>
 			<Catalog>ИнформационныеСистемы</Catalog>
 			<Catalog>ЭкземплярыСистем</Catalog>
 			<Catalog>ТипыСущностей</Catalog>
@@ -278,6 +277,7 @@
 			<Enum>СтатусыИзмененияСущностей</Enum>
 			<Enum>СтатусыСообщенийOutbox</Enum>
 			<Enum>СтатусыОбработкиЗапросов</Enum>
+			<DataProcessor>УправлениеКлючамиАвторизации</DataProcessor>
 			<InformationRegister>КлючиУникальностиЭкземпляров</InformationRegister>
 			<InformationRegister>КлючиУникальностиЛокальныхОбъектов</InformationRegister>
 			<InformationRegister>КлючиУникальностиВерсий</InformationRegister>
