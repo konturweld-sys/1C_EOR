@@ -47,6 +47,7 @@
 		</Metadata>
 		<Metadata name="CommonModule.EOR_Outbox" id="465d8c19-a876-4026-9909-769857b374c9" configVersion="a74adaf2cd78854785051011385ff3aa00000000"/>
 		<Metadata name="CommonModule.EOR_ДоставкаOutbox" id="a48e9d1b-1ef4-4e83-92b4-76e0dce7b35a" configVersion="e2f0a64cfafc8c80e3dcc4700e2323f400000000"/>
+		<Metadata name="ScheduledJob.EOR_ДоставкаOutbox" id="c2d4f89a-67e1-4e23-bc15-5f7e9b3a6102" configVersion="f3b6a91d8c2e4f70a5d1c9b8e7f6043200000000"/>
 		<Metadata name="CommonModule.EOR_Безопасность" id="dab2916d-bc21-4c11-aedd-eddcc357c217" configVersion="a0260a8272914844b54675cf3a6f9dba00000000"/>
 		<Metadata name="CommonModule.EOR_Валидация" id="b44168e5-9368-49c1-8c39-840548bb7e14" configVersion="95a87527a50f8148aaba40b4e234b8b400000000"/>
 		<Metadata name="CommonModule.EOR_Идемпотентность" id="f3b9ff25-08e3-485c-8420-efd696adc710" configVersion="537bf27f2f0a8948a3cc6c0a83ecfa1000000000"/>
