@@ -99,6 +99,7 @@ app.MapGet("/health", (JcsProcessor processor, IAuditLogger audit) =>
 
 app.MapPost("/jcs-hash", async (HttpContext ctx, JcsProcessor processor, IAuditLogger audit, JcsOptions cfg) =>
 {
+    var operationTimer = Stopwatch.StartNew();
     var cid = (string)ctx.Items["CorrelationId"]!;
     if (!audit.IsHealthy)
         return Results.Json(new ErrorResponse("SERVICE_UNAVAILABLE", "The service is temporarily unavailable."), statusCode: 503);
@@ -136,8 +137,9 @@ app.MapPost("/jcs-hash", async (HttpContext ctx, JcsProcessor processor, IAuditL
     if (!result.Success)
         return Results.Json(new ErrorResponse(result.ErrorCode!, ErrorMessage(result.ErrorCode!)), statusCode: 400);
 
+    operationTimer.Stop();
     audit.Write(new AuditRecord(DateTimeOffset.UtcNow, "Information", cid, "/jcs-hash",
-        payload.Length, 200, null, 0));
+        payload.Length, 200, null, operationTimer.Elapsed.TotalMilliseconds));
     if (!audit.IsHealthy)
         return Results.Json(new ErrorResponse("SERVICE_UNAVAILABLE", "The service is temporarily unavailable."), statusCode: 503);
 
@@ -266,9 +268,20 @@ public sealed class JcsProcessor
 
     public bool RunSelfCheck()
     {
-        var result = Compute(Encoding.UTF8.GetBytes("{\"b\":2,\"a\":1}"));
-        return result.Success &&
-            result.Sha256 == "43258cff783fe7036d8a43033f830adfc60ec037382473548ac742b888292777";
+        var vectors = new (string Json, string Sha256)[]
+        {
+            ("{\"b\":2,\"a\":1}", "43258cff783fe7036d8a43033f830adfc60ec037382473548ac742b888292777"),
+            ("333333333.33333329", "6bd9be1c141028789cc35db62f1b43e80d5d4ee24d6d542e775deb16799ff4c7"),
+            ("{\"\":2,\"𐀀\":1}", "4045c21a23c8ae8f8d9add81f54bd506bee65885099876fb4afb378b1f2c3516"),
+            ("{\"s\":\"\\n\\\"\\\\/\"}", "4364e9721a7ddbed8cf4b33dd8635ecf93714c2f40c78ef02a20287e1c079628")
+        };
+
+        foreach (var vector in vectors)
+        {
+            var result = Compute(Encoding.UTF8.GetBytes(vector.Json));
+            if (!result.Success || result.Sha256 != vector.Sha256) return false;
+        }
+        return true;
     }
 
     private static string? ValidateElement(System.Text.Json.JsonElement element)
