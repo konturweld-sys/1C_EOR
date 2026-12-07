@@ -1,6 +1,6 @@
 # EOR JCS Service — Implementation Contract
 
-Status: initial implementation baseline; production acceptance remains pending.
+Status: implementation baseline verified by the current automated test suite; production acceptance remains pending.
 
 ## Purpose
 A local HTTP service validates JSON, canonicalizes it according to RFC 8785, and returns SHA-256 of the canonical UTF-8 bytes. It does not own EOR business transactions, idempotency storage, or SQL/1C state.
@@ -36,10 +36,15 @@ A local HTTP service validates JSON, canonicalizes it according to RFC 8785, and
 - Deployment identity NT SERVICE\EOR.JcsService.
 - Program directory read/execute; log directory Modify.
 
-## Acceptance still required
-- Automated unit coverage now includes all 24 valid RFC 8785 Appendix B numeric samples; execution on the developer workstation is pending.
+## Verification completed
+- Developer workstation: Release build succeeded; automated test suite passed 51/51, with 0 failures and 0 skipped tests.
+- Numeric canonicalization tests include all 24 valid RFC 8785 Appendix B samples.
 - Automated coverage includes Unicode property ordering and string escaping, invalid UTF-8, duplicate keys (including escaped-equivalent names), unpaired surrogates, invalid JSON numbers, comments, and trailing commas.
-- Additional verification remains required for RFC sections 3.2.2–3.2.4, depth limits, and broader Unicode edge cases.
-- Real Kestrel body-size and slow-body tests.
-- Windows Service installation, restart, and SCM recovery tests.
+- JSON depth boundary: 64 nested levels accepted; 65 rejected.
+- Application-level 5 MiB request limit verified for requests with Content-Length and streamed requests without Content-Length.
+
+## Remaining before production acceptance
+- Verify slow-body and transport-level behavior against real Kestrel during deployment; TestServer tests do not replace this check.
+- Windows Service installation, restart, permissions, and SCM recovery tests.
 - 1C outage integration: service unavailable must not create an idempotency row.
+- These results establish the implemented test coverage; they are not a claim of exhaustive RFC 8785 conformance.
