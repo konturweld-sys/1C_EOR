@@ -64,7 +64,7 @@
 			<ExecuteAfterWriteDataHistoryVersionProcessing>false</ExecuteAfterWriteDataHistoryVersionProcessing>
 		</Properties>
 		<ChildObjects>
-			<Resource uuid="c2b3e46a-2f4d-4b61-9a6e-5e8d9b1a7c30">
+			<Resource uuid="c123fd76-00b3-42e7-907c-6ac394c911eb">
 				<Properties>
 					<Name>СнимокДанныхJSON</Name>
 					<Synonym>
