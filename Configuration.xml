@@ -263,6 +263,7 @@
 			<CommonModule>EOR_ТранзакционноеЯдро</CommonModule>
 			<CommonModule>EOR_HTTPШлюз</CommonModule>
 			<HTTPService>EOR_API</HTTPService>
+			<ExternalDataProcessor>УправлениеКлючамиАвторизации</ExternalDataProcessor>
 			<Catalog>ИнформационныеСистемы</Catalog>
 			<Catalog>ЭкземплярыСистем</Catalog>
 			<Catalog>ТипыСущностей</Catalog>
