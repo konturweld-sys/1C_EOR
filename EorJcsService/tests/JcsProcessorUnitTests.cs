@@ -131,6 +131,25 @@ public sealed class JcsProcessorUnitTests
     }
 
     [Fact]
+    public void JsonDepth_AtLimit64_IsAccepted()
+    {
+        var json = new string('[', 64) + "0" + new string(']', 64);
+        var result = processor.Compute(Encoding.UTF8.GetBytes(json));
+
+        Assert.True(result.Success, result.ErrorCode);
+    }
+
+    [Fact]
+    public void JsonDepth_AboveLimit64_IsRejected()
+    {
+        var json = new string('[', 65) + "0" + new string(']', 65);
+        var result = processor.Compute(Encoding.UTF8.GetBytes(json));
+
+        Assert.False(result.Success);
+        Assert.Equal("INVALID_JSON", result.ErrorCode);
+    }
+
+    [Fact]
     public void SelfCheck_UsesKnownCanonicalBytesAndSha256()
     {
         Assert.True(processor.RunSelfCheck());
