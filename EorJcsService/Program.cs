@@ -11,6 +11,7 @@ using Corvus.Text.Json.Canonicalization;
 using Microsoft.AspNetCore.Server.Kestrel.Core;
 
 var builder = WebApplication.CreateBuilder(args);
+builder.Logging.ClearProviders();
 builder.Host.UseWindowsService(o => o.ServiceName = "EOR.JcsService");
 builder.Services.Configure<HostOptions>(o => o.ShutdownTimeout = TimeSpan.FromSeconds(5));
 
@@ -283,6 +284,8 @@ public sealed class JcsProcessor
         catch (Corvus.Text.Json.JsonException) { return new(false, null, "INVALID_JSON"); }
         catch (ArgumentException) { return new(false, null, "INVALID_JSON"); }
         catch (FormatException) { return new(false, null, "INVALID_JSON"); }
+        catch (OverflowException) { return new(false, null, "INVALID_JSON"); }
+        catch (InvalidOperationException) { return new(false, null, "INVALID_JSON"); }
     }
 
     public bool RunSelfCheck()
