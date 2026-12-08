@@ -15,7 +15,7 @@
       <Name>УправлениеКлючамиАвторизации</Name>
       <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Управление ключами авторизации</v8:content></v8:item></Synonym>
       <Comment>Выпуск, однократное получение и отзыв API-ключей интеграционных экземпляров EOR. Сырые ключи не сохраняются.</Comment>
-      <UseStandardCommands>false</UseStandardCommands>
+      <UseStandardCommands>true</UseStandardCommands>
       <DefaultForm>DataProcessor.УправлениеКлючамиАвторизации.Form.Форма</DefaultForm>
       <AuxiliaryForm/>
       <IncludeHelpInContents>false</IncludeHelpInContents>
