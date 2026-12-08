@@ -259,5 +259,8 @@
 			<Metadata name="DataProcessor.МониторИнтеграцийEOR.Form.Форма" id="d4a67b21-2c8f-4a50-9e13-7b6c5d4e3f22"/>
 			<Metadata name="DataProcessor.МониторИнтеграцийEOR.Form.Форма.Form" id="d4a67b21-2c8f-4a50-9e13-7b6c5d4e3f22.0"/>
 		</Metadata>
+		<Metadata name="CommonPicture.EOR_Заставка" id="f635b081-e6c5-4085-9721-03a7d2b4ad53" configVersion="7b5e732abb882744a8cd68e072c9c2f600000000"/>
+		<Metadata name="CommonPicture.EOR_Заставка.Picture" id="f635b081-e6c5-4085-9721-03a7d2b4ad53.0" configVersion="d5c5487a01eb1041b3162c04effd2cc100000000"/>
+		<Metadata name="Configuration.Конфигурация.Splash" id="eaed9911-b072-4ea8-935e-40bf18d17761.2" configVersion="1f11def0939a834a9a2d5788835df22300000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>
