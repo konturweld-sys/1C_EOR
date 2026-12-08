@@ -44,7 +44,7 @@
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Pending</v8:content>
+							<v8:content>Ожидает доставки</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -56,7 +56,7 @@
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Processing</v8:content>
+							<v8:content>В обработке</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -68,7 +68,7 @@
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Sent</v8:content>
+							<v8:content>Доставлено</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -80,7 +80,7 @@
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Failed</v8:content>
+							<v8:content>Ошибка доставки</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
