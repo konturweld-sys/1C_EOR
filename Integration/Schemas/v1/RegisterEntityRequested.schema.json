@@ -22,7 +22,7 @@
     "CorrelationId": {
       "type": "string",
       "minLength": 1,
-      "maxLength": 64,
+      "maxLength": 36,
       "pattern": "^[A-Za-z0-9_-]+$"
     },
     "CausationId": {
@@ -62,7 +62,7 @@
         "EntityType": {
           "type": "string",
           "minLength": 1,
-          "maxLength": 100
+          "maxLength": 50
         },
         "EntityVersion": {
           "type": "integer",
