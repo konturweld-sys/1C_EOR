@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.konturweld-sys.local/eor/v1/RegisterEntityRequested.schema.json",
+  "title": "RegisterEntityRequested",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "MessageId",
+    "CorrelationId",
+    "CausationId",
+    "SchemaVersion",
+    "MessageType",
+    "SourceSystemInstance",
+    "SentAtUtc",
+    "Payload"
+  ],
+  "properties": {
+    "MessageId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "CorrelationId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9_-]+$"
+    },
+    "CausationId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "SchemaVersion": {
+      "const": "1.0"
+    },
+    "MessageType": {
+      "const": "RegisterEntityRequested"
+    },
+    "SourceSystemInstance": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "SentAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "Payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "SourceObjectId",
+        "EntityType",
+        "EntityVersion",
+        "InitialSnapshot"
+      ],
+      "properties": {
+        "SourceObjectId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150
+        },
+        "EntityType": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "EntityVersion": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "InitialSnapshot": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}
