@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.konturweld-sys.local/eor/v1/EntitySnapshotAccepted.schema.json",
+  "title": "EntitySnapshotAccepted",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "MessageId",
+    "CorrelationId",
+    "CausationId",
+    "SchemaVersion",
+    "MessageType",
+    "SourceSystemInstance",
+    "SentAtUtc",
+    "Payload"
+  ],
+  "properties": {
+    "MessageId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "CorrelationId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 36,
+      "pattern": "^[A-Za-z0-9_-]+$"
+    },
+    "CausationId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "SchemaVersion": {
+      "const": "1.0"
+    },
+    "MessageType": {
+      "const": "EntitySnapshotAccepted"
+    },
+    "SourceSystemInstance": {
+      "const": "ERP"
+    },
+    "SentAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "Payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "InReplyToMessageId",
+        "EntityId",
+        "EntityVersion",
+        "PayloadHash",
+        "AcceptanceStatus",
+        "AcceptedAtUtc"
+      ],
+      "properties": {
+        "InReplyToMessageId": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "EntityId": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "EntityVersion": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "PayloadHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "AcceptanceStatus": {
+          "enum": [
+            "Accepted",
+            "Rejected"
+          ]
+        },
+        "AcceptedAtUtc": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}

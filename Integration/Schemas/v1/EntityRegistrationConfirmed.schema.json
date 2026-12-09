@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.konturweld-sys.local/eor/v1/EntityRegistrationConfirmed.schema.json",
+  "title": "EntityRegistrationConfirmed",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "MessageId",
+    "CorrelationId",
+    "CausationId",
+    "SchemaVersion",
+    "MessageType",
+    "SourceSystemInstance",
+    "SentAtUtc",
+    "Payload"
+  ],
+  "properties": {
+    "MessageId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "CorrelationId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 36,
+      "pattern": "^[A-Za-z0-9_-]+$"
+    },
+    "CausationId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "SchemaVersion": {
+      "const": "1.0"
+    },
+    "MessageType": {
+      "const": "EntityRegistrationConfirmed"
+    },
+    "SourceSystemInstance": {
+      "const": "EOR"
+    },
+    "SentAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "Payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "EntityId",
+        "SourceSystemInstance",
+        "SourceObjectId",
+        "EntityType",
+        "EntityVersion",
+        "RegistrationStatus",
+        "ConfirmedAtUtc"
+      ],
+      "properties": {
+        "EntityId": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "SourceSystemInstance": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50
+        },
+        "SourceObjectId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150
+        },
+        "EntityType": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50
+        },
+        "EntityVersion": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "RegistrationStatus": {
+          "const": "Confirmed"
+        },
+        "ConfirmedAtUtc": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}
