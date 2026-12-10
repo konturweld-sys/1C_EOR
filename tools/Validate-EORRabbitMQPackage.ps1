@@ -67,6 +67,7 @@ foreach ($module in @("EOR_RabbitMQInbox", "EOR_RabbitMQТранспорт", "EO
 
 $inboxReady = $inbox.Contains("Функция ОбработатьСобытиеRabbitMQ") -and $inbox.Contains("EOR_ТранзакционноеЯдро.RegisterEntity") -and $inbox.Contains("EOR_Идемпотентность.ВычислитьХешКаноническогоJSON")
 Assert-Check $inboxReady "PDM registration handler uses EOR transaction core and idempotency journal"
+Assert-Check ($inbox.Contains("EntityVersionИзPayload") -and $inbox.Contains("EntityVersion <> 1")) "PDM registration payload version matches the root envelope version"
 Assert-Check (-not $http.Contains("ОбработатьСобытиеRabbitMQ")) "HTTP gateway no longer owns RabbitMQ business handler"
 
 foreach ($api in @("BasicConsume", "BasicConsumeMessage", "BasicAck", "BasicReject", "BasicPublishConfirmed")) {
