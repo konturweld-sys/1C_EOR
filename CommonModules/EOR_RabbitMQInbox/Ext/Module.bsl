@@ -35,19 +35,29 @@
     КонецЕсли;
 
     MessageId = "";
-    CorrelationId = "";
+    CreatedAtUtc = "";
+    EventTimestampUtc = "";
     SourceSystemInstance = "";
-    EventType = "";
-    EntityType = "";
     SourceObjectId = "";
+    EntityType = "";
+    EventType = "";
+    EntityVersion = 0;
+    SchemaVersion = "";
+    CorrelationId = "";
+    CausationId = "";
     Payload = Неопределено;
 
     Если Не Envelope.Свойство("MessageId", MessageId)
-        Или Не Envelope.Свойство("CorrelationId", CorrelationId)
+        Или Не Envelope.Свойство("CreatedAtUtc", CreatedAtUtc)
+        Или Не Envelope.Свойство("EventTimestampUtc", EventTimestampUtc)
         Или Не Envelope.Свойство("SourceSystemInstance", SourceSystemInstance)
-        Или Не Envelope.Свойство("EventType", EventType)
-        Или Не Envelope.Свойство("EntityType", EntityType)
         Или Не Envelope.Свойство("SourceObjectId", SourceObjectId)
+        Или Не Envelope.Свойство("EntityType", EntityType)
+        Или Не Envelope.Свойство("EventType", EventType)
+        Или Не Envelope.Свойство("EntityVersion", EntityVersion)
+        Или Не Envelope.Свойство("SchemaVersion", SchemaVersion)
+        Или Не Envelope.Свойство("CorrelationId", CorrelationId)
+        Или Не Envelope.Свойство("CausationId", CausationId)
         Или Не Envelope.Свойство("Payload", Payload) Тогда
         Результат.КодОшибки = "REQUIRED_FIELD_MISSING";
         Возврат Результат;
@@ -55,21 +65,39 @@
 
     Если ТипЗнч(MessageId) <> Тип("Строка")
         Или СтрДлина(MessageId) <> 36
-        Или ТипЗнч(CorrelationId) <> Тип("Строка")
-        Или ПустаяСтрока(CorrelationId)
-        Или СтрДлина(CorrelationId) > 64
+        Или ТипЗнч(CreatedAtUtc) <> Тип("Строка")
+        Или ПустаяСтрока(CreatedAtUtc)
+        Или ТипЗнч(EventTimestampUtc) <> Тип("Строка")
+        Или ПустаяСтрока(EventTimestampUtc)
         Или ТипЗнч(SourceSystemInstance) <> Тип("Строка")
         Или ПустаяСтрока(SourceSystemInstance)
         Или СтрДлина(SourceSystemInstance) > 50
-        Или ТипЗнч(EventType) <> Тип("Строка")
-        Или ТипЗнч(EntityType) <> Тип("Строка")
         Или ТипЗнч(SourceObjectId) <> Тип("Строка")
         Или ПустаяСтрока(SourceObjectId)
         Или СтрДлина(SourceObjectId) > 150
+        Или ТипЗнч(EntityType) <> Тип("Строка")
+        Или ТипЗнч(EventType) <> Тип("Строка")
+        Или ТипЗнч(EntityVersion) <> Тип("Число")
+        Или EntityVersion < 1
+        Или ТипЗнч(SchemaVersion) <> Тип("Строка")
+        Или SchemaVersion <> "1.0"
+        Или ТипЗнч(CorrelationId) <> Тип("Строка")
+        Или ПустаяСтрока(CorrelationId)
+        Или СтрДлина(CorrelationId) > 64
+        Или ТипЗнч(CausationId) <> Тип("Строка")
+        Или ПустаяСтрока(CausationId)
+        Или СтрДлина(CausationId) > 64
         Или ТипЗнч(Payload) <> Тип("Структура") Тогда
         Результат.КодОшибки = "INVALID_ENVELOPE_FIELDS";
         Возврат Результат;
     КонецЕсли;
+
+    Попытка
+        Новый УникальныйИдентификатор(MessageId);
+    Исключение
+        Результат.КодОшибки = "INVALID_MESSAGE_ID";
+        Возврат Результат;
+    КонецПопытки;
 
     Если EventType <> "RegisterEntityRequested" Тогда
         Результат.КодОшибки = "UNSUPPORTED_EVENT_TYPE";
@@ -157,6 +185,7 @@
     СнимокДанныхJSON = СериализоватьJSON(InitialSnapshot);
     PayloadПодтверждения = Новый Структура;
     PayloadПодтверждения.Вставить("RequestMessageId", MessageId);
+    PayloadПодтверждения.Вставить("CausationId", MessageId);
     PayloadПодтверждения.Вставить("SourceSystemInstance", SourceSystemInstance);
     PayloadПодтверждения.Вставить("SourceObjectId", SourceObjectId);
     PayloadПодтверждения.Вставить("EntityType", EntityType);
