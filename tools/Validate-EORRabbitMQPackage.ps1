@@ -58,6 +58,13 @@ $outbox = Read-RepoText "CommonModules/EOR_ДоставкаOutbox/Ext/Module.bsl
 $outboxCore = Read-RepoText "CommonModules/EOR_Outbox/Ext/Module.bsl"
 $settingsBootstrap = Read-RepoText "tools/Initialize-EORRabbitMQSettings.ps1"
 $job = Read-RepoText "ScheduledJobs/EOR_ДоставкаOutbox.xml"
+
+$bootstrapPath = Join-Path $RepositoryRoot "tools/Initialize-EORRabbitMQSettings.ps1"
+$tokens = $null
+$parseErrors = $null
+[void][System.Management.Automation.Language.Parser]::ParseFile($bootstrapPath, [ref]$tokens, [ref]$parseErrors)
+Assert-Check ($parseErrors.Count -eq 0) "RabbitMQ settings bootstrap PowerShell syntax is valid"
+
 $consumer = Read-RepoText "CommonModules/EOR_RabbitMQConsumer/Ext/Module.bsl"
 
 foreach ($module in @("EOR_RabbitMQInbox", "EOR_RabbitMQТранспорт", "EOR_RabbitMQConsumer")) {
