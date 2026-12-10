@@ -18,7 +18,7 @@
 - `EOR_ДоставкаOutbox` переведён с HTTP на RabbitMQ Publisher Confirm. Сохранены lease, retry и fencing; используется стабильный MessageId и persistent delivery;
 - для Outbox добавлено неизменяемое поле `ДатаСозданияUTC`; при создании события сохраняется UTC timestamp;
 - EOR Outbox направляет PDM-сообщения в `eor_to_pdm_events`, ERP-сообщения — в `eor_to_erp_events`. Используется стандартный default exchange RabbitMQ и routing key, равный точному имени очереди; `mandatory=true` обнаруживает отсутствие очереди. Топология брокера не объявляется и не меняется;
-- добавлено чтение защищённого файла `C:\\1C\\EOR\\RabbitMQ.json` и скрипт `tools/Initialize-EORRabbitMQSettings.ps1`, который создаёт файл без BOM и ограничивает ACL указанной учётной записью сервера 1С;
+- добавлено чтение защищённого файла `C:\1C\EOR\RabbitMQ.json` и скрипт `tools/Initialize-EORRabbitMQSettings.ps1`, который создаёт файл без BOM и ограничивает ACL указанной учётной записью сервера 1С;
 - модули зарегистрированы в `Configuration.xml` и подсистеме `ИнтеграцияИОчереди`. Регламентное задание Outbox по-прежнему имеет `Use=false`;
 - добавлен read-only скрипт `tools/Validate-EORRabbitMQPackage.ps1`; GitHub Actions статическая проверка прошла успешно: [run 48509648014](https://github.com/konturweld-sys/1C_EOR/actions/runs/48509648014).
 
@@ -88,7 +88,7 @@ PinkRabbitMQ `BasicReject` не предоставляет отдельного 
 
 ## Исходящий EOR Outbox
 
-Существующие `EOR_Outbox`, `ОчередьИсходящихСообщений`, `ДоставкиИсходящихСообщений` и `ОчередьДоставкиOutbox` сохраняются как персистентная модель. HTTP-вызовы из `EOR_ДоставкаOutbox` остаются отключёнными.
+Существующие `EOR_Outbox`, `ОчередьИсходящихСообщений`, `ДоставкиИсходящихСообщений` и `ОчередьДоставкиOutbox` сохраняются как персистентная модель. устаревшая HTTP-реализация удалена; исходящие события публикуются только через RabbitMQ Outbox.
 
 Реализация в `EOR_ДоставкаOutbox`:
 
