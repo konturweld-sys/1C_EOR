@@ -111,11 +111,18 @@
 
     SourceObjectIdИзPayload = "";
     EntityTypeИзPayload = "";
+    EntityVersionИзPayload = 0;
     InitialSnapshot = Неопределено;
 
     Если Не Payload.Свойство("SourceObjectId", SourceObjectIdИзPayload)
         Или Не Payload.Свойство("EntityType", EntityTypeИзPayload)
+        Или Не Payload.Свойство("EntityVersion", EntityVersionИзPayload)
         Или Не Payload.Свойство("InitialSnapshot", InitialSnapshot)
+        Или ТипЗнч(SourceObjectIdИзPayload) <> Тип("Строка")
+        Или ТипЗнч(EntityTypeИзPayload) <> Тип("Строка")
+        Или ТипЗнч(EntityVersionИзPayload) <> Тип("Число")
+        Или EntityVersion <> 1
+        Или EntityVersionИзPayload <> EntityVersion
         Или SourceObjectIdИзPayload <> SourceObjectId
         Или EntityTypeИзPayload <> EntityType
         Или ТипЗнч(InitialSnapshot) <> Тип("Структура") Тогда
