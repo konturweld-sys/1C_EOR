@@ -20,7 +20,7 @@
 - EOR Outbox направляет PDM-сообщения в `eor_to_pdm_events`, ERP-сообщения — в `eor_to_erp_events`. Используется стандартный default exchange RabbitMQ и routing key, равный точному имени очереди; `mandatory=true` обнаруживает отсутствие очереди. Топология брокера не объявляется и не меняется;
 - добавлено чтение защищённого файла `C:\1C\EOR\RabbitMQ.json` и скрипт `tools/Initialize-EORRabbitMQSettings.ps1`, который создаёт файл без BOM и ограничивает ACL указанной учётной записью сервера 1С;
 - модули зарегистрированы в `Configuration.xml` и подсистеме `ИнтеграцияИОчереди`. Регламентное задание Outbox по-прежнему имеет `Use=false`;
-- добавлен read-only скрипт `tools/Validate-EORRabbitMQPackage.ps1`; GitHub Actions статическая проверка прошла успешно: [run 48509648014](https://github.com/konturweld-sys/1C_EOR/actions/runs/48509648014).
+- добавлен read-only скрипт `tools/Validate-EORRabbitMQPackage.ps1`; GitHub Actions статическая проверка прошла успешно: [run 48509996690](https://github.com/konturweld-sys/1C_EOR/actions/runs/48509996690).
 
 **Оставшаяся работа:** Consumer и бизнес-обработчик `ERPSourceObjectRegistrationRequested` для `erp_to_eor_events` ещё не реализованы. Необходимо настроить защищённый файл на сервере EOR с точными кодами экземпляра EOR и кодами информационных систем PDM/ERP. Сам скрипт настроек пока не запускался: нужны фактическая учётная запись процесса сервера 1С и параметры RabbitMQ.
 
@@ -88,7 +88,7 @@ PinkRabbitMQ `BasicReject` не предоставляет отдельного 
 
 ## Исходящий EOR Outbox
 
-Существующие `EOR_Outbox`, `ОчередьИсходящихСообщений`, `ДоставкиИсходящихСообщений` и `ОчередьДоставкиOutbox` сохраняются как персистентная модель. устаревшая HTTP-реализация удалена; исходящие события публикуются только через RabbitMQ Outbox.
+Существующие `EOR_Outbox`, `ОчередьИсходящихСообщений`, `ДоставкиИсходящихСообщений` и `ОчередьДоставкиOutbox` сохраняются как персистентная модель. Устаревшая HTTP-реализация удалена; исходящие события публикуются только через RabbitMQ Outbox.
 
 Реализация в `EOR_ДоставкаOutbox`:
 
@@ -99,6 +99,8 @@ PinkRabbitMQ `BasicReject` не предоставляет отдельного 
 5. При `returned`, `nack`, `lost`, `timeout`, `error` оставляет тот же MessageId и планирует повтор с ограниченной задержкой. При неопределённом состоянии канала прекращает текущую пачку и переподключается на следующем запуске.
 6. В отдельной короткой транзакции фиксирует результат только при совпадении lease owner/fencing token. Устаревший обработчик не меняет запись, уже перехваченную другим запуском.
 
+`EntityVersion` формируется из монотонного `НомерПоследовательности` EOR; `SourceObjectId` берётся из Payload, а при отсутствии — из EntityId. `CausationId` берётся из Payload (`CausationId`/`RequestMessageId`), затем из CorrelationId; если все отсутствуют, используется MessageId.
+
 Dispatcher не вызывает DeclareQueue/DeclareExchange и не меняет RabbitMQ bindings. Отсутствующая очередь обнаруживается через mandatory Basic.Return. Неизвестный код получателя — постоянная диагностируемая ошибка.
 
 ## Объекты первого пакета
@@ -106,12 +108,12 @@ Dispatcher не вызывает DeclareQueue/DeclareExchange и не меняе
 1. `EOR_RabbitMQТранспорт` — подключение PinkRabbitMQ, чтение конфигурации, confirmed publish, consumer API и разбор результата публикации.
 2. `EOR_RabbitMQInbox` — регистрация входящего сообщения, проверка повторов/конфликтов и атомарная фиксация результата.
 3. `EOR_RabbitMQConsumer` — пакетное чтение `pdm_to_eor_events`; подключение `erp_to_eor_events` и обработчик ERP → EOR остаются следующим этапом.
-4. `EOR_ДоставкаOutbox` — замена отключённого HTTP-участка на RabbitMQ Publisher при сохранении lease/retry/fencing.
+4. `EOR_ДоставкаOutbox` — RabbitMQ Publisher Confirm при сохранении lease/retry/fencing; legacy HTTP sender удалён.
 5. Настройки подключения EOR к RabbitMQ в защищённом файле с ACL; подготовлен bootstrap-скрипт.
 6. XML метаданных и включение объектов в подсистему интеграции; регламентное задание Outbox остаётся отключённым до отдельной проверки.
 7. Автономные read-only проверки контрактов/исходников; CI статическая проверка включена.
 
-Существующий обработчик `ОбработатьСобытиеRabbitMQ` из `EOR_HTTPШлюз` должен быть перенесён в профильный модуль Inbox/обработчика; HTTP API не должен оставаться владельцем RabbitMQ-бизнес-логики.
+Обработчик `ОбработатьСобытиеRabbitMQ` перенесён из `EOR_HTTPШлюз` в `EOR_RabbitMQInbox`; HTTP API больше не владеет RabbitMQ-бизнес-логикой.
 
 ## Критерии приёмки
 
