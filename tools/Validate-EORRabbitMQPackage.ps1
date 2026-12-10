@@ -91,6 +91,14 @@ Assert-Check $confirmReady "Publisher Confirm requires ACK, certain outcome and 
 Assert-Check ($transport.Contains("Ошибка чтения RabbitMQ Consumer") -and $transport.Contains("RabbitMQ ACK не выполнен") -and $transport.Contains("RabbitMQ Reject не выполнен")) "Consumer receive and acknowledgement errors are surfaced"
 Assert-Check (-not [regex]::IsMatch($transport, "\.\s*DeclareQueue\s*\(") -and -not [regex]::IsMatch($transport, "\.\s*DeclareExchange\s*\(")) "Transport does not mutate RabbitMQ topology"
 Assert-Check ($consumer.Contains("pdm_to_eor_events") -and $consumer.Contains("EOR_RabbitMQInbox.ОбработатьСобытиеRabbitMQ") -and $consumer.Contains("ПодтвердитьСообщение")) "PDM Consumer processes the approved queue and ACKs only successful business results"
+$pdmConfirmationReady = $inbox.Contains('"EntityRegistrationConfirmed"') -and $inbox.Contains('PayloadПодтверждения.Вставить("RequestMessageId", MessageId)') -and $inbox.Contains('PayloadПодтверждения.Вставить("SourceObjectId", SourceObjectId)') -and $inbox.Contains('PayloadПодтверждения.Вставить("CausationId", MessageId)')
+Assert-Check $pdmConfirmationReady "PDM registration emits an EntityRegistrationConfirmed payload with request/source identity"
+
+$erpConfirmationReady = $erpInbox.Contains('"ERPSourceObjectRegistrationConfirmed"') -and $erpInbox.Contains('PayloadПодтверждения.Вставить("RequestMessageId", MessageId)') -and $erpInbox.Contains('PayloadПодтверждения.Вставить("ERPSourceObjectId", ERPSourceObjectId)') -and $erpInbox.Contains('PayloadПодтверждения.Вставить("Linked", Истина)')
+Assert-Check $erpConfirmationReady "ERP registration emits a durable confirmation payload for the ERP source object"
+
+Assert-Check (-not $config.Contains("<ScheduledJob>EOR_RabbitMQConsumer</ScheduledJob>")) "PDM Consumer is not registered as an automatic scheduled job"
+
 $erpInboxReady = $erpInbox.Contains("ERPSourceObjectRegistrationRequested") -and $erpInbox.Contains("EOR_ТранзакционноеЯдро.LinkSourceObject") -and $erpInbox.Contains("ВычислитьХешКаноническогоJSON") -and $erpInbox.Contains("ERPSourceObjectRegistrationConfirmed")
 Assert-Check $erpInboxReady "ERP Inbox validates the registration contract and uses transactional LinkSourceObject"
 Assert-Check ($erpInbox.Contains("erp_to_eor_events") -eq $false) "ERP Inbox remains transport-independent; queue consumption belongs to the Consumer"
