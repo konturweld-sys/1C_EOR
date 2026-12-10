@@ -38,7 +38,7 @@ $xmlFiles = @(
 
 foreach ($relative in $xmlFiles) {
     try {
-        [xml]$null = Read-RepoText $relative
+        $xmlDocument = [xml](Read-RepoText $relative)
         Assert-Check $true "XML is well-formed: $relative"
     }
     catch {
