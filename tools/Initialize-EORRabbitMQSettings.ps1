@@ -59,7 +59,9 @@ $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 
 # Replace inherited permissions. Only the 1C service identity can read;
 # SYSTEM and local Administrators retain full control.
-$null = ([System.Security.Principal.NTAccount]$ServiceAccount).Translate([System.Security.Principal.SecurityIdentifier])
+$serviceSid = ([System.Security.Principal.NTAccount]$ServiceAccount).Translate([System.Security.Principal.SecurityIdentifier])
+$systemSid = New-Object System.Security.Principal.SecurityIdentifier("S-1-5-18")
+$administratorsSid = New-Object System.Security.Principal.SecurityIdentifier("S-1-5-32-544")
 $acl = New-Object System.Security.AccessControl.FileSecurity
 $acl.SetAccessRuleProtection($true, $false)
 
@@ -69,15 +71,15 @@ $allow = [System.Security.AccessControl.AccessControlType]::Allow
 $inheritance = [System.Security.AccessControl.InheritanceFlags]::None
 $propagation = [System.Security.AccessControl.PropagationFlags]::None
 
-$acl.AddAccessRule([System.Security.AccessControl.FileSystemAccessRule]::new("SYSTEM", $fullControl, $inheritance, $propagation, $allow))
-$acl.AddAccessRule([System.Security.AccessControl.FileSystemAccessRule]::new("BUILTIN\Administrators", $fullControl, $inheritance, $propagation, $allow))
-$acl.AddAccessRule([System.Security.AccessControl.FileSystemAccessRule]::new($ServiceAccount, $readOnly, $inheritance, $propagation, $allow))
+$acl.AddAccessRule([System.Security.AccessControl.FileSystemAccessRule]::new($systemSid, $fullControl, $inheritance, $propagation, $allow))
+$acl.AddAccessRule([System.Security.AccessControl.FileSystemAccessRule]::new($administratorsSid, $fullControl, $inheritance, $propagation, $allow))
+$acl.AddAccessRule([System.Security.AccessControl.FileSystemAccessRule]::new($serviceSid, $readOnly, $inheritance, $propagation, $allow))
 Set-Acl -LiteralPath $Path -AclObject $acl
 
 # Verify the resulting ACL without displaying the secret.
 $verified = Get-Acl -LiteralPath $Path
 $serviceRead = $verified.Access | Where-Object {
-    $_.IdentityReference -eq $ServiceAccount -and
+    $_.IdentityReference -eq $serviceSid -and
     $_.AccessControlType -eq "Allow" -and
     (($_.FileSystemRights -band $readOnly) -eq $readOnly)
 }
