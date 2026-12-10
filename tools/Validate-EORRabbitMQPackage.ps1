@@ -75,6 +75,7 @@ foreach ($api in @("BasicConsume", "BasicConsumeMessage", "BasicAck", "BasicReje
 
 $confirmReady = $transport.Contains("publisherConfirmed") -and $transport.Contains("outcomeCertain") -and $transport.Contains("routed")
 Assert-Check $confirmReady "Publisher Confirm requires ACK, certain outcome and mandatory routing"
+Assert-Check ($transport.Contains("Ошибка чтения RabbitMQ Consumer") -and $transport.Contains("RabbitMQ ACK не выполнен") -and $transport.Contains("RabbitMQ Reject не выполнен")) "Consumer receive and acknowledgement errors are surfaced"
 Assert-Check (-not [regex]::IsMatch($transport, "\.\s*DeclareQueue\s*\(") -and -not [regex]::IsMatch($transport, "\.\s*DeclareExchange\s*\(")) "Transport does not mutate RabbitMQ topology"
 Assert-Check ($consumer.Contains("pdm_to_eor_events") -and $consumer.Contains("EOR_RabbitMQInbox.ОбработатьСобытиеRabbitMQ") -and $consumer.Contains("ПодтвердитьСообщение")) "PDM Consumer processes the approved queue and ACKs only successful business results"
 $dispatchStart = $outbox.IndexOf("Процедура ВыполнитьЦиклДоставки() Экспорт")
