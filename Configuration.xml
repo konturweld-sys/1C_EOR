@@ -266,6 +266,8 @@
 			<CommonModule>EOR_RabbitMQInbox</CommonModule>
 			<CommonModule>EOR_RabbitMQТранспорт</CommonModule>
 			<CommonModule>EOR_RabbitMQConsumer</CommonModule>
+			<CommonModule>EOR_RabbitMQERPInbox</CommonModule>
+			<CommonModule>EOR_RabbitMQERPConsumer</CommonModule>
 			<CommonModule>EOR_ЧтениеРеестра</CommonModule>
 			<CommonModule>EOR_МониторИнтеграций</CommonModule>
 			<HTTPService>EOR_API</HTTPService>
