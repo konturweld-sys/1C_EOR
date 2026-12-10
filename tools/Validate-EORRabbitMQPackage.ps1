@@ -33,7 +33,10 @@ $xmlFiles = @(
     "Configuration.xml",
     "Subsystems/ИнтеграцияИОчереди.xml",
     "CommonModules/EOR_RabbitMQInbox.xml",
-    "CommonModules/EOR_RabbitMQТранспорт.xml"
+    "CommonModules/EOR_RabbitMQТранспорт.xml",
+    "CommonModules/EOR_RabbitMQConsumer.xml",
+    "InformationRegisters/ОчередьИсходящихСообщений.xml",
+    "ScheduledJobs/EOR_ДоставкаOutbox.xml"
 )
 
 foreach ($relative in $xmlFiles) {
@@ -52,9 +55,12 @@ $inbox = Read-RepoText "CommonModules/EOR_RabbitMQInbox/Ext/Module.bsl"
 $transport = Read-RepoText "CommonModules/EOR_RabbitMQТранспорт/Ext/Module.bsl"
 $http = Read-RepoText "CommonModules/EOR_HTTPШлюз/Ext/Module.bsl"
 $outbox = Read-RepoText "CommonModules/EOR_ДоставкаOutbox/Ext/Module.bsl"
+$outboxCore = Read-RepoText "CommonModules/EOR_Outbox/Ext/Module.bsl"
+$settingsBootstrap = Read-RepoText "tools/Initialize-EORRabbitMQSettings.ps1"
+$job = Read-RepoText "ScheduledJobs/EOR_ДоставкаOutbox.xml"
 $consumer = Read-RepoText "CommonModules/EOR_RabbitMQConsumer/Ext/Module.bsl"
 
-foreach ($module in @("EOR_RabbitMQInbox", "EOR_RabbitMQТранспорт")) {
+foreach ($module in @("EOR_RabbitMQInbox", "EOR_RabbitMQТранспорт", "EOR_RabbitMQConsumer")) {
     Assert-Check ($config.Contains("<CommonModule>$module</CommonModule>")) "Configuration.xml registers $module"
     Assert-Check ($subsystem.Contains("CommonModule.$module")) "Integration subsystem exposes $module"
 }
@@ -71,7 +77,17 @@ $confirmReady = $transport.Contains("publisherConfirmed") -and $transport.Contai
 Assert-Check $confirmReady "Publisher Confirm requires ACK, certain outcome and mandatory routing"
 Assert-Check (-not [regex]::IsMatch($transport, "\.\s*DeclareQueue\s*\(") -and -not [regex]::IsMatch($transport, "\.\s*DeclareExchange\s*\(")) "Transport does not mutate RabbitMQ topology"
 Assert-Check ($consumer.Contains("pdm_to_eor_events") -and $consumer.Contains("EOR_RabbitMQInbox.ОбработатьСобытиеRabbitMQ") -and $consumer.Contains("ПодтвердитьСообщение")) "PDM Consumer processes the approved queue and ACKs only successful business results"
-Assert-Check ($outbox.Contains("HTTP-доставка Outbox отключена") -and $outbox.Contains("Процедура ВыполнитьЦиклДоставки")) "Legacy HTTP Outbox entry point remains disabled"
+$dispatchStart = $outbox.IndexOf("Процедура ВыполнитьЦиклДоставки() Экспорт")
+$dispatchEnd = $outbox.IndexOf("КонецПроцедуры", $dispatchStart)
+$dispatchCode = if ($dispatchStart -ge 0 -and $dispatchEnd -gt $dispatchStart) { $outbox.Substring($dispatchStart, $dispatchEnd - $dispatchStart) } else { "" }
+$dispatchReady = $dispatchCode.Contains("ЗахватитьПачку") -and $dispatchCode.Contains("ОтправитьСообщениеRabbitMQ") -and $dispatchCode.Contains("ЗафиксироватьРезультат") -and -not $dispatchCode.Contains("HTTPСоединение")
+Assert-Check $dispatchReady "EOR Outbox uses lease, RabbitMQ publishing and fenced result persistence"
+$outboxReady = $outbox.Contains("Функция ОтправитьСообщениеRabbitMQ") -and $outbox.Contains("eor_to_pdm_events") -and $outbox.Contains("eor_to_erp_events") -and $outbox.Contains("EOR_RabbitMQТранспорт.ОпубликоватьПодтвержденно")
+Assert-Check $outboxReady "EOR Outbox routes to approved PDM/ERP queues with Publisher Confirms"
+Assert-Check ($outboxCore.Contains("ЗаписьСообщения.ДатаСозданияUTC = ДатаСозданияUTC")) "Outbox persists immutable UTC event timestamp"
+Assert-Check ($transport.Contains("PDMSystemCode") -and $transport.Contains("ERPSystemCode") -and $transport.Contains("ПрочитатьНастройки")) "Protected settings include exact EOR/PDM/ERP system codes"
+Assert-Check ($settingsBootstrap.Contains("SetAccessRuleProtection") -and $settingsBootstrap.Contains("SecureString") -and $settingsBootstrap.Contains("WriteAllText")) "Settings bootstrap writes UTF-8 without BOM and applies restrictive ACL"
+Assert-Check ($job.Contains("<Use>false</Use>")) "EOR Outbox scheduled job remains disabled pending deployment gates"
 
 if ($CheckComponentPath) {
     $dll = "C:\1C\ExternalComponents\PinkRabbitMQ\PinkRabbitMQ64.dll"
