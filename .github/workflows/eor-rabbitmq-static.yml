@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - 'CommonModules/EOR_RabbitMQ*'
+      - 'CommonModules/**'
       - 'CommonModules/EOR_ДоставкаOutbox/Ext/Module.bsl'
       - 'CommonModules/EOR_Outbox/Ext/Module.bsl'
       - 'InformationRegisters/ОчередьИсходящихСообщений.xml'
