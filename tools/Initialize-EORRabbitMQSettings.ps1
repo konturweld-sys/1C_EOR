@@ -69,9 +69,9 @@ $allow = [System.Security.AccessControl.AccessControlType]::Allow
 $inheritance = [System.Security.AccessControl.InheritanceFlags]::None
 $propagation = [System.Security.AccessControl.PropagationFlags]::None
 
-$acl.AddAccessRule((New-Object System.Security.AccessControl.FileSystemAccessRule("SYSTEM", $fullControl, $inheritance, $propagation, $allow)))
+$acl.AddAccessRule([System.Security.AccessControl.FileSystemAccessRule]::new("SYSTEM", $fullControl, $inheritance, $propagation, $allow))
 $acl.AddAccessRule((New-Object System.Security.AccessControl.FileSystemAccessRule("BUILTIN\Administrators", $fullControl, $inheritance, $propagation, $allow)))
-$acl.AddAccessRule((New-Object System.Security.AccessControl.FileSystemAccessRule($ServiceAccount, $readOnly, $inheritance, $propagation, $allow)))
+$acl.AddAccessRule([System.Security.AccessControl.FileSystemAccessRule]::new($ServiceAccount, $readOnly, $inheritance, $propagation, $allow))
 Set-Acl -LiteralPath $Path -AclObject $acl
 
 # Verify the resulting ACL without displaying the secret.
