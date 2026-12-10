@@ -6,6 +6,11 @@ on:
       - main
     paths:
       - 'CommonModules/EOR_RabbitMQ*'
+      - 'CommonModules/EOR_ДоставкаOutbox/Ext/Module.bsl'
+      - 'CommonModules/EOR_Outbox/Ext/Module.bsl'
+      - 'InformationRegisters/ОчередьИсходящихСообщений.xml'
+      - 'ScheduledJobs/EOR_ДоставкаOutbox.xml'
+      - 'tools/Initialize-EORRabbitMQSettings.ps1'
       - 'CommonModules/EOR_HTTPШлюз/Ext/Module.bsl'
       - 'CommonModules/EOR_ДоставкаOutbox/Ext/Module.bsl'
       - 'Configuration.xml'
