@@ -20,7 +20,7 @@
     КонецЕсли;
 
     ПодключитьВнешнююКомпоненту(
-        "C:\\1C\\ExternalComponents\\PinkRabbitMQ\\PinkRabbitMQ64.dll",
+        "C:\1C\ExternalComponents\PinkRabbitMQ\PinkRabbitMQ64.dll",
         "PinkRabbitMQ",
         ТипВнешнейКомпоненты.Native
     );
