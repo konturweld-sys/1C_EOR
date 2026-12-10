@@ -1,0 +1,28 @@
+name: EOR RabbitMQ static validation
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'CommonModules/EOR_RabbitMQ*'
+      - 'CommonModules/EOR_HTTPШлюз/Ext/Module.bsl'
+      - 'CommonModules/EOR_ДоставкаOutbox/Ext/Module.bsl'
+      - 'Configuration.xml'
+      - 'Subsystems/ИнтеграцияИОчереди.xml'
+      - 'tools/Validate-EORRabbitMQPackage.ps1'
+      - '.github/workflows/eor-rabbitmq-static.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate XML and transport source contracts
+        shell: pwsh
+        run: ./tools/Validate-EORRabbitMQPackage.ps1
