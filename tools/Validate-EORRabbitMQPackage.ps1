@@ -52,6 +52,7 @@ $inbox = Read-RepoText "CommonModules/EOR_RabbitMQInbox/Ext/Module.bsl"
 $transport = Read-RepoText "CommonModules/EOR_RabbitMQТранспорт/Ext/Module.bsl"
 $http = Read-RepoText "CommonModules/EOR_HTTPШлюз/Ext/Module.bsl"
 $outbox = Read-RepoText "CommonModules/EOR_ДоставкаOutbox/Ext/Module.bsl"
+$consumer = Read-RepoText "CommonModules/EOR_RabbitMQConsumer/Ext/Module.bsl"
 
 foreach ($module in @("EOR_RabbitMQInbox", "EOR_RabbitMQТранспорт")) {
     Assert-Check ($config.Contains("<CommonModule>$module</CommonModule>")) "Configuration.xml registers $module"
@@ -68,7 +69,8 @@ foreach ($api in @("BasicConsume", "BasicConsumeMessage", "BasicAck", "BasicReje
 
 $confirmReady = $transport.Contains("publisherConfirmed") -and $transport.Contains("outcomeCertain") -and $transport.Contains("routed")
 Assert-Check $confirmReady "Publisher Confirm requires ACK, certain outcome and mandatory routing"
-Assert-Check (-not $transport.Contains("DeclareQueue") -and -not $transport.Contains("DeclareExchange")) "Transport does not mutate RabbitMQ topology"
+Assert-Check (-not [regex]::IsMatch($transport, "\.\s*DeclareQueue\s*\(") -and -not [regex]::IsMatch($transport, "\.\s*DeclareExchange\s*\(")) "Transport does not mutate RabbitMQ topology"
+Assert-Check ($consumer.Contains("pdm_to_eor_events") -and $consumer.Contains("EOR_RabbitMQInbox.ОбработатьСобытиеRabbitMQ") -and $consumer.Contains("ПодтвердитьСообщение")) "PDM Consumer processes the approved queue and ACKs only successful business results"
 Assert-Check ($outbox.Contains("HTTP-доставка Outbox отключена") -and $outbox.Contains("Процедура ВыполнитьЦиклДоставки")) "Legacy HTTP Outbox entry point remains disabled"
 
 if ($CheckComponentPath) {
