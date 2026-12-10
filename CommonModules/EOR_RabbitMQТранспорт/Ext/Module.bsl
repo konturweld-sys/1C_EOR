@@ -36,13 +36,17 @@
     Пароль = "";
     ВиртуальныйХост = "";
     SourceSystemInstance = "";
+    PDMSystemCode = "";
+    ERPSystemCode = "";
 
     Если Не Данные.Свойство("Server", Сервер)
         Или Не Данные.Свойство("Port", Порт)
         Или Не Данные.Свойство("Username", Пользователь)
         Или Не Данные.Свойство("Password", Пароль)
         Или Не Данные.Свойство("VirtualHost", ВиртуальныйХост)
-        Или Не Данные.Свойство("SourceSystemInstance", SourceSystemInstance) Тогда
+        Или Не Данные.Свойство("SourceSystemInstance", SourceSystemInstance)
+        Или Не Данные.Свойство("PDMSystemCode", PDMSystemCode)
+        Или Не Данные.Свойство("ERPSystemCode", ERPSystemCode) Тогда
         ВызватьИсключение "В файле настроек EOR RabbitMQ отсутствуют обязательные поля.";
     КонецЕсли;
 
@@ -59,18 +63,26 @@
         Или ПустаяСтрока(ВиртуальныйХост)
         Или ТипЗнч(SourceSystemInstance) <> Тип("Строка")
         Или ПустаяСтрока(SourceSystemInstance)
-        Или СтрДлина(SourceSystemInstance) > 50 Тогда
+        Или СтрДлина(SourceSystemInstance) > 50
+        Или ТипЗнч(PDMSystemCode) <> Тип("Строка")
+        Или ПустаяСтрока(PDMSystemCode)
+        Или СтрДлина(PDMSystemCode) > 50
+        Или ТипЗнч(ERPSystemCode) <> Тип("Строка")
+        Или ПустаяСтрока(ERPSystemCode)
+        Или СтрДлина(ERPSystemCode) > 50 Тогда
         ВызватьИсключение "Файл настроек EOR RabbitMQ содержит некорректные значения.";
     КонецЕсли;
 
     Возврат Новый Структура(
-        "Сервер,Порт,Пользователь,Пароль,ВиртуальныйХост,SourceSystemInstance",
+        "Сервер,Порт,Пользователь,Пароль,ВиртуальныйХост,SourceSystemInstance,PDMSystemCode,ERPSystemCode",
         Сервер,
         Порт,
         Пользователь,
         Пароль,
         ВиртуальныйХост,
-        SourceSystemInstance
+        SourceSystemInstance,
+        PDMSystemCode,
+        ERPSystemCode
     );
 
 КонецФункции
