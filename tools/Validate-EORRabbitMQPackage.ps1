@@ -35,6 +35,8 @@ $xmlFiles = @(
     "CommonModules/EOR_RabbitMQInbox.xml",
     "CommonModules/EOR_RabbitMQТранспорт.xml",
     "CommonModules/EOR_RabbitMQConsumer.xml",
+    "CommonModules/EOR_RabbitMQERPInbox.xml",
+    "CommonModules/EOR_RabbitMQERPConsumer.xml",
     "InformationRegisters/ОчередьИсходящихСообщений.xml",
     "ScheduledJobs/EOR_ДоставкаOutbox.xml"
 )
@@ -66,8 +68,11 @@ $parseErrors = $null
 Assert-Check ($parseErrors.Count -eq 0) "RabbitMQ settings bootstrap PowerShell syntax is valid"
 
 $consumer = Read-RepoText "CommonModules/EOR_RabbitMQConsumer/Ext/Module.bsl"
+$erpInbox = Read-RepoText "CommonModules/EOR_RabbitMQERPInbox/Ext/Module.bsl"
+$erpConsumer = Read-RepoText "CommonModules/EOR_RabbitMQERPConsumer/Ext/Module.bsl"
+$erpContract = Read-RepoText "docs/architecture/erp-source-registration-contract-v1.md"
 
-foreach ($module in @("EOR_RabbitMQInbox", "EOR_RabbitMQТранспорт", "EOR_RabbitMQConsumer")) {
+foreach ($module in @("EOR_RabbitMQInbox", "EOR_RabbitMQТранспорт", "EOR_RabbitMQConsumer", "EOR_RabbitMQERPInbox", "EOR_RabbitMQERPConsumer")) {
     Assert-Check ($config.Contains("<CommonModule>$module</CommonModule>")) "Configuration.xml registers $module"
     Assert-Check ($subsystem.Contains("CommonModule.$module")) "Integration subsystem exposes $module"
 }
@@ -86,6 +91,13 @@ Assert-Check $confirmReady "Publisher Confirm requires ACK, certain outcome and 
 Assert-Check ($transport.Contains("Ошибка чтения RabbitMQ Consumer") -and $transport.Contains("RabbitMQ ACK не выполнен") -and $transport.Contains("RabbitMQ Reject не выполнен")) "Consumer receive and acknowledgement errors are surfaced"
 Assert-Check (-not [regex]::IsMatch($transport, "\.\s*DeclareQueue\s*\(") -and -not [regex]::IsMatch($transport, "\.\s*DeclareExchange\s*\(")) "Transport does not mutate RabbitMQ topology"
 Assert-Check ($consumer.Contains("pdm_to_eor_events") -and $consumer.Contains("EOR_RabbitMQInbox.ОбработатьСобытиеRabbitMQ") -and $consumer.Contains("ПодтвердитьСообщение")) "PDM Consumer processes the approved queue and ACKs only successful business results"
+$erpInboxReady = $erpInbox.Contains("ERPSourceObjectRegistrationRequested") -and $erpInbox.Contains("EOR_ТранзакционноеЯдро.LinkSourceObject") -and $erpInbox.Contains("ВычислитьХешКаноническогоJSON") -and $erpInbox.Contains("ERPSourceObjectRegistrationConfirmed")
+Assert-Check $erpInboxReady "ERP Inbox validates the registration contract and uses transactional LinkSourceObject"
+Assert-Check ($erpInbox.Contains("erp_to_eor_events") -eq $false) "ERP Inbox remains transport-independent; queue consumption belongs to the Consumer"
+Assert-Check ($erpConsumer.Contains("erp_to_eor_events") -and $erpConsumer.Contains("EOR_RabbitMQERPInbox.ОбработатьСобытиеRabbitMQ") -and $erpConsumer.Contains("ПодтвердитьСообщение")) "ERP Consumer reads the approved queue and ACKs only successful business results"
+Assert-Check ($erpContract.Contains("ERPSourceObjectRegistrationRequested") -and $erpContract.Contains("ERPSourceObjectRegistrationConfirmed") -and $erpContract.Contains("EntityId") -and $erpContract.Contains("ERPSourceObjectId")) "ERP registration contract documents request and confirmation payloads"
+Assert-Check (-not $config.Contains("<ScheduledJob>EOR_RabbitMQERPConsumer</ScheduledJob>")) "ERP Consumer is not registered as an automatic scheduled job"
+
 $dispatchStart = $outbox.IndexOf("Процедура ВыполнитьЦиклДоставки() Экспорт")
 $dispatchEnd = $outbox.IndexOf("КонецПроцедуры", $dispatchStart)
 $dispatchCode = if ($dispatchStart -ge 0 -and $dispatchEnd -gt $dispatchStart) { $outbox.Substring($dispatchStart, $dispatchEnd - $dispatchStart) } else { "" }
