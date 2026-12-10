@@ -82,6 +82,7 @@ $dispatchEnd = $outbox.IndexOf("КонецПроцедуры", $dispatchStart)
 $dispatchCode = if ($dispatchStart -ge 0 -and $dispatchEnd -gt $dispatchStart) { $outbox.Substring($dispatchStart, $dispatchEnd - $dispatchStart) } else { "" }
 $dispatchReady = $dispatchCode.Contains("ЗахватитьПачку") -and $dispatchCode.Contains("ОтправитьСообщениеRabbitMQ") -and $dispatchCode.Contains("ЗафиксироватьРезультат") -and -not $dispatchCode.Contains("HTTPСоединение")
 Assert-Check $dispatchReady "EOR Outbox uses lease, RabbitMQ publishing and fenced result persistence"
+Assert-Check (-not $outbox.Contains("HTTPСоединение") -and -not $outbox.Contains("ВызватьHTTPМетод") -and -not $outbox.Contains("РазобратьURLВебхука")) "Legacy HTTP Outbox sender has been removed"
 $outboxReady = $outbox.Contains("Функция ОтправитьСообщениеRabbitMQ") -and $outbox.Contains("eor_to_pdm_events") -and $outbox.Contains("eor_to_erp_events") -and $outbox.Contains("EOR_RabbitMQТранспорт.ОпубликоватьПодтвержденно")
 Assert-Check $outboxReady "EOR Outbox routes to approved PDM/ERP queues with Publisher Confirms"
 Assert-Check ($outboxCore.Contains("ЗаписьСообщения.ДатаСозданияUTC = ДатаСозданияUTC")) "Outbox persists immutable UTC event timestamp"
