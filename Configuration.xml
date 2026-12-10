@@ -263,6 +263,7 @@
 			<CommonModule>EOR_Валидация</CommonModule>
 			<CommonModule>EOR_ТранзакционноеЯдро</CommonModule>
 			<CommonModule>EOR_HTTPШлюз</CommonModule>
+			<CommonModule>EOR_RabbitMQInbox</CommonModule>
 			<CommonModule>EOR_ЧтениеРеестра</CommonModule>
 			<CommonModule>EOR_МониторИнтеграций</CommonModule>
 			<HTTPService>EOR_API</HTTPService>
