@@ -60,8 +60,8 @@ $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 # Replace inherited permissions. Only the 1C service identity can read;
 # SYSTEM and local Administrators retain full control.
 $serviceSid = ([System.Security.Principal.NTAccount]$ServiceAccount).Translate([System.Security.Principal.SecurityIdentifier])
-$systemSid = New-Object System.Security.Principal.SecurityIdentifier("S-1-5-18")
-$administratorsSid = New-Object System.Security.Principal.SecurityIdentifier("S-1-5-32-544")
+$systemSid = [System.Security.Principal.SecurityIdentifier]::new("S-1-5-18")
+$administratorsSid = [System.Security.Principal.SecurityIdentifier]::new("S-1-5-32-544")
 $acl = New-Object System.Security.AccessControl.FileSecurity
 $acl.SetAccessRuleProtection($true, $false)
 
