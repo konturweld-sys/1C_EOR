@@ -20,7 +20,7 @@
 - EOR Outbox направляет PDM-сообщения в `eor_to_pdm_events`, ERP-сообщения — в `eor_to_erp_events`. Используется стандартный default exchange RabbitMQ и routing key, равный точному имени очереди; `mandatory=true` обнаруживает отсутствие очереди. Топология брокера не объявляется и не меняется;
 - добавлено чтение защищённого файла `C:\1C\EOR\RabbitMQ.json` и скрипт `tools/Initialize-EORRabbitMQSettings.ps1`, который создаёт файл без BOM и ограничивает ACL указанной учётной записью сервера 1С;
 - модули зарегистрированы в `Configuration.xml` и подсистеме `ИнтеграцияИОчереди`. Регламентное задание Outbox по-прежнему имеет `Use=false`;
-- добавлен read-only скрипт `tools/Validate-EORRabbitMQPackage.ps1`; GitHub Actions статическая проверка прошла успешно: [run 48509996690](https://github.com/konturweld-sys/1C_EOR/actions/runs/48509996690).
+- добавлен read-only скрипт `tools/Validate-EORRabbitMQPackage.ps1`; GitHub Actions статическая проверка прошла успешно: [run 48510875093](https://github.com/konturweld-sys/1C_EOR/actions/runs/48510875093).
 
 **Оставшаяся работа и межсистемные блокеры:**
 
