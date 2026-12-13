@@ -262,5 +262,16 @@
 		<Metadata name="CommonPicture.EOR_Заставка" id="f635b081-e6c5-4085-9721-03a7d2b4ad53" configVersion="7b5e732abb882744a8cd68e072c9c2f600000000"/>
 		<Metadata name="CommonPicture.EOR_Заставка.Picture" id="f635b081-e6c5-4085-9721-03a7d2b4ad53.0" configVersion="d5c5487a01eb1041b3162c04effd2cc100000000"/>
 		<Metadata name="Configuration.Конфигурация.Splash" id="eaed9911-b072-4ea8-935e-40bf18d17761.2" configVersion="1f11def0939a834a9a2d5788835df22300000000"/>
+	
+		<Metadata name="InformationRegister.EOR_НастройкиИнтеграцииRabbitMQ" id="31f8c6ba-a075-4210-9974-315f2341eb97">
+			<Metadata name="InformationRegister.EOR_НастройкиИнтеграцииRabbitMQ.Resource.Сервер" id="8696829b-8043-4e40-b919-9e005ad9cca3"/>
+			<Metadata name="InformationRegister.EOR_НастройкиИнтеграцииRabbitMQ.Resource.Порт" id="e976ce43-2ebb-4ebd-ab90-13fc20a3778c"/>
+			<Metadata name="InformationRegister.EOR_НастройкиИнтеграцииRabbitMQ.Resource.Пользователь" id="2821f2e6-2af5-4e50-8dbd-0b23cbfb2249"/>
+			<Metadata name="InformationRegister.EOR_НастройкиИнтеграцииRabbitMQ.Resource.Пароль" id="5cafc66b-f94e-4541-91f2-a3260aa8550a"/>
+			<Metadata name="InformationRegister.EOR_НастройкиИнтеграцииRabbitMQ.Resource.ВиртуальныйХост" id="b491ff90-e4e4-4a73-bad2-6248b491a9aa"/>
+			<Metadata name="InformationRegister.EOR_НастройкиИнтеграцииRabbitMQ.Resource.SourceSystemInstance" id="fb426f27-4721-4607-a35d-4e6d0db2472d"/>
+			<Metadata name="InformationRegister.EOR_НастройкиИнтеграцииRabbitMQ.Resource.PDMSystemCode" id="b837ac5a-3608-4ada-ab70-9cd4a8918ebd"/>
+			<Metadata name="InformationRegister.EOR_НастройкиИнтеграцииRabbitMQ.Resource.ERPSystemCode" id="06e26e6f-f879-460c-abd0-e8aa4b79723a"/>
+		</Metadata>
 	</ConfigVersions>
 </ConfigDumpInfo>
