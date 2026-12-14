@@ -41,6 +41,7 @@ $xmlFiles = @(
     "InformationRegisters/EOR_НастройкиИнтеграцииRabbitMQ.xml",
     "DataProcessors/НастройкиИнтеграцииRabbitMQ.xml",
     "DataProcessors/НастройкиИнтеграцииRabbitMQ/Forms/Форма.xml",
+    "DataProcessors/НастройкиИнтеграцииRabbitMQ/Forms/Форма/Ext/Form.xml",
     "ScheduledJobs/EOR_ДоставкаOutbox.xml"
 )
 
