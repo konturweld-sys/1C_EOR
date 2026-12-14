@@ -73,7 +73,7 @@ $propagation = [System.Security.AccessControl.PropagationFlags]::None
 
 $acl.AddAccessRule([System.Security.AccessControl.FileSystemAccessRule]::new($systemSid, $fullControl, $inheritance, $propagation, $allow))
 $acl.AddAccessRule([System.Security.AccessControl.FileSystemAccessRule]::new($administratorsSid, $fullControl, $inheritance, $propagation, $allow))
-$acl.AddAccessRule($serviceFileRights, $inheritance, $propagation, $allow))
+$acl.AddAccessRule([System.Security.AccessControl.FileSystemAccessRule]::new($serviceSid, $serviceFileRights, $inheritance, $propagation, $allow))
 Set-Acl -LiteralPath $Path -AclObject $acl
 
 # Verify the resulting ACL without displaying the secret.
