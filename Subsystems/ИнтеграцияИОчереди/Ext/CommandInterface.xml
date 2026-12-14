@@ -9,9 +9,16 @@
       <CommandGroup>NavigationPanelOrdinary</CommandGroup>
       <Placement>Auto</Placement>
     </Command>
+    <Command name="DataProcessor.НастройкиИнтеграцииRabbitMQ.StandardCommand.Open">
+      <CommandGroup>NavigationPanelOrdinary</CommandGroup>
+      <Placement>Auto</Placement>
+    </Command>
   </CommandsPlacement>
   <CommandsOrder>
     <Command name="DataProcessor.УправлениеКлючамиАвторизации.StandardCommand.Open">
+      <CommandGroup>NavigationPanelOrdinary</CommandGroup>
+    </Command>
+    <Command name="DataProcessor.НастройкиИнтеграцииRabbitMQ.StandardCommand.Open">
       <CommandGroup>NavigationPanelOrdinary</CommandGroup>
     </Command>
   </CommandsOrder>
