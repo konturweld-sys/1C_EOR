@@ -278,5 +278,18 @@
 			<Metadata name="DataProcessor.НастройкиИнтеграцииRabbitMQ.Form.Форма" id="c1a8e9f2-4d63-4a71-9b25-8f0d6c3e2a42"/>
 			<Metadata name="DataProcessor.НастройкиИнтеграцииRabbitMQ.Form.Форма.Form" id="c1a8e9f2-4d63-4a71-9b25-8f0d6c3e2a42.0"/>
 		</Metadata>
-	</ConfigVersions>
+			<Metadata name="InformationRegister.EOR_InboxИнтеграции" id="a71e9001-5b6c-4d7e-8f90-000000000001">
+			<Metadata name="InformationRegister.EOR_InboxИнтеграции.Dimension.MessageId" id="a71e9016-5b6c-4d7e-8f90-000000000016"/>
+			<Metadata name="InformationRegister.EOR_InboxИнтеграции.Resource.CausationId" id="a71e9017-5b6c-4d7e-8f90-000000000017"/>
+			<Metadata name="InformationRegister.EOR_InboxИнтеграции.Resource.CorrelationId" id="a71e9018-5b6c-4d7e-8f90-000000000018"/>
+			<Metadata name="InformationRegister.EOR_InboxИнтеграции.Resource.SourceSystemInstance" id="a71e9019-5b6c-4d7e-8f90-000000000019"/>
+			<Metadata name="InformationRegister.EOR_InboxИнтеграции.Resource.EntityType" id="a71e9020-5b6c-4d7e-8f90-000000000020"/>
+			<Metadata name="InformationRegister.EOR_InboxИнтеграции.Resource.EventType" id="a71e9021-5b6c-4d7e-8f90-000000000021"/>
+			<Metadata name="InformationRegister.EOR_InboxИнтеграции.Resource.EntityId" id="a71e9022-5b6c-4d7e-8f90-000000000022"/>
+			<Metadata name="InformationRegister.EOR_InboxИнтеграции.Resource.SourceObjectId" id="a71e9023-5b6c-4d7e-8f90-000000000023"/>
+			<Metadata name="InformationRegister.EOR_InboxИнтеграции.Resource.ProcessingState" id="a71e9024-5b6c-4d7e-8f90-000000000024"/>
+			<Metadata name="InformationRegister.EOR_InboxИнтеграции.Resource.EntityVersion" id="a71e9025-5b6c-4d7e-8f90-000000000025"/>
+			<Metadata name="InformationRegister.EOR_InboxИнтеграции.Resource.ReceivedAtUtc" id="a71e9026-5b6c-4d7e-8f90-000000000026"/>
+		</Metadata>
+</ConfigVersions>
 </ConfigDumpInfo>
