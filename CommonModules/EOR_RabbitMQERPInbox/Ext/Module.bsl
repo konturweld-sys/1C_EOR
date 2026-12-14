@@ -70,13 +70,15 @@
         Или СтрДлина(SourceSystemInstance) > 50
         Или ТипЗнч(SourceObjectId) <> Тип("Строка")
         Или ПустаяСтрока(SourceObjectId)
-        Или СтрДлина(SourceObjectId) > 150
+        Или СтрДлина(SourceObjectId) > 100
         Или ТипЗнч(EntityType) <> Тип("Строка")
         Или EntityType <> "Nomenclature"
         Или ТипЗнч(EventType) <> Тип("Строка")
         Или EventType <> "ERPSourceObjectRegistrationRequested"
         Или ТипЗнч(EntityVersion) <> Тип("Число")
         Или EntityVersion < 1
+        Или EntityVersion > 9999999999
+        Или EntityVersion <> Цел(EntityVersion)
         Или ТипЗнч(SchemaVersion) <> Тип("Строка")
         Или SchemaVersion <> "1.0"
         Или ТипЗнч(CorrelationId) <> Тип("Строка")
@@ -199,6 +201,18 @@
     Получатели = Новый Массив;
     Получатели.Добавить(ЭкземплярERP);
 
+    ПараметрыInbox = Новый Структура(
+        "MessageId,CausationId,CorrelationId,SourceSystemInstance,EntityType,EventType,SourceObjectId,EntityVersion",
+        MessageId,
+        CausationId,
+        CorrelationId,
+        SourceSystemInstance,
+        EntityType,
+        EventType,
+        SourceObjectId,
+        EntityVersion
+    );
+
     РезультатОперации = EOR_ТранзакционноеЯдро.LinkSourceObject(
         КорпоративнаяСущность,
         ЭкземплярERP,
@@ -214,7 +228,8 @@
         ХешЗапроса,
         "ERPSourceObjectRegistrationConfirmed",
         "1.0",
-        СериализоватьJSON(PayloadПодтверждения)
+        СериализоватьJSON(PayloadПодтверждения),
+        ПараметрыInbox
     );
 
     Если Не РезультатОперации.Успех Тогда
