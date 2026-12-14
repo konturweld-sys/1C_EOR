@@ -38,6 +38,9 @@ $xmlFiles = @(
     "CommonModules/EOR_RabbitMQERPInbox.xml",
     "CommonModules/EOR_RabbitMQERPConsumer.xml",
     "InformationRegisters/ОчередьИсходящихСообщений.xml",
+    "InformationRegisters/EOR_НастройкиИнтеграцииRabbitMQ.xml",
+    "DataProcessors/НастройкиИнтеграцииRabbitMQ.xml",
+    "DataProcessors/НастройкиИнтеграцииRabbitMQ/Forms/Форма.xml",
     "ScheduledJobs/EOR_ДоставкаOutbox.xml"
 )
 
@@ -58,14 +61,11 @@ $transport = Read-RepoText "CommonModules/EOR_RabbitMQТранспорт/Ext/Mod
 $http = Read-RepoText "CommonModules/EOR_HTTPШлюз/Ext/Module.bsl"
 $outbox = Read-RepoText "CommonModules/EOR_ДоставкаOutbox/Ext/Module.bsl"
 $outboxCore = Read-RepoText "CommonModules/EOR_Outbox/Ext/Module.bsl"
-$settingsBootstrap = Read-RepoText "tools/Initialize-EORRabbitMQSettings.ps1"
+$settingsRegister = Read-RepoText "InformationRegisters/EOR_НастройкиИнтеграцииRabbitMQ.xml"
+$settingsForm = Read-RepoText "DataProcessors/НастройкиИнтеграцииRabbitMQ/Forms/Форма/Ext/Form/Module.bsl"
+$settingsFormXml = Read-RepoText "DataProcessors/НастройкиИнтеграцииRabbitMQ/Forms/Форма/Ext/Form.xml"
+$settingsProcessor = Read-RepoText "DataProcessors/НастройкиИнтеграцииRabbitMQ.xml"
 $job = Read-RepoText "ScheduledJobs/EOR_ДоставкаOutbox.xml"
-
-$bootstrapPath = Join-Path $RepositoryRoot "tools/Initialize-EORRabbitMQSettings.ps1"
-$tokens = $null
-$parseErrors = $null
-[void][System.Management.Automation.Language.Parser]::ParseFile($bootstrapPath, [ref]$tokens, [ref]$parseErrors)
-Assert-Check ($parseErrors.Count -eq 0) "RabbitMQ settings bootstrap PowerShell syntax is valid"
 
 $consumer = Read-RepoText "CommonModules/EOR_RabbitMQConsumer/Ext/Module.bsl"
 $erpInbox = Read-RepoText "CommonModules/EOR_RabbitMQERPInbox/Ext/Module.bsl"
@@ -115,8 +115,15 @@ Assert-Check (-not $outbox.Contains("HTTPСоединение") -and -not $outbo
 $outboxReady = $outbox.Contains("Функция ОтправитьСообщениеRabbitMQ") -and $outbox.Contains("eor_to_pdm_events") -and $outbox.Contains("eor_to_erp_events") -and $outbox.Contains("EOR_RabbitMQТранспорт.ОпубликоватьПодтвержденно")
 Assert-Check $outboxReady "EOR Outbox routes to approved PDM/ERP queues with Publisher Confirms"
 Assert-Check ($outboxCore.Contains("ЗаписьСообщения.ДатаСозданияUTC = ДатаСозданияUTC")) "Outbox persists immutable UTC event timestamp"
-Assert-Check ($transport.Contains("PDMSystemCode") -and $transport.Contains("ERPSystemCode") -and $transport.Contains("ПрочитатьНастройки")) "Protected settings include exact EOR/PDM/ERP system codes"
-Assert-Check ($settingsBootstrap.Contains("SetAccessRuleProtection") -and $settingsBootstrap.Contains("SecureString") -and $settingsBootstrap.Contains("WriteAllText")) "Settings bootstrap writes UTF-8 without BOM and applies restrictive ACL"
+$settingsRegisterReady = $settingsRegister.Contains("<Name>EOR_НастройкиИнтеграцииRabbitMQ</Name>") -and $settingsRegister.Contains("<Name>Пароль</Name>") -and $settingsRegister.Contains("<Name>SourceSystemInstance</Name>") -and $settingsRegister.Contains("<Name>PDMSystemCode</Name>") -and $settingsRegister.Contains("<Name>ERPSystemCode</Name>") -and $settingsRegister.Contains("<WriteMode>Independent</WriteMode>")
+Assert-Check $settingsRegisterReady "RabbitMQ settings register stores password and EOR/PDM/ERP identifiers"
+Assert-Check ($config.Contains("<InformationRegister>EOR_НастройкиИнтеграцииRabbitMQ</InformationRegister>")) "Configuration.xml registers the EOR RabbitMQ settings register"
+Assert-Check ($config.Contains("<DataProcessor>НастройкиИнтеграцииRabbitMQ</DataProcessor>") -and $subsystem.Contains("DataProcessor.НастройкиИнтеграцииRabbitMQ")) "RabbitMQ settings form is included in the integration subsystem"
+Assert-Check ($transport.Contains("РегистрыСведений.EOR_НастройкиИнтеграцииRabbitMQ") -and $transport.Contains("Процедура СохранитьНастройки") -and $transport.Contains("ПрочитатьНастройки")) "RabbitMQ transport reads and writes the single 1C settings register"
+Assert-Check (-not $transport.Contains("RabbitMQ.json") -and -not $settingsForm.Contains("RabbitMQ.json")) "RabbitMQ settings are not read from or written to an external JSON file"
+Assert-Check ($settingsForm.Contains("EOR_RabbitMQТранспорт.ПрочитатьНастройки()") -and $settingsForm.Contains("EOR_RabbitMQТранспорт.СохранитьНастройки(") -and $settingsForm.Contains("ПарольДляПроверки")) "Settings form uses the transport register API and preserves an existing password when the field is blank"
+Assert-Check ($settingsFormXml.Contains("<PasswordMode>true</PasswordMode>")) "RabbitMQ password input is visually masked"
+Assert-Check ($settingsProcessor.Contains("EOR_НастройкиИнтеграцииRabbitMQ")) "RabbitMQ settings processor documents the register as its single source of truth"
 Assert-Check ($job.Contains("<Use>false</Use>")) "EOR Outbox scheduled job remains disabled pending deployment gates"
 
 if ($CheckComponentPath) {
