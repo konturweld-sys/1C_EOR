@@ -290,6 +290,7 @@
 			<DataProcessor>УправлениеСущностямиEOR</DataProcessor>
 			<DataProcessor>РабочееМестоРеестраEOR</DataProcessor>
 			<DataProcessor>МониторИнтеграцийEOR</DataProcessor>
+			<DataProcessor>НастройкиИнтеграцииRabbitMQ</DataProcessor>
 			<InformationRegister>КлючиУникальностиЭкземпляров</InformationRegister>
 			<InformationRegister>КлючиУникальностиЛокальныхОбъектов</InformationRegister>
 			<InformationRegister>КлючиУникальностиВерсий</InformationRegister>
