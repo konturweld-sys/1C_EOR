@@ -460,4 +460,12 @@
 		<name>DataProcessor.НастройкиИнтеграцииRabbitMQ</name>
 		<right><name>Use</name><value>true</value></right>
 	</object>
+	<object>
+		<name>InformationRegister.EOR_НастройкиИнтеграцииRabbitMQ</name>
+		<right><name>Read</name><value>true</value></right>
+		<right><name>Insert</name><value>true</value></right>
+		<right><name>Update</name><value>true</value></right>
+		<right><name>View</name><value>true</value></right>
+		<right><name>Edit</name><value>true</value></right>
+	</object>
 </Rights>
