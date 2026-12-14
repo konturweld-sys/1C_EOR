@@ -64,7 +64,7 @@
 			<ExecuteAfterWriteDataHistoryVersionProcessing>false</ExecuteAfterWriteDataHistoryVersionProcessing>
 		</Properties>
 		<ChildObjects>
-			<Dimensionuuid="a71e9016-5b6c-4d7e-8f90-000000000016">
+			<Dimension uuid="a71e9016-5b6c-4d7e-8f90-000000000016">
 				<Properties>
 					<Name>MessageId</Name>
 					<Synonym>
@@ -111,7 +111,7 @@
 					<TypeReductionMode>TransformValues</TypeReductionMode>
 				</Properties>
 			</Dimension>
-			<Resourceuuid="a71e9017-5b6c-4d7e-8f90-000000000017">
+			<Resource uuid="a71e9017-5b6c-4d7e-8f90-000000000017">
 				<Properties>
 					<Name>CausationId</Name>
 					<Synonym>
@@ -154,7 +154,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Resource>
-			<Resourceuuid="a71e9018-5b6c-4d7e-8f90-000000000018">
+			<Resource uuid="a71e9018-5b6c-4d7e-8f90-000000000018">
 				<Properties>
 					<Name>CorrelationId</Name>
 					<Synonym>
@@ -197,7 +197,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Resource>
-			<Resourceuuid="a71e9019-5b6c-4d7e-8f90-000000000019">
+			<Resource uuid="a71e9019-5b6c-4d7e-8f90-000000000019">
 				<Properties>
 					<Name>SourceSystemInstance</Name>
 					<Synonym>
@@ -240,7 +240,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Resource>
-			<Resourceuuid="a71e9020-5b6c-4d7e-8f90-000000000020">
+			<Resource uuid="a71e9020-5b6c-4d7e-8f90-000000000020">
 				<Properties>
 					<Name>EntityType</Name>
 					<Synonym>
@@ -283,7 +283,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Resource>
-			<Resourceuuid="a71e9021-5b6c-4d7e-8f90-000000000021">
+			<Resource uuid="a71e9021-5b6c-4d7e-8f90-000000000021">
 				<Properties>
 					<Name>EventType</Name>
 					<Synonym>
@@ -326,7 +326,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Resource>
-			<Resourceuuid="a71e9022-5b6c-4d7e-8f90-000000000022">
+			<Resource uuid="a71e9022-5b6c-4d7e-8f90-000000000022">
 				<Properties>
 					<Name>EntityId</Name>
 					<Synonym>
@@ -369,7 +369,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Resource>
-			<Resourceuuid="a71e9023-5b6c-4d7e-8f90-000000000023">
+			<Resource uuid="a71e9023-5b6c-4d7e-8f90-000000000023">
 				<Properties>
 					<Name>SourceObjectId</Name>
 					<Synonym>
@@ -412,7 +412,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Resource>
-			<Resourceuuid="a71e9024-5b6c-4d7e-8f90-000000000024">
+			<Resource uuid="a71e9024-5b6c-4d7e-8f90-000000000024">
 				<Properties>
 					<Name>ProcessingState</Name>
 					<Synonym>
@@ -455,7 +455,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Resource>
-			<Resourceuuid="a71e9025-5b6c-4d7e-8f90-000000000025">
+			<Resource uuid="a71e9025-5b6c-4d7e-8f90-000000000025">
 				<Properties>
 					<Name>EntityVersion</Name>
 					<Synonym>
@@ -499,7 +499,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Resource>
-			<Resourceuuid="a71e9026-5b6c-4d7e-8f90-000000000026">
+			<Resource uuid="a71e9026-5b6c-4d7e-8f90-000000000026">
 				<Properties>
 					<Name>ReceivedAtUtc</Name>
 					<Synonym>
