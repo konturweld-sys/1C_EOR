@@ -66,7 +66,7 @@ $acl = New-Object System.Security.AccessControl.FileSecurity
 $acl.SetAccessRuleProtection($true, $false)
 
 $fullControl = [System.Security.AccessControl.FileSystemRights]::FullControl
-$serviceFileRights = [System.Security.AccessControl.FileSystemRights]::Modify
+$serviceFileRights = [System.Security.AccessControl.FileSystemRights]::Read -bor [System.Security.AccessControl.FileSystemRights]::Write
 $allow = [System.Security.AccessControl.AccessControlType]::Allow
 $inheritance = [System.Security.AccessControl.InheritanceFlags]::None
 $propagation = [System.Security.AccessControl.PropagationFlags]::None
