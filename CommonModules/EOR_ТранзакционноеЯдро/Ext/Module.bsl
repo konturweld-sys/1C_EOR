@@ -420,7 +420,8 @@
     Знач ХешЗапроса,
     Знач ТипСобытия,
     Знач ВерсияСхемы,
-    Знач Payload) Экспорт
+    Знач Payload,
+    Знач ПараметрыInbox = Неопределено) Экспорт
 
     Если ТипЗнч(ТипСущности) <> Тип("СправочникСсылка.ТипыСущностей")
         Или Не ЗначениеЗаполнено(ТипСущности)
@@ -461,6 +462,7 @@
         КонецЕсли;
 
         Если РезультатИдемпотентности.Действие = "REPLAY" Тогда
+            СохранитьТранспортныйInbox(ПараметрыInbox, РезультатИдемпотентности.КорпоративнаяСущность);
             ЗафиксироватьБизнесТранзакцию();
             Возврат СоздатьРезультат(
                 Истина,
@@ -523,6 +525,7 @@
             ТелоОтвета,
             КорпоративнаяСущность);
 
+        СохранитьТранспортныйInbox(ПараметрыInbox, КорпоративнаяСущность);
         ЗафиксироватьБизнесТранзакцию();
 
         Возврат СоздатьРезультат(
@@ -563,7 +566,8 @@
     Знач ХешЗапроса,
     Знач ТипСобытия,
     Знач ВерсияСхемы,
-    Знач Payload) Экспорт
+    Знач Payload,
+    Знач ПараметрыInbox = Неопределено) Экспорт
 
     Если ТипЗнч(КорпоративнаяСущность) <> Тип("СправочникСсылка.КорпоративныеСущности")
         Или Не ЗначениеЗаполнено(КорпоративнаяСущность)
@@ -604,6 +608,7 @@
         КонецЕсли;
 
         Если РезультатИдемпотентности.Действие = "REPLAY" Тогда
+            СохранитьТранспортныйInbox(ПараметрыInbox, РезультатИдемпотентности.КорпоративнаяСущность);
             ЗафиксироватьБизнесТранзакцию();
             Возврат СоздатьРезультат(Истина, "", "Возвращён ранее сохранённый результат.", Новый Структура("Повтор,КодОтветаHTTP,ТелоОтвета,КорпоративнаяСущность", Истина, РезультатИдемпотентности.КодОтветаHTTP, РезультатИдемпотентности.ТелоОтвета, РезультатИдемпотентности.КорпоративнаяСущность));
         КонецЕсли;
@@ -684,6 +689,7 @@
             ТелоОтвета,
             КорпоративнаяСущность);
 
+        СохранитьТранспортныйInbox(ПараметрыInbox, КорпоративнаяСущность);
         ЗафиксироватьБизнесТранзакцию();
 
         Возврат СоздатьРезультат(
@@ -1728,6 +1734,107 @@
     Возврат ЗаписьJSON.Закрыть();
 
 КонецФункции
+
+
+
+Процедура СохранитьТранспортныйInbox(Знач ПараметрыInbox, Знач КорпоративнаяСущность)
+
+    Если ПараметрыInbox = Неопределено Тогда
+        Возврат;
+    КонецЕсли;
+
+    ПроверитьАктивнуюТранзакцию();
+
+    Если ТипЗнч(ПараметрыInbox) <> Тип("Структура")
+        Или ТипЗнч(КорпоративнаяСущность) <> Тип("СправочникСсылка.КорпоративныеСущности")
+        Или Не ЗначениеЗаполнено(КорпоративнаяСущность) Тогда
+        ВызватьИсключение "INVALID_TRANSPORT_INBOX_PARAMETERS";
+    КонецЕсли;
+
+    MessageId = "";
+    CausationId = "";
+    CorrelationId = "";
+    SourceSystemInstance = "";
+    EntityType = "";
+    EventType = "";
+    SourceObjectId = "";
+    EntityVersion = 0;
+
+    Если Не ПараметрыInbox.Свойство("MessageId", MessageId)
+        Или Не ПараметрыInbox.Свойство("CausationId", CausationId)
+        Или Не ПараметрыInbox.Свойство("CorrelationId", CorrelationId)
+        Или Не ПараметрыInbox.Свойство("SourceSystemInstance", SourceSystemInstance)
+        Или Не ПараметрыInbox.Свойство("EntityType", EntityType)
+        Или Не ПараметрыInbox.Свойство("EventType", EventType)
+        Или Не ПараметрыInbox.Свойство("SourceObjectId", SourceObjectId)
+        Или Не ПараметрыInbox.Свойство("EntityVersion", EntityVersion) Тогда
+        ВызватьИсключение "TRANSPORT_INBOX_REQUIRED_FIELD_MISSING";
+    КонецЕсли;
+
+    Если ТипЗнч(MessageId) <> Тип("Строка") Или ПустаяСтрока(MessageId) Или СтрДлина(MessageId) > 100
+        Или ТипЗнч(CausationId) <> Тип("Строка") Или ПустаяСтрока(CausationId) Или СтрДлина(CausationId) > 100
+        Или ТипЗнч(CorrelationId) <> Тип("Строка") Или ПустаяСтрока(CorrelationId) Или СтрДлина(CorrelationId) > 100
+        Или ТипЗнч(SourceSystemInstance) <> Тип("Строка") Или ПустаяСтрока(SourceSystemInstance) Или СтрДлина(SourceSystemInstance) > 50
+        Или ТипЗнч(EntityType) <> Тип("Строка") Или ПустаяСтрока(EntityType) Или СтрДлина(EntityType) > 50
+        Или ТипЗнч(EventType) <> Тип("Строка") Или ПустаяСтрока(EventType) Или СтрДлина(EventType) > 100
+        Или ТипЗнч(SourceObjectId) <> Тип("Строка") Или ПустаяСтрока(SourceObjectId) Или СтрДлина(SourceObjectId) > 100
+        Или ТипЗнч(EntityVersion) <> Тип("Число") Или EntityVersion < 1 Или EntityVersion > 9999999999 Или EntityVersion <> Цел(EntityVersion) Тогда
+        ВызватьИсключение "INVALID_TRANSPORT_INBOX_FIELD";
+    КонецЕсли;
+
+    EntityId = Строка(КорпоративнаяСущность.УникальныйИдентификатор());
+
+    ЗапросInbox = Новый Запрос;
+    ЗапросInbox.Текст =
+    "ВЫБРАТЬ ПЕРВЫЕ 1
+    |    Inbox.CausationId КАК CausationId,
+    |    Inbox.CorrelationId КАК CorrelationId,
+    |    Inbox.SourceSystemInstance КАК SourceSystemInstance,
+    |    Inbox.EntityType КАК EntityType,
+    |    Inbox.EventType КАК EventType,
+    |    Inbox.EntityId КАК EntityId,
+    |    Inbox.SourceObjectId КАК SourceObjectId,
+    |    Inbox.EntityVersion КАК EntityVersion,
+    |    Inbox.ProcessingState КАК ProcessingState
+    |ИЗ
+    |    РегистрСведений.EOR_InboxИнтеграции КАК Inbox
+    |ГДЕ
+    |    Inbox.MessageId = &MessageId";
+    ЗапросInbox.УстановитьПараметр("MessageId", MessageId);
+    ВыборкаInbox = ЗапросInbox.Выполнить().Выбрать();
+
+    Если ВыборкаInbox.Следующий() Тогда
+        Если ВыборкаInbox.CausationId <> CausationId
+            Или ВыборкаInbox.CorrelationId <> CorrelationId
+            Или ВыборкаInbox.SourceSystemInstance <> SourceSystemInstance
+            Или ВыборкаInbox.EntityType <> EntityType
+            Или ВыборкаInbox.EventType <> EventType
+            Или ВыборкаInbox.EntityId <> EntityId
+            Или ВыборкаInbox.SourceObjectId <> SourceObjectId
+            Или ВыборкаInbox.EntityVersion <> EntityVersion Тогда
+            ВызватьИсключение "TRANSPORT_MESSAGE_ID_COLLISION";
+        КонецЕсли;
+
+        Если ВыборкаInbox.ProcessingState = "Processed" Тогда
+            Возврат;
+        КонецЕсли;
+    КонецЕсли;
+
+    ЗаписьInbox = РегистрыСведений.EOR_InboxИнтеграции.СоздатьМенеджерЗаписи();
+    ЗаписьInbox.MessageId = MessageId;
+    ЗаписьInbox.CausationId = CausationId;
+    ЗаписьInbox.CorrelationId = CorrelationId;
+    ЗаписьInbox.SourceSystemInstance = SourceSystemInstance;
+    ЗаписьInbox.EntityType = EntityType;
+    ЗаписьInbox.EventType = EventType;
+    ЗаписьInbox.EntityId = EntityId;
+    ЗаписьInbox.SourceObjectId = SourceObjectId;
+    ЗаписьInbox.EntityVersion = EntityVersion;
+    ЗаписьInbox.ReceivedAtUtc = ТекущаяУниверсальнаяДата();
+    ЗаписьInbox.ProcessingState = "Processed";
+    ЗаписьInbox.Записать();
+
+КонецПроцедуры
 
 
 #КонецОбласти
