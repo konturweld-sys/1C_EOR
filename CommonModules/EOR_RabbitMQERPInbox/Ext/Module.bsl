@@ -1,4 +1,4 @@
-#Область ПрограммныйИнтерфейс
+﻿#Область ПрограммныйИнтерфейс
 
 // ERP → EOR: регистрация локального ERP-объекта для уже существующей EntityId.
 // Контракт: ERPSourceObjectRegistrationRequested, SchemaVersion=1.0.
