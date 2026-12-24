@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Import Project="$(NuGetPackageRoot)corvus.text.json\5.8.14\buildTransitive\Corvus.Text.Json.targets" Condition="Exists('$(NuGetPackageRoot)corvus.text.json\5.8.14\buildTransitive\Corvus.Text.Json.targets')" />
+  </ImportGroup>
+</Project>

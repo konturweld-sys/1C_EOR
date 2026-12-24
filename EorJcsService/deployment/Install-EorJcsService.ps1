@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param(
     [string]$PublishDirectory = (Join-Path $PSScriptRoot "..\publish"),
     [string]$InstallDirectory = "$env:ProgramFiles\EOR\JcsService",
@@ -19,8 +19,8 @@ if ($existing -and $existing.Status -ne "Stopped") {
 Copy-Item -Path (Join-Path $PublishDirectory "*") -Destination $InstallDirectory -Recurse -Force
 
 $identity = "NT SERVICE\$ServiceName"
-icacls $InstallDirectory /inheritance:r /grant:r "SYSTEM:(OI)(CI)F" "Administrators:(OI)(CI)F" "$($identity):(OI)(CI)RX" | Out-Null
-icacls $LogDirectory /grant:r "$($identity):(OI)(CI)M" "SYSTEM:(OI)(CI)F" "Administrators:(OI)(CI)F" | Out-Null
+icacls $InstallDirectory /inheritance:r /grant:r "SYSTEM:(OI)(CI)F" "*S-1-5-32-544:(OI)(CI)F" "$($identity):(OI)(CI)RX" | Out-Null
+icacls $LogDirectory /grant:r "$($identity):(OI)(CI)M" "SYSTEM:(OI)(CI)F" "*S-1-5-32-544:(OI)(CI)F" | Out-Null
 
 if (-not (Get-Service -Name $ServiceName -ErrorAction SilentlyContinue)) {
     $binPath = '"' + (Join-Path $InstallDirectory "EorJcsService.exe") + '"'
@@ -34,3 +34,5 @@ Start-Service -Name $ServiceName
 $health = Invoke-RestMethod -Uri "http://127.0.0.1:5085/health" -TimeoutSec 5
 if ($health.status -ne "Healthy") { throw "JCS service health check failed." }
 Write-Host "EOR.JcsService installed and healthy."
+
+

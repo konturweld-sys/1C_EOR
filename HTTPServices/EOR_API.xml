@@ -18,65 +18,145 @@
 			<URLTemplate uuid="32c9910c-42ab-4d4f-a931-2d3ab07c7058">
 				<Properties>
 					<Name>RegisterEntity</Name>
-					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Register entity</v8:content></v8:item></Synonym>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Register entity</v8:content>
+						</v8:item>
+					</Synonym>
 					<Comment/>
 					<Template>/v1/entities</Template>
 				</Properties>
 				<ChildObjects>
 					<Method uuid="2ff2df86-8b7f-43b2-a4a9-48474ff53013">
-						<Properties><Name>RegisterEntity</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Register entity</v8:content></v8:item></Synonym><Comment/><HTTPMethod>POST</HTTPMethod><Handler>RegisterEntity</Handler></Properties>
+						<Properties>
+							<Name>RegisterEntity</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Register entity</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>POST</HTTPMethod>
+							<Handler>RegisterEntity</Handler>
+						</Properties>
 					</Method>
 				</ChildObjects>
 			</URLTemplate>
 			<URLTemplate uuid="ef22cbca-4355-4ce2-977f-96e4a192cb47">
 				<Properties>
 					<Name>LinkSourceObject</Name>
-					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Link source object</v8:content></v8:item></Synonym>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Link source object</v8:content>
+						</v8:item>
+					</Synonym>
 					<Comment/>
 					<Template>/v1/source-objects/link</Template>
 				</Properties>
 				<ChildObjects>
 					<Method uuid="4bb0f1f7-6942-47bb-b22e-174c2ab9bbea">
-						<Properties><Name>LinkSourceObject</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Link source object</v8:content></v8:item></Synonym><Comment/><HTTPMethod>POST</HTTPMethod><Handler>LinkSourceObject</Handler></Properties>
+						<Properties>
+							<Name>LinkSourceObject</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Link source object</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>POST</HTTPMethod>
+							<Handler>LinkSourceObject</Handler>
+						</Properties>
 					</Method>
 				</ChildObjects>
 			</URLTemplate>
 			<URLTemplate uuid="c20dab87-5415-4811-90ff-5cdae5c7681e">
 				<Properties>
 					<Name>CreateRevision</Name>
-					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Create revision</v8:content></v8:item></Synonym>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Create revision</v8:content>
+						</v8:item>
+					</Synonym>
 					<Comment/>
 					<Template>/v1/revisions</Template>
 				</Properties>
 				<ChildObjects>
 					<Method uuid="1e79d459-d82b-4889-ba8e-c5974634aa4b">
-						<Properties><Name>CreateRevision</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Create revision</v8:content></v8:item></Synonym><Comment/><HTTPMethod>POST</HTTPMethod><Handler>CreateRevision</Handler></Properties>
+						<Properties>
+							<Name>CreateRevision</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Create revision</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>POST</HTTPMethod>
+							<Handler>CreateRevision</Handler>
+						</Properties>
 					</Method>
 				</ChildObjects>
 			</URLTemplate>
 			<URLTemplate uuid="b3321df2-39c0-420f-a2b4-d5233fe10930">
 				<Properties>
 					<Name>ChangeRevisionStatus</Name>
-					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Change revision status</v8:content></v8:item></Synonym>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Change revision status</v8:content>
+						</v8:item>
+					</Synonym>
 					<Comment/>
 					<Template>/v1/revisions/{revisionId}/status</Template>
 				</Properties>
 				<ChildObjects>
 					<Method uuid="9ed5595d-fcc6-407d-88c0-02c5dbbb2c47">
-						<Properties><Name>ChangeRevisionStatus</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Change revision status</v8:content></v8:item></Synonym><Comment/><HTTPMethod>POST</HTTPMethod><Handler>ChangeRevisionStatus</Handler></Properties>
+						<Properties>
+							<Name>ChangeRevisionStatus</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Change revision status</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>POST</HTTPMethod>
+							<Handler>ChangeRevisionStatus</Handler>
+						</Properties>
 					</Method>
 				</ChildObjects>
 			</URLTemplate>
 			<URLTemplate uuid="94542a6f-0ddd-4b6d-a6b7-80e29d0445f4">
 				<Properties>
 					<Name>ApplyChange</Name>
-					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Apply change</v8:content></v8:item></Synonym>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Apply change</v8:content>
+						</v8:item>
+					</Synonym>
 					<Comment/>
 					<Template>/v1/changes/{changeId}/apply</Template>
 				</Properties>
 				<ChildObjects>
 					<Method uuid="d2c5303c-4615-4272-b604-2f51f02fe754">
-						<Properties><Name>ApplyChange</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Apply change</v8:content></v8:item></Synonym><Comment/><HTTPMethod>POST</HTTPMethod><Handler>ApplyChange</Handler></Properties>
+						<Properties>
+							<Name>ApplyChange</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Apply change</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>POST</HTTPMethod>
+							<Handler>ApplyChange</Handler>
+						</Properties>
 					</Method>
 				</ChildObjects>
 			</URLTemplate>

@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "rUgjJ8EZw1I=",
+  "success": true,
+  "projectFilePath": "C:\\1C_EOR-main\\EorJcsService\\EorJcsService.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Admin.CORP\\.nuget\\packages\\corvus.regex.ecma262\\1.0.15\\corvus.regex.ecma262.1.0.15.nupkg.sha512",
+    "C:\\Users\\Admin.CORP\\.nuget\\packages\\corvus.text.json\\5.8.14\\corvus.text.json.5.8.14.nupkg.sha512",
+    "C:\\Users\\Admin.CORP\\.nuget\\packages\\microsoft.extensions.hosting.windowsservices\\10.0.0\\microsoft.extensions.hosting.windowsservices.10.0.0.nupkg.sha512",
+    "C:\\Users\\Admin.CORP\\.nuget\\packages\\nodatime\\3.3.1\\nodatime.3.3.1.nupkg.sha512",
+    "C:\\Users\\Admin.CORP\\.nuget\\packages\\system.serviceprocess.servicecontroller\\10.0.0\\system.serviceprocess.servicecontroller.10.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Произошла ошибка при получении данных уязвимости пакета: Не удалось загрузить индекс службы для источника https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\1C_EOR-main\\EorJcsService\\EorJcsService.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\1C_EOR-main\\EorJcsService\\EorJcsService.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+C:\1C_EOR-main\EorJcsService\bin\Release\net10.0\win-x64\publish\EorJcsService.exe
+C:\1C_EOR-main\EorJcsService\bin\Release\net10.0\win-x64\publish\appsettings.json
+C:\1C_EOR-main\EorJcsService\bin\Release\net10.0\win-x64\publish\EorJcsService.dll
+C:\1C_EOR-main\EorJcsService\bin\Release\net10.0\win-x64\publish\EorJcsService.deps.json
+C:\1C_EOR-main\EorJcsService\bin\Release\net10.0\win-x64\publish\EorJcsService.runtimeconfig.json
+C:\1C_EOR-main\EorJcsService\bin\Release\net10.0\win-x64\publish\EorJcsService.pdb
+C:\1C_EOR-main\EorJcsService\bin\Release\net10.0\win-x64\publish\Corvus.Regex.Ecma262.dll
+C:\1C_EOR-main\EorJcsService\bin\Release\net10.0\win-x64\publish\Corvus.Text.Json.dll
+C:\1C_EOR-main\EorJcsService\bin\Release\net10.0\win-x64\publish\Microsoft.Extensions.Hosting.WindowsServices.dll
+C:\1C_EOR-main\EorJcsService\bin\Release\net10.0\win-x64\publish\NodaTime.dll
+C:\1C_EOR-main\EorJcsService\bin\Release\net10.0\win-x64\publish\System.ServiceProcess.ServiceController.dll
