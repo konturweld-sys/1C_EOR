@@ -201,6 +201,13 @@
 		</right>
 	</object>
 	<object>
+		<name>DataProcessor.РабочееМестоРеестраEOR</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Configuration.Конфигурация</name>
 		<right>
 			<name>ThinClient</name>
@@ -372,6 +379,13 @@
 		</right>
 	</object>
 	<object>
+		<name>DataProcessor.МониторИнтеграцийEOR</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.КлючиАвторизацииСистем.Resource.ДатаСоздания</name>
 		<right>
 			<name>View</name>
@@ -425,11 +439,5 @@
 			<name>View</name>
 			<value>true</value>
 		</right>
-	</object>
-<object><name>DataProcessor.РабочееМестоРеестраEOR</name><right><name>Use</name><value>true</value></right></object>
-
-	<object>
-		<name>DataProcessor.МониторИнтеграцийEOR</name>
-		<right><name>Use</name><value>true</value></right>
 	</object>
 </Rights>

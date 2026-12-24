@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <Rights xmlns="http://v8.1c.ru/8.2/roles" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="Rights" version="2.20">
 	<setForNewObjects>false</setForNewObjects>
 	<setForAttributesByDefault>true</setForAttributesByDefault>
@@ -98,6 +98,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.EOR_НастройкиИнтеграцииRabbitMQ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ЭкземплярыСистем</name>
 		<right>
 			<name>Read</name>
@@ -176,9 +187,23 @@
 		</right>
 	</object>
 	<object>
+		<name>DataProcessor.УправлениеСущностямиEOR</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Subsystem.ИнтеграцияИОчереди</name>
 		<right>
 			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>DataProcessor.РабочееМестоРеестраEOR</name>
+		<right>
+			<name>Use</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -359,6 +384,13 @@
 		</right>
 	</object>
 	<object>
+		<name>DataProcessor.НастройкиИнтеграцииRabbitMQ</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.РолиВерсийВИзменениях</name>
 		<right>
 			<name>Read</name>
@@ -390,6 +422,13 @@
 		</right>
 		<right>
 			<name>InteractiveClearDeletionMark</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>DataProcessor.МониторИнтеграцийEOR</name>
+		<right>
+			<name>Use</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -447,23 +486,5 @@
 			<name>Use</name>
 			<value>true</value>
 		</right>
-	</object>
-<object><name>DataProcessor.УправлениеСущностямиEOR</name><right><name>Use</name><value>true</value></right></object>
-<object><name>DataProcessor.РабочееМестоРеестраEOR</name><right><name>Use</name><value>true</value></right></object>
-
-	<object>
-		<name>DataProcessor.МониторИнтеграцийEOR</name>
-		<right><name>Use</name><value>true</value></right>
-	</object>
-
-	<object>
-		<name>DataProcessor.НастройкиИнтеграцииRabbitMQ</name>
-		<right><name>Use</name><value>true</value></right>
-	</object>
-	<object>
-		<name>InformationRegister.EOR_НастройкиИнтеграцииRabbitMQ</name>
-		<right><name>Read</name><value>true</value></right>
-		<right><name>Insert</name><value>true</value></right>
-		<right><name>Update</name><value>true</value></right>
 	</object>
 </Rights>

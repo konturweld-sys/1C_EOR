@@ -250,11 +250,11 @@
 			<Subsystem>ИнтеграцияИОчереди</Subsystem>
 			<Subsystem>АудитИИстория</Subsystem>
 			<CommonPicture>EOR_Заставка</CommonPicture>
-			<CommonTemplate>PinkRabbitMQ</CommonTemplate>
 			<Role>ПолныеПрава</Role>
 			<Role>АдминистраторEOR</Role>
 			<Role>ИнтеграционныйШлюзAPI</Role>
 			<Role>ОператорНСИ</Role>
+			<CommonTemplate>PinkRabbitMQ</CommonTemplate>
 			<CommonModule>EOR_Безопасность</CommonModule>
 			<CommonModule>EOR_Идемпотентность</CommonModule>
 			<CommonModule>EOR_УникальностьИБлокировки</CommonModule>
@@ -273,6 +273,8 @@
 			<CommonModule>EOR_МониторИнтеграций</CommonModule>
 			<HTTPService>EOR_API</HTTPService>
 			<ScheduledJob>EOR_ДоставкаOutbox</ScheduledJob>
+			<ScheduledJob>EOR_ПриемИзPDM</ScheduledJob>
+			<ScheduledJob>EOR_ПриемИзERP</ScheduledJob>
 			<Catalog>ИнформационныеСистемы</Catalog>
 			<Catalog>ЭкземплярыСистем</Catalog>
 			<Catalog>ТипыСущностей</Catalog>
